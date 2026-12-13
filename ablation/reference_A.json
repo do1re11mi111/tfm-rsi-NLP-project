@@ -1,0 +1,2504 @@
+{
+  "tabarena-363615-s1": {
+    "split": {
+      "benchmark": "tabarena",
+      "task": "363615",
+      "dataset": "Another-Dataset-on-used-Fiat-500",
+      "task_type": "regression",
+      "classes": [],
+      "seed": 1,
+      "phase": "test",
+      "features": 7,
+      "fit_rows": 1025,
+      "query_rows": 513,
+      "fit_rows_sha256": "1a1f935b7b0eda367698e2fb85d6395955d224b1d46b3c0da24d32614a068e50",
+      "query_rows_sha256": "50196c59ed422d9aa03604ea3858aa50e18351033420b23186a186f45b4a9f45"
+    },
+    "scores": {
+      "metric": "rmse",
+      "value": 680.6321496520562,
+      "loss": 680.6321496520562,
+      "secondary_metric": "mae",
+      "secondary_value": 493.7628209521199,
+      "secondary_loss": 493.7628209521199,
+      "metrics": {
+        "rmse": 680.6321496520562,
+        "mae": 493.7628209521199
+      }
+    },
+    "ops_sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+    "model": {
+      "checkpoint": "tabicl-regressor-v2-20260212.ckpt",
+      "sha256": "0db9cb538f114e79026bf08f45f41ad8dd7ad2de2aaca9a5ca8cd3bd9748ae7a",
+      "tabicl": "2.2.0",
+      "torch": "2.9.1+cu128",
+      "device": "cuda",
+      "device_name": "NVIDIA GeForce RTX 3060 Laptop GPU",
+      "numpy": "2.2.6",
+      "pandas": "2.3.3",
+      "sklearn": "1.7.2",
+      "seed": 1,
+      "threads": 4,
+      "n_estimators": 8
+    }
+  },
+  "tabarena-363615-s123": {
+    "split": {
+      "benchmark": "tabarena",
+      "task": "363615",
+      "dataset": "Another-Dataset-on-used-Fiat-500",
+      "task_type": "regression",
+      "classes": [],
+      "seed": 123,
+      "phase": "test",
+      "features": 7,
+      "fit_rows": 1025,
+      "query_rows": 513,
+      "fit_rows_sha256": "1a1f935b7b0eda367698e2fb85d6395955d224b1d46b3c0da24d32614a068e50",
+      "query_rows_sha256": "50196c59ed422d9aa03604ea3858aa50e18351033420b23186a186f45b4a9f45"
+    },
+    "scores": {
+      "metric": "rmse",
+      "value": 683.1205114918436,
+      "loss": 683.1205114918436,
+      "secondary_metric": "mae",
+      "secondary_value": 496.6015301382797,
+      "secondary_loss": 496.6015301382797,
+      "metrics": {
+        "rmse": 683.1205114918436,
+        "mae": 496.6015301382797
+      }
+    },
+    "ops_sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+    "model": {
+      "checkpoint": "tabicl-regressor-v2-20260212.ckpt",
+      "sha256": "0db9cb538f114e79026bf08f45f41ad8dd7ad2de2aaca9a5ca8cd3bd9748ae7a",
+      "tabicl": "2.2.0",
+      "torch": "2.9.1+cu128",
+      "device": "cuda",
+      "device_name": "NVIDIA GeForce RTX 3060 Laptop GPU",
+      "numpy": "2.2.6",
+      "pandas": "2.3.3",
+      "sklearn": "1.7.2",
+      "seed": 123,
+      "threads": 4,
+      "n_estimators": 8
+    }
+  },
+  "tabarena-363615-s2026": {
+    "split": {
+      "benchmark": "tabarena",
+      "task": "363615",
+      "dataset": "Another-Dataset-on-used-Fiat-500",
+      "task_type": "regression",
+      "classes": [],
+      "seed": 2026,
+      "phase": "test",
+      "features": 7,
+      "fit_rows": 1025,
+      "query_rows": 513,
+      "fit_rows_sha256": "1a1f935b7b0eda367698e2fb85d6395955d224b1d46b3c0da24d32614a068e50",
+      "query_rows_sha256": "50196c59ed422d9aa03604ea3858aa50e18351033420b23186a186f45b4a9f45"
+    },
+    "scores": {
+      "metric": "rmse",
+      "value": 685.3460508150401,
+      "loss": 685.3460508150401,
+      "secondary_metric": "mae",
+      "secondary_value": 498.1878978587963,
+      "secondary_loss": 498.1878978587963,
+      "metrics": {
+        "rmse": 685.3460508150401,
+        "mae": 498.1878978587963
+      }
+    },
+    "ops_sha256": "93e85cb726beb4c1b716758b8c4728c9dab764bad42f8229cf4d897a4c72667c",
+    "model": {
+      "checkpoint": "tabicl-regressor-v2-20260212.ckpt",
+      "sha256": "0db9cb538f114e79026bf08f45f41ad8dd7ad2de2aaca9a5ca8cd3bd9748ae7a",
+      "tabicl": "2.2.0",
+      "torch": "2.9.1+cu128",
+      "device": "cuda",
+      "device_name": "NVIDIA GeForce RTX 3060 Laptop GPU",
+      "numpy": "2.2.6",
+      "pandas": "2.3.3",
+      "sklearn": "1.7.2",
+      "seed": 2026,
+      "threads": 4,
+      "n_estimators": 8
+    }
+  },
+  "tabarena-363615-s42": {
+    "split": {
+      "benchmark": "tabarena",
+      "task": "363615",
+      "dataset": "Another-Dataset-on-used-Fiat-500",
+      "task_type": "regression",
+      "classes": [],
+      "seed": 42,
+      "phase": "test",
+      "features": 7,
+      "fit_rows": 1025,
+      "query_rows": 513,
+      "fit_rows_sha256": "1a1f935b7b0eda367698e2fb85d6395955d224b1d46b3c0da24d32614a068e50",
+      "query_rows_sha256": "50196c59ed422d9aa03604ea3858aa50e18351033420b23186a186f45b4a9f45"
+    },
+    "scores": {
+      "metric": "rmse",
+      "value": 684.325165278853,
+      "loss": 684.325165278853,
+      "secondary_metric": "mae",
+      "secondary_value": 496.7400544819079,
+      "secondary_loss": 496.7400544819079,
+      "metrics": {
+        "rmse": 684.325165278853,
+        "mae": 496.7400544819079
+      }
+    },
+    "ops_sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+    "model": {
+      "checkpoint": "tabicl-regressor-v2-20260212.ckpt",
+      "sha256": "0db9cb538f114e79026bf08f45f41ad8dd7ad2de2aaca9a5ca8cd3bd9748ae7a",
+      "tabicl": "2.2.0",
+      "torch": "2.9.1+cu128",
+      "device": "cuda",
+      "device_name": "NVIDIA GeForce RTX 3060 Laptop GPU",
+      "numpy": "2.2.6",
+      "pandas": "2.3.3",
+      "sklearn": "1.7.2",
+      "seed": 42,
+      "threads": 4,
+      "n_estimators": 8
+    }
+  },
+  "tabarena-363615-s7": {
+    "split": {
+      "benchmark": "tabarena",
+      "task": "363615",
+      "dataset": "Another-Dataset-on-used-Fiat-500",
+      "task_type": "regression",
+      "classes": [],
+      "seed": 7,
+      "phase": "test",
+      "features": 7,
+      "fit_rows": 1025,
+      "query_rows": 513,
+      "fit_rows_sha256": "1a1f935b7b0eda367698e2fb85d6395955d224b1d46b3c0da24d32614a068e50",
+      "query_rows_sha256": "50196c59ed422d9aa03604ea3858aa50e18351033420b23186a186f45b4a9f45"
+    },
+    "scores": {
+      "metric": "rmse",
+      "value": 682.2200406443451,
+      "loss": 682.2200406443451,
+      "secondary_metric": "mae",
+      "secondary_value": 495.595458984375,
+      "secondary_loss": 495.595458984375,
+      "metrics": {
+        "rmse": 682.2200406443451,
+        "mae": 495.595458984375
+      }
+    },
+    "ops_sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+    "model": {
+      "checkpoint": "tabicl-regressor-v2-20260212.ckpt",
+      "sha256": "0db9cb538f114e79026bf08f45f41ad8dd7ad2de2aaca9a5ca8cd3bd9748ae7a",
+      "tabicl": "2.2.0",
+      "torch": "2.9.1+cu128",
+      "device": "cuda",
+      "device_name": "NVIDIA GeForce RTX 3060 Laptop GPU",
+      "numpy": "2.2.6",
+      "pandas": "2.3.3",
+      "sklearn": "1.7.2",
+      "seed": 7,
+      "threads": 4,
+      "n_estimators": 8
+    }
+  },
+  "tabarena-363615-s777": {
+    "split": {
+      "benchmark": "tabarena",
+      "task": "363615",
+      "dataset": "Another-Dataset-on-used-Fiat-500",
+      "task_type": "regression",
+      "classes": [],
+      "seed": 777,
+      "phase": "test",
+      "features": 7,
+      "fit_rows": 1025,
+      "query_rows": 513,
+      "fit_rows_sha256": "1a1f935b7b0eda367698e2fb85d6395955d224b1d46b3c0da24d32614a068e50",
+      "query_rows_sha256": "50196c59ed422d9aa03604ea3858aa50e18351033420b23186a186f45b4a9f45"
+    },
+    "scores": {
+      "metric": "rmse",
+      "value": 681.6931787641026,
+      "loss": 681.6931787641026,
+      "secondary_metric": "mae",
+      "secondary_value": 491.3413162082724,
+      "secondary_loss": 491.3413162082724,
+      "metrics": {
+        "rmse": 681.6931787641026,
+        "mae": 491.3413162082724
+      }
+    },
+    "ops_sha256": "e0a696873ef7e71fbc006d786b35de7dc35c983e849955f86be06abefe7da258",
+    "model": {
+      "checkpoint": "tabicl-regressor-v2-20260212.ckpt",
+      "sha256": "0db9cb538f114e79026bf08f45f41ad8dd7ad2de2aaca9a5ca8cd3bd9748ae7a",
+      "tabicl": "2.2.0",
+      "torch": "2.9.1+cu128",
+      "device": "cuda",
+      "device_name": "NVIDIA GeForce RTX 3060 Laptop GPU",
+      "numpy": "2.2.6",
+      "pandas": "2.3.3",
+      "sklearn": "1.7.2",
+      "seed": 777,
+      "threads": 4,
+      "n_estimators": 8
+    }
+  },
+  "tabarena-363621-s2026": {
+    "split": {
+      "benchmark": "tabarena",
+      "task": "363621",
+      "dataset": "blood-transfusion-service-center",
+      "task_type": "binary",
+      "classes": [
+        "No",
+        "Yes"
+      ],
+      "seed": 2026,
+      "phase": "test",
+      "features": 4,
+      "fit_rows": 498,
+      "query_rows": 250,
+      "fit_rows_sha256": "a58cefba4aeec616c1483136e472e4a5af9001cae7ff25d8178bb62f5b4e03c9",
+      "query_rows_sha256": "c232819371f0cc4c75a7f84692d207d411d038dee22e3ec0637c5f55fb6ce302"
+    },
+    "scores": {
+      "metric": "roc_auc",
+      "value": 0.7307017543859649,
+      "loss": 0.26929824561403515,
+      "secondary_metric": "log_loss",
+      "secondary_value": 0.4856971047111886,
+      "secondary_loss": 0.4856971047111886,
+      "metrics": {
+        "log_loss": 0.4856971047111886,
+        "accuracy": 0.796,
+        "macro_f1": 0.6166451186145103,
+        "roc_auc": 0.7307017543859649
+      }
+    },
+    "ops_sha256": "177f965b3eb52a742e4a295c72200d4f2a38787df7c159cb276dfc79eab8a9ef",
+    "model": {
+      "checkpoint": "tabicl-classifier-v2-20260212.ckpt",
+      "sha256": "bdc7dbd5e4ff21f8f0456fcf90c6b7cdf72dbea960f2d05b19bec19f9b3d4ed0",
+      "tabicl": "2.2.0",
+      "torch": "2.9.1+cu128",
+      "device": "cuda",
+      "device_name": "NVIDIA GeForce RTX 3060 Laptop GPU",
+      "numpy": "2.2.6",
+      "pandas": "2.3.3",
+      "sklearn": "1.7.2",
+      "seed": 2026,
+      "threads": 4,
+      "n_estimators": 8
+    }
+  },
+  "tabarena-363621-s42": {
+    "split": {
+      "benchmark": "tabarena",
+      "task": "363621",
+      "dataset": "blood-transfusion-service-center",
+      "task_type": "binary",
+      "classes": [
+        "No",
+        "Yes"
+      ],
+      "seed": 42,
+      "phase": "test",
+      "features": 4,
+      "fit_rows": 498,
+      "query_rows": 250,
+      "fit_rows_sha256": "a58cefba4aeec616c1483136e472e4a5af9001cae7ff25d8178bb62f5b4e03c9",
+      "query_rows_sha256": "c232819371f0cc4c75a7f84692d207d411d038dee22e3ec0637c5f55fb6ce302"
+    },
+    "scores": {
+      "metric": "roc_auc",
+      "value": 0.7305263157894737,
+      "loss": 0.2694736842105263,
+      "secondary_metric": "log_loss",
+      "secondary_value": 0.48618962269269134,
+      "secondary_loss": 0.48618962269269134,
+      "metrics": {
+        "log_loss": 0.48618962269269134,
+        "accuracy": 0.796,
+        "macro_f1": 0.6166451186145103,
+        "roc_auc": 0.7305263157894737
+      }
+    },
+    "ops_sha256": "e7457681aa25ddd4154f3cc2ab01ce8c8edbfe7f7ed6b92bda87dc34075d8d58",
+    "model": {
+      "checkpoint": "tabicl-classifier-v2-20260212.ckpt",
+      "sha256": "bdc7dbd5e4ff21f8f0456fcf90c6b7cdf72dbea960f2d05b19bec19f9b3d4ed0",
+      "tabicl": "2.2.0",
+      "torch": "2.9.1+cu128",
+      "device": "cuda",
+      "device_name": "NVIDIA GeForce RTX 3060 Laptop GPU",
+      "numpy": "2.2.6",
+      "pandas": "2.3.3",
+      "sklearn": "1.7.2",
+      "seed": 42,
+      "threads": 4,
+      "n_estimators": 8
+    }
+  },
+  "tabarena-363625-s1": {
+    "split": {
+      "benchmark": "tabarena",
+      "task": "363625",
+      "dataset": "concrete_compressive_strength",
+      "task_type": "regression",
+      "classes": [],
+      "seed": 1,
+      "phase": "test",
+      "features": 8,
+      "fit_rows": 686,
+      "query_rows": 344,
+      "fit_rows_sha256": "db4f2a57720ca3970ae1d90281e5b793e29a5d69bf933267214c555355888cd3",
+      "query_rows_sha256": "616d3da45aa2e823c828be6770eb2fd819bede24e51491b2a4b51e6a5830ca8f"
+    },
+    "scores": {
+      "metric": "rmse",
+      "value": 3.6722378599810805,
+      "loss": 3.6722378599810805,
+      "secondary_metric": "mae",
+      "secondary_value": 2.2935048563112166,
+      "secondary_loss": 2.2935048563112166,
+      "metrics": {
+        "rmse": 3.6722378599810805,
+        "mae": 2.2935048563112166
+      }
+    },
+    "ops_sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+    "model": {
+      "checkpoint": "tabicl-regressor-v2-20260212.ckpt",
+      "sha256": "0db9cb538f114e79026bf08f45f41ad8dd7ad2de2aaca9a5ca8cd3bd9748ae7a",
+      "tabicl": "2.2.0",
+      "torch": "2.9.1+cu128",
+      "device": "cuda",
+      "device_name": "NVIDIA GeForce RTX 3060 Laptop GPU",
+      "numpy": "2.2.6",
+      "pandas": "2.3.3",
+      "sklearn": "1.7.2",
+      "seed": 1,
+      "threads": 4,
+      "n_estimators": 8
+    }
+  },
+  "tabarena-363625-s123": {
+    "split": {
+      "benchmark": "tabarena",
+      "task": "363625",
+      "dataset": "concrete_compressive_strength",
+      "task_type": "regression",
+      "classes": [],
+      "seed": 123,
+      "phase": "test",
+      "features": 8,
+      "fit_rows": 686,
+      "query_rows": 344,
+      "fit_rows_sha256": "db4f2a57720ca3970ae1d90281e5b793e29a5d69bf933267214c555355888cd3",
+      "query_rows_sha256": "616d3da45aa2e823c828be6770eb2fd819bede24e51491b2a4b51e6a5830ca8f"
+    },
+    "scores": {
+      "metric": "rmse",
+      "value": 3.7021210579663366,
+      "loss": 3.7021210579663366,
+      "secondary_metric": "mae",
+      "secondary_value": 2.3107770244034596,
+      "secondary_loss": 2.3107770244034596,
+      "metrics": {
+        "rmse": 3.7021210579663366,
+        "mae": 2.3107770244034596
+      }
+    },
+    "ops_sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+    "model": {
+      "checkpoint": "tabicl-regressor-v2-20260212.ckpt",
+      "sha256": "0db9cb538f114e79026bf08f45f41ad8dd7ad2de2aaca9a5ca8cd3bd9748ae7a",
+      "tabicl": "2.2.0",
+      "torch": "2.9.1+cu128",
+      "device": "cuda",
+      "device_name": "NVIDIA GeForce RTX 3060 Laptop GPU",
+      "numpy": "2.2.6",
+      "pandas": "2.3.3",
+      "sklearn": "1.7.2",
+      "seed": 123,
+      "threads": 4,
+      "n_estimators": 8
+    }
+  },
+  "tabarena-363625-s2026": {
+    "split": {
+      "benchmark": "tabarena",
+      "task": "363625",
+      "dataset": "concrete_compressive_strength",
+      "task_type": "regression",
+      "classes": [],
+      "seed": 2026,
+      "phase": "test",
+      "features": 8,
+      "fit_rows": 686,
+      "query_rows": 344,
+      "fit_rows_sha256": "db4f2a57720ca3970ae1d90281e5b793e29a5d69bf933267214c555355888cd3",
+      "query_rows_sha256": "616d3da45aa2e823c828be6770eb2fd819bede24e51491b2a4b51e6a5830ca8f"
+    },
+    "scores": {
+      "metric": "rmse",
+      "value": 3.6985438116212563,
+      "loss": 3.6985438116212563,
+      "secondary_metric": "mae",
+      "secondary_value": 2.3295182118493,
+      "secondary_loss": 2.3295182118493,
+      "metrics": {
+        "rmse": 3.6985438116212563,
+        "mae": 2.3295182118493
+      }
+    },
+    "ops_sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+    "model": {
+      "checkpoint": "tabicl-regressor-v2-20260212.ckpt",
+      "sha256": "0db9cb538f114e79026bf08f45f41ad8dd7ad2de2aaca9a5ca8cd3bd9748ae7a",
+      "tabicl": "2.2.0",
+      "torch": "2.9.1+cu128",
+      "device": "cuda",
+      "device_name": "NVIDIA GeForce RTX 3060 Laptop GPU",
+      "numpy": "2.2.6",
+      "pandas": "2.3.3",
+      "sklearn": "1.7.2",
+      "seed": 2026,
+      "threads": 4,
+      "n_estimators": 8
+    }
+  },
+  "tabarena-363625-s42": {
+    "split": {
+      "benchmark": "tabarena",
+      "task": "363625",
+      "dataset": "concrete_compressive_strength",
+      "task_type": "regression",
+      "classes": [],
+      "seed": 42,
+      "phase": "test",
+      "features": 8,
+      "fit_rows": 686,
+      "query_rows": 344,
+      "fit_rows_sha256": "db4f2a57720ca3970ae1d90281e5b793e29a5d69bf933267214c555355888cd3",
+      "query_rows_sha256": "616d3da45aa2e823c828be6770eb2fd819bede24e51491b2a4b51e6a5830ca8f"
+    },
+    "scores": {
+      "metric": "rmse",
+      "value": 3.700928273673447,
+      "loss": 3.700928273673447,
+      "secondary_metric": "mae",
+      "secondary_value": 2.304126561908393,
+      "secondary_loss": 2.304126561908393,
+      "metrics": {
+        "rmse": 3.700928273673447,
+        "mae": 2.304126561908393
+      }
+    },
+    "ops_sha256": "c0803277a115973c39bf7d954ddf4baaac0a0291107cd4459197d456efcab73b",
+    "model": {
+      "checkpoint": "tabicl-regressor-v2-20260212.ckpt",
+      "sha256": "0db9cb538f114e79026bf08f45f41ad8dd7ad2de2aaca9a5ca8cd3bd9748ae7a",
+      "tabicl": "2.2.0",
+      "torch": "2.9.1+cu128",
+      "device": "cuda",
+      "device_name": "NVIDIA GeForce RTX 3060 Laptop GPU",
+      "numpy": "2.2.6",
+      "pandas": "2.3.3",
+      "sklearn": "1.7.2",
+      "seed": 42,
+      "threads": 4,
+      "n_estimators": 8
+    }
+  },
+  "tabarena-363625-s7": {
+    "split": {
+      "benchmark": "tabarena",
+      "task": "363625",
+      "dataset": "concrete_compressive_strength",
+      "task_type": "regression",
+      "classes": [],
+      "seed": 7,
+      "phase": "test",
+      "features": 8,
+      "fit_rows": 686,
+      "query_rows": 344,
+      "fit_rows_sha256": "db4f2a57720ca3970ae1d90281e5b793e29a5d69bf933267214c555355888cd3",
+      "query_rows_sha256": "616d3da45aa2e823c828be6770eb2fd819bede24e51491b2a4b51e6a5830ca8f"
+    },
+    "scores": {
+      "metric": "rmse",
+      "value": 3.6755334073926265,
+      "loss": 3.6755334073926265,
+      "secondary_metric": "mae",
+      "secondary_value": 2.2945945191337147,
+      "secondary_loss": 2.2945945191337147,
+      "metrics": {
+        "rmse": 3.6755334073926265,
+        "mae": 2.2945945191337147
+      }
+    },
+    "ops_sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+    "model": {
+      "checkpoint": "tabicl-regressor-v2-20260212.ckpt",
+      "sha256": "0db9cb538f114e79026bf08f45f41ad8dd7ad2de2aaca9a5ca8cd3bd9748ae7a",
+      "tabicl": "2.2.0",
+      "torch": "2.9.1+cu128",
+      "device": "cuda",
+      "device_name": "NVIDIA GeForce RTX 3060 Laptop GPU",
+      "numpy": "2.2.6",
+      "pandas": "2.3.3",
+      "sklearn": "1.7.2",
+      "seed": 7,
+      "threads": 4,
+      "n_estimators": 8
+    }
+  },
+  "tabarena-363625-s777": {
+    "split": {
+      "benchmark": "tabarena",
+      "task": "363625",
+      "dataset": "concrete_compressive_strength",
+      "task_type": "regression",
+      "classes": [],
+      "seed": 777,
+      "phase": "test",
+      "features": 8,
+      "fit_rows": 686,
+      "query_rows": 344,
+      "fit_rows_sha256": "db4f2a57720ca3970ae1d90281e5b793e29a5d69bf933267214c555355888cd3",
+      "query_rows_sha256": "616d3da45aa2e823c828be6770eb2fd819bede24e51491b2a4b51e6a5830ca8f"
+    },
+    "scores": {
+      "metric": "rmse",
+      "value": 3.6478464061305624,
+      "loss": 3.6478464061305624,
+      "secondary_metric": "mae",
+      "secondary_value": 2.2848750580515587,
+      "secondary_loss": 2.2848750580515587,
+      "metrics": {
+        "rmse": 3.6478464061305624,
+        "mae": 2.2848750580515587
+      }
+    },
+    "ops_sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+    "model": {
+      "checkpoint": "tabicl-regressor-v2-20260212.ckpt",
+      "sha256": "0db9cb538f114e79026bf08f45f41ad8dd7ad2de2aaca9a5ca8cd3bd9748ae7a",
+      "tabicl": "2.2.0",
+      "torch": "2.9.1+cu128",
+      "device": "cuda",
+      "device_name": "NVIDIA GeForce RTX 3060 Laptop GPU",
+      "numpy": "2.2.6",
+      "pandas": "2.3.3",
+      "sklearn": "1.7.2",
+      "seed": 777,
+      "threads": 4,
+      "n_estimators": 8
+    }
+  },
+  "tabarena-363671-s2026": {
+    "split": {
+      "benchmark": "tabarena",
+      "task": "363671",
+      "dataset": "Fitness_Club",
+      "task_type": "binary",
+      "classes": [
+        "No",
+        "Yes"
+      ],
+      "seed": 2026,
+      "phase": "test",
+      "features": 6,
+      "fit_rows": 1000,
+      "query_rows": 500,
+      "fit_rows_sha256": "0ff8fdc05a9fb715c5966b878371c6914757113cbe2f0e8b6514d5682524053a",
+      "query_rows_sha256": "a430d65aaa35ceb754e4a05b14640f8dcc9332ecb20196f9398b1771a14723c9"
+    },
+    "scores": {
+      "metric": "roc_auc",
+      "value": 0.8091916212946157,
+      "loss": 0.19080837870538425,
+      "secondary_metric": "log_loss",
+      "secondary_value": 0.47905822957881666,
+      "secondary_loss": 0.47905822957881666,
+      "metrics": {
+        "log_loss": 0.47905822957881666,
+        "accuracy": 0.776,
+        "macro_f1": 0.707474038320901,
+        "roc_auc": 0.8091916212946157
+      }
+    },
+    "ops_sha256": "4e9cb6c64b0864698d8373cb3a030532b14728a2f94521011cc6984fd2d7673a",
+    "model": {
+      "checkpoint": "tabicl-classifier-v2-20260212.ckpt",
+      "sha256": "bdc7dbd5e4ff21f8f0456fcf90c6b7cdf72dbea960f2d05b19bec19f9b3d4ed0",
+      "tabicl": "2.2.0",
+      "torch": "2.9.1+cu128",
+      "device": "cuda",
+      "device_name": "NVIDIA GeForce RTX 3060 Laptop GPU",
+      "numpy": "2.2.6",
+      "pandas": "2.3.3",
+      "sklearn": "1.7.2",
+      "seed": 2026,
+      "threads": 4,
+      "n_estimators": 8
+    }
+  },
+  "tabarena-363671-s42": {
+    "split": {
+      "benchmark": "tabarena",
+      "task": "363671",
+      "dataset": "Fitness_Club",
+      "task_type": "binary",
+      "classes": [
+        "No",
+        "Yes"
+      ],
+      "seed": 42,
+      "phase": "test",
+      "features": 6,
+      "fit_rows": 1000,
+      "query_rows": 500,
+      "fit_rows_sha256": "0ff8fdc05a9fb715c5966b878371c6914757113cbe2f0e8b6514d5682524053a",
+      "query_rows_sha256": "a430d65aaa35ceb754e4a05b14640f8dcc9332ecb20196f9398b1771a14723c9"
+    },
+    "scores": {
+      "metric": "roc_auc",
+      "value": 0.80968315184513,
+      "loss": 0.19031684815487004,
+      "secondary_metric": "log_loss",
+      "secondary_value": 0.47928890396668666,
+      "secondary_loss": 0.47928890396668666,
+      "metrics": {
+        "log_loss": 0.47928890396668666,
+        "accuracy": 0.776,
+        "macro_f1": 0.705981182795699,
+        "roc_auc": 0.80968315184513
+      }
+    },
+    "ops_sha256": "ad79424fbbaf9d0db42481030f7546a570c5e23f98d79ff3761a75a1572d772d",
+    "model": {
+      "checkpoint": "tabicl-classifier-v2-20260212.ckpt",
+      "sha256": "bdc7dbd5e4ff21f8f0456fcf90c6b7cdf72dbea960f2d05b19bec19f9b3d4ed0",
+      "tabicl": "2.2.0",
+      "torch": "2.9.1+cu128",
+      "device": "cuda",
+      "device_name": "NVIDIA GeForce RTX 3060 Laptop GPU",
+      "numpy": "2.2.6",
+      "pandas": "2.3.3",
+      "sklearn": "1.7.2",
+      "seed": 42,
+      "threads": 4,
+      "n_estimators": 8
+    }
+  },
+  "tabarena-363674-s2026": {
+    "split": {
+      "benchmark": "tabarena",
+      "task": "363674",
+      "dataset": "hazelnut-spread-contaminant-detection",
+      "task_type": "binary",
+      "classes": [
+        "0",
+        "1"
+      ],
+      "seed": 2026,
+      "phase": "test",
+      "features": 30,
+      "fit_rows": 1600,
+      "query_rows": 800,
+      "fit_rows_sha256": "aeb1df13d52b96aca82fc6a3be18f3d293fd3141704f0f8784e0aeb8aab86dfd",
+      "query_rows_sha256": "deb760047f7a43300fd1612fcc9af77a25bc5d822bada35a821f62e45d123f0d"
+    },
+    "scores": {
+      "metric": "roc_auc",
+      "value": 0.992803125,
+      "loss": 0.0071968749999999915,
+      "secondary_metric": "log_loss",
+      "secondary_value": 0.09606899890488128,
+      "secondary_loss": 0.09606899890488128,
+      "metrics": {
+        "log_loss": 0.09606899890488128,
+        "accuracy": 0.96125,
+        "macro_f1": 0.9612470329759621,
+        "roc_auc": 0.992803125
+      }
+    },
+    "ops_sha256": "857c83b1efc420a4ec3013599d559645479553efd8e6cc5805340a48cd9904d0",
+    "model": {
+      "checkpoint": "tabicl-classifier-v2-20260212.ckpt",
+      "sha256": "bdc7dbd5e4ff21f8f0456fcf90c6b7cdf72dbea960f2d05b19bec19f9b3d4ed0",
+      "tabicl": "2.2.0",
+      "torch": "2.9.1+cu128",
+      "device": "cuda",
+      "device_name": "NVIDIA GeForce RTX 3060 Laptop GPU",
+      "numpy": "2.2.6",
+      "pandas": "2.3.3",
+      "sklearn": "1.7.2",
+      "seed": 2026,
+      "threads": 4,
+      "n_estimators": 8
+    }
+  },
+  "tabarena-363674-s42": {
+    "split": {
+      "benchmark": "tabarena",
+      "task": "363674",
+      "dataset": "hazelnut-spread-contaminant-detection",
+      "task_type": "binary",
+      "classes": [
+        "0",
+        "1"
+      ],
+      "seed": 42,
+      "phase": "test",
+      "features": 30,
+      "fit_rows": 1600,
+      "query_rows": 800,
+      "fit_rows_sha256": "aeb1df13d52b96aca82fc6a3be18f3d293fd3141704f0f8784e0aeb8aab86dfd",
+      "query_rows_sha256": "deb760047f7a43300fd1612fcc9af77a25bc5d822bada35a821f62e45d123f0d"
+    },
+    "scores": {
+      "metric": "roc_auc",
+      "value": 0.9930749999999999,
+      "loss": 0.00692500000000007,
+      "secondary_metric": "log_loss",
+      "secondary_value": 0.09442189536376862,
+      "secondary_loss": 0.09442189536376862,
+      "metrics": {
+        "log_loss": 0.09442189536376862,
+        "accuracy": 0.96125,
+        "macro_f1": 0.9612470329759621,
+        "roc_auc": 0.9930749999999999
+      }
+    },
+    "ops_sha256": "911263d81c76f5dfc24fffd3a55b5874958e635dea26133fbc732af1434a0d35",
+    "model": {
+      "checkpoint": "tabicl-classifier-v2-20260212.ckpt",
+      "sha256": "bdc7dbd5e4ff21f8f0456fcf90c6b7cdf72dbea960f2d05b19bec19f9b3d4ed0",
+      "tabicl": "2.2.0",
+      "torch": "2.9.1+cu128",
+      "device": "cuda",
+      "device_name": "NVIDIA GeForce RTX 3060 Laptop GPU",
+      "numpy": "2.2.6",
+      "pandas": "2.3.3",
+      "sklearn": "1.7.2",
+      "seed": 42,
+      "threads": 4,
+      "n_estimators": 8
+    }
+  },
+  "tabarena-363675-s2026": {
+    "split": {
+      "benchmark": "tabarena",
+      "task": "363675",
+      "dataset": "healthcare_insurance_expenses",
+      "task_type": "regression",
+      "classes": [],
+      "seed": 2026,
+      "phase": "test",
+      "features": 6,
+      "fit_rows": 892,
+      "query_rows": 446,
+      "fit_rows_sha256": "0f0587dd83eed66355886c759c211fb6886a0fad246da1a7e69626eeff0365f5",
+      "query_rows_sha256": "9f2ec0a0ffa85a59128c381cb1341539ad26660662f0682b1844aeb7f633bd87"
+    },
+    "scores": {
+      "metric": "rmse",
+      "value": 4133.257354479461,
+      "loss": 4133.257354479461,
+      "secondary_metric": "mae",
+      "secondary_value": 2382.8516299012053,
+      "secondary_loss": 2382.8516299012053,
+      "metrics": {
+        "rmse": 4133.257354479461,
+        "mae": 2382.8516299012053
+      }
+    },
+    "ops_sha256": "01a612527d409398cb4c65d4e6b0b2270ff6a5d74f1e499679c5d27c70abd05e",
+    "model": {
+      "checkpoint": "tabicl-regressor-v2-20260212.ckpt",
+      "sha256": "0db9cb538f114e79026bf08f45f41ad8dd7ad2de2aaca9a5ca8cd3bd9748ae7a",
+      "tabicl": "2.2.0",
+      "torch": "2.9.1+cu128",
+      "device": "cuda",
+      "device_name": "NVIDIA GeForce RTX 3060 Laptop GPU",
+      "numpy": "2.2.6",
+      "pandas": "2.3.3",
+      "sklearn": "1.7.2",
+      "seed": 2026,
+      "threads": 4,
+      "n_estimators": 8
+    }
+  },
+  "tabarena-363675-s42": {
+    "split": {
+      "benchmark": "tabarena",
+      "task": "363675",
+      "dataset": "healthcare_insurance_expenses",
+      "task_type": "regression",
+      "classes": [],
+      "seed": 42,
+      "phase": "test",
+      "features": 6,
+      "fit_rows": 892,
+      "query_rows": 446,
+      "fit_rows_sha256": "0f0587dd83eed66355886c759c211fb6886a0fad246da1a7e69626eeff0365f5",
+      "query_rows_sha256": "9f2ec0a0ffa85a59128c381cb1341539ad26660662f0682b1844aeb7f633bd87"
+    },
+    "scores": {
+      "metric": "rmse",
+      "value": 4132.432837585938,
+      "loss": 4132.432837585938,
+      "secondary_metric": "mae",
+      "secondary_value": 2451.490196127908,
+      "secondary_loss": 2451.490196127908,
+      "metrics": {
+        "rmse": 4132.432837585938,
+        "mae": 2451.490196127908
+      }
+    },
+    "ops_sha256": "7888ee46523b14c67c4425b4e66019eb90d126cbc060f4dddcea79f6d36a5193",
+    "model": {
+      "checkpoint": "tabicl-regressor-v2-20260212.ckpt",
+      "sha256": "0db9cb538f114e79026bf08f45f41ad8dd7ad2de2aaca9a5ca8cd3bd9748ae7a",
+      "tabicl": "2.2.0",
+      "torch": "2.9.1+cu128",
+      "device": "cuda",
+      "device_name": "NVIDIA GeForce RTX 3060 Laptop GPU",
+      "numpy": "2.2.6",
+      "pandas": "2.3.3",
+      "sklearn": "1.7.2",
+      "seed": 42,
+      "threads": 4,
+      "n_estimators": 8
+    }
+  },
+  "tabarena-363682-s1": {
+    "split": {
+      "benchmark": "tabarena",
+      "task": "363682",
+      "dataset": "Is-this-a-good-customer",
+      "task_type": "binary",
+      "classes": [
+        "No",
+        "Yes"
+      ],
+      "seed": 1,
+      "phase": "test",
+      "features": 13,
+      "fit_rows": 1148,
+      "query_rows": 575,
+      "fit_rows_sha256": "10b7b7dcc832d06bf4452ae4e50060efcaf5a21732817a5da1cd2f48594e211e",
+      "query_rows_sha256": "30b9bc78dd5c6ecf27dfbe80836628bd1845f4b458ff46dcf650415bd2ebb39c"
+    },
+    "scores": {
+      "metric": "roc_auc",
+      "value": 0.7241025183068406,
+      "loss": 0.2758974816931594,
+      "secondary_metric": "log_loss",
+      "secondary_value": 0.3273828256416144,
+      "secondary_loss": 0.3273828256416144,
+      "metrics": {
+        "log_loss": 0.3273828256416144,
+        "accuracy": 0.8834782608695653,
+        "macro_f1": 0.48350292938637063,
+        "roc_auc": 0.7241025183068406
+      }
+    },
+    "ops_sha256": "3124d6e7f06e89d461721651fbe4cf4934b31f4fa3e7cf0356cd0af506b65052",
+    "model": {
+      "checkpoint": "tabicl-classifier-v2-20260212.ckpt",
+      "sha256": "bdc7dbd5e4ff21f8f0456fcf90c6b7cdf72dbea960f2d05b19bec19f9b3d4ed0",
+      "tabicl": "2.2.0",
+      "torch": "2.9.1+cu128",
+      "device": "cuda",
+      "device_name": "NVIDIA GeForce RTX 3060 Laptop GPU",
+      "numpy": "2.2.6",
+      "pandas": "2.3.3",
+      "sklearn": "1.7.2",
+      "seed": 1,
+      "threads": 4,
+      "n_estimators": 8
+    }
+  },
+  "tabarena-363682-s123": {
+    "split": {
+      "benchmark": "tabarena",
+      "task": "363682",
+      "dataset": "Is-this-a-good-customer",
+      "task_type": "binary",
+      "classes": [
+        "No",
+        "Yes"
+      ],
+      "seed": 123,
+      "phase": "test",
+      "features": 13,
+      "fit_rows": 1148,
+      "query_rows": 575,
+      "fit_rows_sha256": "10b7b7dcc832d06bf4452ae4e50060efcaf5a21732817a5da1cd2f48594e211e",
+      "query_rows_sha256": "30b9bc78dd5c6ecf27dfbe80836628bd1845f4b458ff46dcf650415bd2ebb39c"
+    },
+    "scores": {
+      "metric": "roc_auc",
+      "value": 0.7271536583913794,
+      "loss": 0.27284634160862065,
+      "secondary_metric": "log_loss",
+      "secondary_value": 0.3267174043517539,
+      "secondary_loss": 0.3267174043517539,
+      "metrics": {
+        "log_loss": 0.3267174043517539,
+        "accuracy": 0.8782608695652174,
+        "macro_f1": 0.4944991459861348,
+        "roc_auc": 0.7271536583913794
+      }
+    },
+    "ops_sha256": "acd2acc4de244664edebd73123fb1fcde7bafa5a1545e338e9dfd40634d71161",
+    "model": {
+      "checkpoint": "tabicl-classifier-v2-20260212.ckpt",
+      "sha256": "bdc7dbd5e4ff21f8f0456fcf90c6b7cdf72dbea960f2d05b19bec19f9b3d4ed0",
+      "tabicl": "2.2.0",
+      "torch": "2.9.1+cu128",
+      "device": "cuda",
+      "device_name": "NVIDIA GeForce RTX 3060 Laptop GPU",
+      "numpy": "2.2.6",
+      "pandas": "2.3.3",
+      "sklearn": "1.7.2",
+      "seed": 123,
+      "threads": 4,
+      "n_estimators": 8
+    }
+  },
+  "tabarena-363682-s2026": {
+    "split": {
+      "benchmark": "tabarena",
+      "task": "363682",
+      "dataset": "Is-this-a-good-customer",
+      "task_type": "binary",
+      "classes": [
+        "No",
+        "Yes"
+      ],
+      "seed": 2026,
+      "phase": "test",
+      "features": 13,
+      "fit_rows": 1148,
+      "query_rows": 575,
+      "fit_rows_sha256": "10b7b7dcc832d06bf4452ae4e50060efcaf5a21732817a5da1cd2f48594e211e",
+      "query_rows_sha256": "30b9bc78dd5c6ecf27dfbe80836628bd1845f4b458ff46dcf650415bd2ebb39c"
+    },
+    "scores": {
+      "metric": "roc_auc",
+      "value": 0.7307703756623206,
+      "loss": 0.2692296243376794,
+      "secondary_metric": "log_loss",
+      "secondary_value": 0.32538214827316947,
+      "secondary_loss": 0.32538214827316947,
+      "metrics": {
+        "log_loss": 0.32538214827316947,
+        "accuracy": 0.8782608695652174,
+        "macro_f1": 0.5068852298343625,
+        "roc_auc": 0.7307703756623206
+      }
+    },
+    "ops_sha256": "e76465cc216a4d41f150e58083c58429cf5f09f92637f855713fd6034b25b001",
+    "model": {
+      "checkpoint": "tabicl-classifier-v2-20260212.ckpt",
+      "sha256": "bdc7dbd5e4ff21f8f0456fcf90c6b7cdf72dbea960f2d05b19bec19f9b3d4ed0",
+      "tabicl": "2.2.0",
+      "torch": "2.9.1+cu128",
+      "device": "cuda",
+      "device_name": "NVIDIA GeForce RTX 3060 Laptop GPU",
+      "numpy": "2.2.6",
+      "pandas": "2.3.3",
+      "sklearn": "1.7.2",
+      "seed": 2026,
+      "threads": 4,
+      "n_estimators": 8
+    }
+  },
+  "tabarena-363682-s42": {
+    "split": {
+      "benchmark": "tabarena",
+      "task": "363682",
+      "dataset": "Is-this-a-good-customer",
+      "task_type": "binary",
+      "classes": [
+        "No",
+        "Yes"
+      ],
+      "seed": 42,
+      "phase": "test",
+      "features": 13,
+      "fit_rows": 1148,
+      "query_rows": 575,
+      "fit_rows_sha256": "10b7b7dcc832d06bf4452ae4e50060efcaf5a21732817a5da1cd2f48594e211e",
+      "query_rows_sha256": "30b9bc78dd5c6ecf27dfbe80836628bd1845f4b458ff46dcf650415bd2ebb39c"
+    },
+    "scores": {
+      "metric": "roc_auc",
+      "value": 0.7193248794427577,
+      "loss": 0.2806751205572423,
+      "secondary_metric": "log_loss",
+      "secondary_value": 0.330731372464098,
+      "secondary_loss": 0.330731372464098,
+      "metrics": {
+        "log_loss": 0.330731372464098,
+        "accuracy": 0.88,
+        "macro_f1": 0.5079069767441861,
+        "roc_auc": 0.7193248794427577
+      }
+    },
+    "ops_sha256": "53feb88ef625ce03f2431775bc4fcfeea7cbb29d356e67850c81a922a06d558a",
+    "model": {
+      "checkpoint": "tabicl-classifier-v2-20260212.ckpt",
+      "sha256": "bdc7dbd5e4ff21f8f0456fcf90c6b7cdf72dbea960f2d05b19bec19f9b3d4ed0",
+      "tabicl": "2.2.0",
+      "torch": "2.9.1+cu128",
+      "device": "cuda",
+      "device_name": "NVIDIA GeForce RTX 3060 Laptop GPU",
+      "numpy": "2.2.6",
+      "pandas": "2.3.3",
+      "sklearn": "1.7.2",
+      "seed": 42,
+      "threads": 4,
+      "n_estimators": 8
+    }
+  },
+  "tabarena-363682-s7": {
+    "split": {
+      "benchmark": "tabarena",
+      "task": "363682",
+      "dataset": "Is-this-a-good-customer",
+      "task_type": "binary",
+      "classes": [
+        "No",
+        "Yes"
+      ],
+      "seed": 7,
+      "phase": "test",
+      "features": 13,
+      "fit_rows": 1148,
+      "query_rows": 575,
+      "fit_rows_sha256": "10b7b7dcc832d06bf4452ae4e50060efcaf5a21732817a5da1cd2f48594e211e",
+      "query_rows_sha256": "30b9bc78dd5c6ecf27dfbe80836628bd1845f4b458ff46dcf650415bd2ebb39c"
+    },
+    "scores": {
+      "metric": "roc_auc",
+      "value": 0.738122879085551,
+      "loss": 0.26187712091444904,
+      "secondary_metric": "log_loss",
+      "secondary_value": 0.32221081375145916,
+      "secondary_loss": 0.32221081375145916,
+      "metrics": {
+        "log_loss": 0.32221081375145916,
+        "accuracy": 0.8834782608695653,
+        "macro_f1": 0.49712174809748205,
+        "roc_auc": 0.738122879085551
+      }
+    },
+    "ops_sha256": "98b3a7020e38553cc73497eb2e2990de3371b22b62d3426ac5f1fb293e79444d",
+    "model": {
+      "checkpoint": "tabicl-classifier-v2-20260212.ckpt",
+      "sha256": "bdc7dbd5e4ff21f8f0456fcf90c6b7cdf72dbea960f2d05b19bec19f9b3d4ed0",
+      "tabicl": "2.2.0",
+      "torch": "2.9.1+cu128",
+      "device": "cuda",
+      "device_name": "NVIDIA GeForce RTX 3060 Laptop GPU",
+      "numpy": "2.2.6",
+      "pandas": "2.3.3",
+      "sklearn": "1.7.2",
+      "seed": 7,
+      "threads": 4,
+      "n_estimators": 8
+    }
+  },
+  "tabarena-363682-s777": {
+    "split": {
+      "benchmark": "tabarena",
+      "task": "363682",
+      "dataset": "Is-this-a-good-customer",
+      "task_type": "binary",
+      "classes": [
+        "No",
+        "Yes"
+      ],
+      "seed": 777,
+      "phase": "test",
+      "features": 13,
+      "fit_rows": 1148,
+      "query_rows": 575,
+      "fit_rows_sha256": "10b7b7dcc832d06bf4452ae4e50060efcaf5a21732817a5da1cd2f48594e211e",
+      "query_rows_sha256": "30b9bc78dd5c6ecf27dfbe80836628bd1845f4b458ff46dcf650415bd2ebb39c"
+    },
+    "scores": {
+      "metric": "roc_auc",
+      "value": 0.7366047508483657,
+      "loss": 0.26339524915163426,
+      "secondary_metric": "log_loss",
+      "secondary_value": 0.3227189661004643,
+      "secondary_loss": 0.3227189661004643,
+      "metrics": {
+        "log_loss": 0.3227189661004643,
+        "accuracy": 0.8817391304347826,
+        "macro_f1": 0.49623788909503197,
+        "roc_auc": 0.7366047508483657
+      }
+    },
+    "ops_sha256": "54cf272f4056dfc6f5bb00d6f9de073705719b2349c5b3fdfae4abee963f93f1",
+    "model": {
+      "checkpoint": "tabicl-classifier-v2-20260212.ckpt",
+      "sha256": "bdc7dbd5e4ff21f8f0456fcf90c6b7cdf72dbea960f2d05b19bec19f9b3d4ed0",
+      "tabicl": "2.2.0",
+      "torch": "2.9.1+cu128",
+      "device": "cuda",
+      "device_name": "NVIDIA GeForce RTX 3060 Laptop GPU",
+      "numpy": "2.2.6",
+      "pandas": "2.3.3",
+      "sklearn": "1.7.2",
+      "seed": 777,
+      "threads": 4,
+      "n_estimators": 8
+    }
+  },
+  "tabarena-363684-s2026": {
+    "split": {
+      "benchmark": "tabarena",
+      "task": "363684",
+      "dataset": "Marketing_Campaign",
+      "task_type": "binary",
+      "classes": [
+        "No",
+        "Yes"
+      ],
+      "seed": 2026,
+      "phase": "test",
+      "features": 25,
+      "fit_rows": 1493,
+      "query_rows": 747,
+      "fit_rows_sha256": "52f207b201d0264ab3347df1d82403685847876815d49171b2d9218429136258",
+      "query_rows_sha256": "6f37df7c9753432594fb716cec729d0a3172631339e019423ca1eb616beb7986"
+    },
+    "scores": {
+      "metric": "roc_auc",
+      "value": 0.9315612782593915,
+      "loss": 0.0684387217406085,
+      "secondary_metric": "log_loss",
+      "secondary_value": 0.22744865855898527,
+      "secondary_loss": 0.22744865855898527,
+      "metrics": {
+        "log_loss": 0.22744865855898527,
+        "accuracy": 0.8995983935742972,
+        "macro_f1": 0.7807317941833751,
+        "roc_auc": 0.9315612782593915
+      }
+    },
+    "ops_sha256": "e35f8ddb232f16c4344c989b750b581c1b487875392c6fabde4c50e6f51906d4",
+    "model": {
+      "checkpoint": "tabicl-classifier-v2-20260212.ckpt",
+      "sha256": "bdc7dbd5e4ff21f8f0456fcf90c6b7cdf72dbea960f2d05b19bec19f9b3d4ed0",
+      "tabicl": "2.2.0",
+      "torch": "2.9.1+cu128",
+      "device": "cuda",
+      "device_name": "NVIDIA GeForce RTX 3060 Laptop GPU",
+      "numpy": "2.2.6",
+      "pandas": "2.3.3",
+      "sklearn": "1.7.2",
+      "seed": 2026,
+      "threads": 4,
+      "n_estimators": 8
+    }
+  },
+  "tabarena-363684-s42": {
+    "split": {
+      "benchmark": "tabarena",
+      "task": "363684",
+      "dataset": "Marketing_Campaign",
+      "task_type": "binary",
+      "classes": [
+        "No",
+        "Yes"
+      ],
+      "seed": 42,
+      "phase": "test",
+      "features": 25,
+      "fit_rows": 1493,
+      "query_rows": 747,
+      "fit_rows_sha256": "52f207b201d0264ab3347df1d82403685847876815d49171b2d9218429136258",
+      "query_rows_sha256": "6f37df7c9753432594fb716cec729d0a3172631339e019423ca1eb616beb7986"
+    },
+    "scores": {
+      "metric": "roc_auc",
+      "value": 0.930930930930931,
+      "loss": 0.06906906906906896,
+      "secondary_metric": "log_loss",
+      "secondary_value": 0.22653074046941551,
+      "secondary_loss": 0.22653074046941551,
+      "metrics": {
+        "log_loss": 0.22653074046941551,
+        "accuracy": 0.8969210174029452,
+        "macro_f1": 0.7748846420282651,
+        "roc_auc": 0.930930930930931
+      }
+    },
+    "ops_sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+    "model": {
+      "checkpoint": "tabicl-classifier-v2-20260212.ckpt",
+      "sha256": "bdc7dbd5e4ff21f8f0456fcf90c6b7cdf72dbea960f2d05b19bec19f9b3d4ed0",
+      "tabicl": "2.2.0",
+      "torch": "2.9.1+cu128",
+      "device": "cuda",
+      "device_name": "NVIDIA GeForce RTX 3060 Laptop GPU",
+      "numpy": "2.2.6",
+      "pandas": "2.3.3",
+      "sklearn": "1.7.2",
+      "seed": 42,
+      "threads": 4,
+      "n_estimators": 8
+    }
+  },
+  "tabarena-363685-s1": {
+    "split": {
+      "benchmark": "tabarena",
+      "task": "363685",
+      "dataset": "maternal_health_risk",
+      "task_type": "multiclass",
+      "classes": [
+        "high risk",
+        "low risk",
+        "mid risk"
+      ],
+      "seed": 1,
+      "phase": "test",
+      "features": 6,
+      "fit_rows": 676,
+      "query_rows": 338,
+      "fit_rows_sha256": "4cfe7880d97160cbdd545dd37541e02b5fba07fbc07d9b15d8d7b1332e9d019d",
+      "query_rows_sha256": "b950ce7940409f384d85ee28cfe291a7dcadad0fd00d41a2ecbf969c87604529"
+    },
+    "scores": {
+      "metric": "log_loss",
+      "value": 0.35935342214981253,
+      "loss": 0.35935342214981253,
+      "secondary_metric": "macro_f1",
+      "secondary_value": 0.9009164589510658,
+      "secondary_loss": 0.09908354104893424,
+      "metrics": {
+        "log_loss": 0.35935342214981253,
+        "accuracy": 0.8994082840236687,
+        "macro_f1": 0.9009164589510658
+      }
+    },
+    "ops_sha256": "6e6da9a38ae703a5c6b2dcc4b0e2b402aad684fc4cc619112f6130f3b29d65c2",
+    "model": {
+      "checkpoint": "tabicl-classifier-v2-20260212.ckpt",
+      "sha256": "bdc7dbd5e4ff21f8f0456fcf90c6b7cdf72dbea960f2d05b19bec19f9b3d4ed0",
+      "tabicl": "2.2.0",
+      "torch": "2.9.1+cu128",
+      "device": "cuda",
+      "device_name": "NVIDIA GeForce RTX 3060 Laptop GPU",
+      "numpy": "2.2.6",
+      "pandas": "2.3.3",
+      "sklearn": "1.7.2",
+      "seed": 1,
+      "threads": 4,
+      "n_estimators": 8
+    }
+  },
+  "tabarena-363685-s123": {
+    "split": {
+      "benchmark": "tabarena",
+      "task": "363685",
+      "dataset": "maternal_health_risk",
+      "task_type": "multiclass",
+      "classes": [
+        "high risk",
+        "low risk",
+        "mid risk"
+      ],
+      "seed": 123,
+      "phase": "test",
+      "features": 6,
+      "fit_rows": 676,
+      "query_rows": 338,
+      "fit_rows_sha256": "4cfe7880d97160cbdd545dd37541e02b5fba07fbc07d9b15d8d7b1332e9d019d",
+      "query_rows_sha256": "b950ce7940409f384d85ee28cfe291a7dcadad0fd00d41a2ecbf969c87604529"
+    },
+    "scores": {
+      "metric": "log_loss",
+      "value": 0.3497881526574342,
+      "loss": 0.3497881526574342,
+      "secondary_metric": "macro_f1",
+      "secondary_value": 0.8932026534774976,
+      "secondary_loss": 0.10679734652250239,
+      "metrics": {
+        "log_loss": 0.3497881526574342,
+        "accuracy": 0.8905325443786982,
+        "macro_f1": 0.8932026534774976
+      }
+    },
+    "ops_sha256": "4043bbb514d902caa12f32ddc0cf4399b458e376fb86cd9ccd0a72c12d213966",
+    "model": {
+      "checkpoint": "tabicl-classifier-v2-20260212.ckpt",
+      "sha256": "bdc7dbd5e4ff21f8f0456fcf90c6b7cdf72dbea960f2d05b19bec19f9b3d4ed0",
+      "tabicl": "2.2.0",
+      "torch": "2.9.1+cu128",
+      "device": "cuda",
+      "device_name": "NVIDIA GeForce RTX 3060 Laptop GPU",
+      "numpy": "2.2.6",
+      "pandas": "2.3.3",
+      "sklearn": "1.7.2",
+      "seed": 123,
+      "threads": 4,
+      "n_estimators": 8
+    }
+  },
+  "tabarena-363685-s2026": {
+    "split": {
+      "benchmark": "tabarena",
+      "task": "363685",
+      "dataset": "maternal_health_risk",
+      "task_type": "multiclass",
+      "classes": [
+        "high risk",
+        "low risk",
+        "mid risk"
+      ],
+      "seed": 2026,
+      "phase": "test",
+      "features": 6,
+      "fit_rows": 676,
+      "query_rows": 338,
+      "fit_rows_sha256": "4cfe7880d97160cbdd545dd37541e02b5fba07fbc07d9b15d8d7b1332e9d019d",
+      "query_rows_sha256": "b950ce7940409f384d85ee28cfe291a7dcadad0fd00d41a2ecbf969c87604529"
+    },
+    "scores": {
+      "metric": "log_loss",
+      "value": 0.3553534305452737,
+      "loss": 0.3553534305452737,
+      "secondary_metric": "macro_f1",
+      "secondary_value": 0.8931165205822637,
+      "secondary_loss": 0.10688347941773635,
+      "metrics": {
+        "log_loss": 0.3553534305452737,
+        "accuracy": 0.8905325443786982,
+        "macro_f1": 0.8931165205822637
+      }
+    },
+    "ops_sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+    "model": {
+      "checkpoint": "tabicl-classifier-v2-20260212.ckpt",
+      "sha256": "bdc7dbd5e4ff21f8f0456fcf90c6b7cdf72dbea960f2d05b19bec19f9b3d4ed0",
+      "tabicl": "2.2.0",
+      "torch": "2.9.1+cu128",
+      "device": "cuda",
+      "device_name": "NVIDIA GeForce RTX 3060 Laptop GPU",
+      "numpy": "2.2.6",
+      "pandas": "2.3.3",
+      "sklearn": "1.7.2",
+      "seed": 2026,
+      "threads": 4,
+      "n_estimators": 8
+    }
+  },
+  "tabarena-363685-s42": {
+    "split": {
+      "benchmark": "tabarena",
+      "task": "363685",
+      "dataset": "maternal_health_risk",
+      "task_type": "multiclass",
+      "classes": [
+        "high risk",
+        "low risk",
+        "mid risk"
+      ],
+      "seed": 42,
+      "phase": "test",
+      "features": 6,
+      "fit_rows": 676,
+      "query_rows": 338,
+      "fit_rows_sha256": "4cfe7880d97160cbdd545dd37541e02b5fba07fbc07d9b15d8d7b1332e9d019d",
+      "query_rows_sha256": "b950ce7940409f384d85ee28cfe291a7dcadad0fd00d41a2ecbf969c87604529"
+    },
+    "scores": {
+      "metric": "log_loss",
+      "value": 0.3551814542947719,
+      "loss": 0.3551814542947719,
+      "secondary_metric": "macro_f1",
+      "secondary_value": 0.890035537774402,
+      "secondary_loss": 0.10996446222559797,
+      "metrics": {
+        "log_loss": 0.3551814542947719,
+        "accuracy": 0.8875739644970414,
+        "macro_f1": 0.890035537774402
+      }
+    },
+    "ops_sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+    "model": {
+      "checkpoint": "tabicl-classifier-v2-20260212.ckpt",
+      "sha256": "bdc7dbd5e4ff21f8f0456fcf90c6b7cdf72dbea960f2d05b19bec19f9b3d4ed0",
+      "tabicl": "2.2.0",
+      "torch": "2.9.1+cu128",
+      "device": "cuda",
+      "device_name": "NVIDIA GeForce RTX 3060 Laptop GPU",
+      "numpy": "2.2.6",
+      "pandas": "2.3.3",
+      "sklearn": "1.7.2",
+      "seed": 42,
+      "threads": 4,
+      "n_estimators": 8
+    }
+  },
+  "tabarena-363685-s7": {
+    "split": {
+      "benchmark": "tabarena",
+      "task": "363685",
+      "dataset": "maternal_health_risk",
+      "task_type": "multiclass",
+      "classes": [
+        "high risk",
+        "low risk",
+        "mid risk"
+      ],
+      "seed": 7,
+      "phase": "test",
+      "features": 6,
+      "fit_rows": 676,
+      "query_rows": 338,
+      "fit_rows_sha256": "4cfe7880d97160cbdd545dd37541e02b5fba07fbc07d9b15d8d7b1332e9d019d",
+      "query_rows_sha256": "b950ce7940409f384d85ee28cfe291a7dcadad0fd00d41a2ecbf969c87604529"
+    },
+    "scores": {
+      "metric": "log_loss",
+      "value": 0.3557181041269265,
+      "loss": 0.3557181041269265,
+      "secondary_metric": "macro_f1",
+      "secondary_value": 0.8932026534774976,
+      "secondary_loss": 0.10679734652250239,
+      "metrics": {
+        "log_loss": 0.3557181041269265,
+        "accuracy": 0.8905325443786982,
+        "macro_f1": 0.8932026534774976
+      }
+    },
+    "ops_sha256": "37f1ef537bc1c367eab031bcae16c5d41b609e941f0ad360dcddc6cb000d4d19",
+    "model": {
+      "checkpoint": "tabicl-classifier-v2-20260212.ckpt",
+      "sha256": "bdc7dbd5e4ff21f8f0456fcf90c6b7cdf72dbea960f2d05b19bec19f9b3d4ed0",
+      "tabicl": "2.2.0",
+      "torch": "2.9.1+cu128",
+      "device": "cuda",
+      "device_name": "NVIDIA GeForce RTX 3060 Laptop GPU",
+      "numpy": "2.2.6",
+      "pandas": "2.3.3",
+      "sklearn": "1.7.2",
+      "seed": 7,
+      "threads": 4,
+      "n_estimators": 8
+    }
+  },
+  "tabarena-363685-s777": {
+    "split": {
+      "benchmark": "tabarena",
+      "task": "363685",
+      "dataset": "maternal_health_risk",
+      "task_type": "multiclass",
+      "classes": [
+        "high risk",
+        "low risk",
+        "mid risk"
+      ],
+      "seed": 777,
+      "phase": "test",
+      "features": 6,
+      "fit_rows": 676,
+      "query_rows": 338,
+      "fit_rows_sha256": "4cfe7880d97160cbdd545dd37541e02b5fba07fbc07d9b15d8d7b1332e9d019d",
+      "query_rows_sha256": "b950ce7940409f384d85ee28cfe291a7dcadad0fd00d41a2ecbf969c87604529"
+    },
+    "scores": {
+      "metric": "log_loss",
+      "value": 0.3581211185753992,
+      "loss": 0.3581211185753992,
+      "secondary_metric": "macro_f1",
+      "secondary_value": 0.8932026534774976,
+      "secondary_loss": 0.10679734652250239,
+      "metrics": {
+        "log_loss": 0.3581211185753992,
+        "accuracy": 0.8905325443786982,
+        "macro_f1": 0.8932026534774976
+      }
+    },
+    "ops_sha256": "12095d2c9ff9d3e728558393de2514e4411024e8a34b580a9618a476a3ebc007",
+    "model": {
+      "checkpoint": "tabicl-classifier-v2-20260212.ckpt",
+      "sha256": "bdc7dbd5e4ff21f8f0456fcf90c6b7cdf72dbea960f2d05b19bec19f9b3d4ed0",
+      "tabicl": "2.2.0",
+      "torch": "2.9.1+cu128",
+      "device": "cuda",
+      "device_name": "NVIDIA GeForce RTX 3060 Laptop GPU",
+      "numpy": "2.2.6",
+      "pandas": "2.3.3",
+      "sklearn": "1.7.2",
+      "seed": 777,
+      "threads": 4,
+      "n_estimators": 8
+    }
+  },
+  "tabarena-363686-s2026": {
+    "split": {
+      "benchmark": "tabarena",
+      "task": "363686",
+      "dataset": "miami_housing",
+      "task_type": "regression",
+      "classes": [],
+      "seed": 2026,
+      "phase": "test",
+      "features": 15,
+      "fit_rows": 9184,
+      "query_rows": 4592,
+      "fit_rows_sha256": "6304ffd631d9a9bcbe5839f397d769d146f4a63266d5f4b8009b49b3d93c9294",
+      "query_rows_sha256": "cd19ec00d4ddf54fa08795fa689741b8fb3c96147c185050a53670bb52940940"
+    },
+    "scores": {
+      "metric": "rmse",
+      "value": 78454.03501717659,
+      "loss": 78454.03501717659,
+      "secondary_metric": "mae",
+      "secondary_value": 37704.316196986605,
+      "secondary_loss": 37704.316196986605,
+      "metrics": {
+        "rmse": 78454.03501717659,
+        "mae": 37704.316196986605
+      }
+    },
+    "ops_sha256": "3a41c90cb8b88503543e38b4bc816c47639380a3d6dfcbf78fa9b3a8681ebc7e",
+    "model": {
+      "checkpoint": "tabicl-regressor-v2-20260212.ckpt",
+      "sha256": "0db9cb538f114e79026bf08f45f41ad8dd7ad2de2aaca9a5ca8cd3bd9748ae7a",
+      "tabicl": "2.2.0",
+      "torch": "2.9.1+cu128",
+      "device": "cuda",
+      "device_name": "NVIDIA GeForce RTX 3060 Laptop GPU",
+      "numpy": "2.2.6",
+      "pandas": "2.3.3",
+      "sklearn": "1.7.2",
+      "seed": 2026,
+      "threads": 4,
+      "n_estimators": 8
+    }
+  },
+  "tabarena-363686-s42": {
+    "split": {
+      "benchmark": "tabarena",
+      "task": "363686",
+      "dataset": "miami_housing",
+      "task_type": "regression",
+      "classes": [],
+      "seed": 42,
+      "phase": "test",
+      "features": 15,
+      "fit_rows": 9184,
+      "query_rows": 4592,
+      "fit_rows_sha256": "6304ffd631d9a9bcbe5839f397d769d146f4a63266d5f4b8009b49b3d93c9294",
+      "query_rows_sha256": "cd19ec00d4ddf54fa08795fa689741b8fb3c96147c185050a53670bb52940940"
+    },
+    "scores": {
+      "metric": "rmse",
+      "value": 78306.34928566105,
+      "loss": 78306.34928566105,
+      "secondary_metric": "mae",
+      "secondary_value": 37679.39182783918,
+      "secondary_loss": 37679.39182783918,
+      "metrics": {
+        "rmse": 78306.34928566105,
+        "mae": 37679.39182783918
+      }
+    },
+    "ops_sha256": "8991ec08b8c44c5b706dc843b59304bb154512eec07380b94f3268e88bb9d1f7",
+    "model": {
+      "checkpoint": "tabicl-regressor-v2-20260212.ckpt",
+      "sha256": "0db9cb538f114e79026bf08f45f41ad8dd7ad2de2aaca9a5ca8cd3bd9748ae7a",
+      "tabicl": "2.2.0",
+      "torch": "2.9.1+cu128",
+      "device": "cuda",
+      "device_name": "NVIDIA GeForce RTX 3060 Laptop GPU",
+      "numpy": "2.2.6",
+      "pandas": "2.3.3",
+      "sklearn": "1.7.2",
+      "seed": 42,
+      "threads": 4,
+      "n_estimators": 8
+    }
+  },
+  "tabarena-363694-s1": {
+    "split": {
+      "benchmark": "tabarena",
+      "task": "363694",
+      "dataset": "polish_companies_bankruptcy",
+      "task_type": "binary",
+      "classes": [
+        "No",
+        "Yes"
+      ],
+      "seed": 1,
+      "phase": "test",
+      "features": 64,
+      "fit_rows": 3940,
+      "query_rows": 1970,
+      "fit_rows_sha256": "0a15ad1c59d3af2a852f2b027dccff29b69b372936c0ea8fa472eb731cc07286",
+      "query_rows_sha256": "71224f8a7fb2d00f6a836a828b1d2fa099e3207f1dc3500fb5f9de7cb003503e"
+    },
+    "scores": {
+      "metric": "roc_auc",
+      "value": 0.9857832445955481,
+      "loss": 0.014216755404451886,
+      "secondary_metric": "log_loss",
+      "secondary_value": 0.05722989514431124,
+      "secondary_loss": 0.05722989514431124,
+      "metrics": {
+        "log_loss": 0.05722989514431124,
+        "accuracy": 0.9822335025380711,
+        "macro_f1": 0.922654883735539,
+        "roc_auc": 0.9857832445955481
+      }
+    },
+    "ops_sha256": "6a23c996f42b1b948ea99b97518a8413edca71ec2fb553e3541a58af4109a68f",
+    "model": {
+      "checkpoint": "tabicl-classifier-v2-20260212.ckpt",
+      "sha256": "bdc7dbd5e4ff21f8f0456fcf90c6b7cdf72dbea960f2d05b19bec19f9b3d4ed0",
+      "tabicl": "2.2.0",
+      "torch": "2.9.1+cu128",
+      "device": "cuda",
+      "device_name": "NVIDIA GeForce RTX 3060 Laptop GPU",
+      "numpy": "2.2.6",
+      "pandas": "2.3.3",
+      "sklearn": "1.7.2",
+      "seed": 1,
+      "threads": 4,
+      "n_estimators": 8
+    }
+  },
+  "tabarena-363694-s123": {
+    "split": {
+      "benchmark": "tabarena",
+      "task": "363694",
+      "dataset": "polish_companies_bankruptcy",
+      "task_type": "binary",
+      "classes": [
+        "No",
+        "Yes"
+      ],
+      "seed": 123,
+      "phase": "test",
+      "features": 64,
+      "fit_rows": 3940,
+      "query_rows": 1970,
+      "fit_rows_sha256": "0a15ad1c59d3af2a852f2b027dccff29b69b372936c0ea8fa472eb731cc07286",
+      "query_rows_sha256": "71224f8a7fb2d00f6a836a828b1d2fa099e3207f1dc3500fb5f9de7cb003503e"
+    },
+    "scores": {
+      "metric": "roc_auc",
+      "value": 0.9872666623901469,
+      "loss": 0.012733337609853068,
+      "secondary_metric": "log_loss",
+      "secondary_value": 0.05564017983204334,
+      "secondary_loss": 0.05564017983204334,
+      "metrics": {
+        "log_loss": 0.05564017983204334,
+        "accuracy": 0.9817258883248731,
+        "macro_f1": 0.9207523387669905,
+        "roc_auc": 0.9872666623901469
+      }
+    },
+    "ops_sha256": "3959eda461f558267d73bcff8c8aa7872b8b0e000e6dd9349398feeb9a3c12eb",
+    "model": {
+      "checkpoint": "tabicl-classifier-v2-20260212.ckpt",
+      "sha256": "bdc7dbd5e4ff21f8f0456fcf90c6b7cdf72dbea960f2d05b19bec19f9b3d4ed0",
+      "tabicl": "2.2.0",
+      "torch": "2.9.1+cu128",
+      "device": "cuda",
+      "device_name": "NVIDIA GeForce RTX 3060 Laptop GPU",
+      "numpy": "2.2.6",
+      "pandas": "2.3.3",
+      "sklearn": "1.7.2",
+      "seed": 123,
+      "threads": 4,
+      "n_estimators": 8
+    }
+  },
+  "tabarena-363694-s2026": {
+    "split": {
+      "benchmark": "tabarena",
+      "task": "363694",
+      "dataset": "polish_companies_bankruptcy",
+      "task_type": "binary",
+      "classes": [
+        "No",
+        "Yes"
+      ],
+      "seed": 2026,
+      "phase": "test",
+      "features": 64,
+      "fit_rows": 3940,
+      "query_rows": 1970,
+      "fit_rows_sha256": "0a15ad1c59d3af2a852f2b027dccff29b69b372936c0ea8fa472eb731cc07286",
+      "query_rows_sha256": "71224f8a7fb2d00f6a836a828b1d2fa099e3207f1dc3500fb5f9de7cb003503e"
+    },
+    "scores": {
+      "metric": "roc_auc",
+      "value": 0.9864006671370839,
+      "loss": 0.013599332862916147,
+      "secondary_metric": "log_loss",
+      "secondary_value": 0.05663979511564812,
+      "secondary_loss": 0.05663979511564812,
+      "metrics": {
+        "log_loss": 0.05663979511564812,
+        "accuracy": 0.983248730964467,
+        "macro_f1": 0.9276356872606084,
+        "roc_auc": 0.9864006671370839
+      }
+    },
+    "ops_sha256": "f9301de1f0f9e34b1f9c91ce9835f7efcb0245646a1fbd49146d99d10a4fee74",
+    "model": {
+      "checkpoint": "tabicl-classifier-v2-20260212.ckpt",
+      "sha256": "bdc7dbd5e4ff21f8f0456fcf90c6b7cdf72dbea960f2d05b19bec19f9b3d4ed0",
+      "tabicl": "2.2.0",
+      "torch": "2.9.1+cu128",
+      "device": "cuda",
+      "device_name": "NVIDIA GeForce RTX 3060 Laptop GPU",
+      "numpy": "2.2.6",
+      "pandas": "2.3.3",
+      "sklearn": "1.7.2",
+      "seed": 2026,
+      "threads": 4,
+      "n_estimators": 8
+    }
+  },
+  "tabarena-363694-s42": {
+    "split": {
+      "benchmark": "tabarena",
+      "task": "363694",
+      "dataset": "polish_companies_bankruptcy",
+      "task_type": "binary",
+      "classes": [
+        "No",
+        "Yes"
+      ],
+      "seed": 42,
+      "phase": "test",
+      "features": 64,
+      "fit_rows": 3940,
+      "query_rows": 1970,
+      "fit_rows_sha256": "0a15ad1c59d3af2a852f2b027dccff29b69b372936c0ea8fa472eb731cc07286",
+      "query_rows_sha256": "71224f8a7fb2d00f6a836a828b1d2fa099e3207f1dc3500fb5f9de7cb003503e"
+    },
+    "scores": {
+      "metric": "roc_auc",
+      "value": 0.9858754570530502,
+      "loss": 0.014124542946949759,
+      "secondary_metric": "log_loss",
+      "secondary_value": 0.06083269698588894,
+      "secondary_loss": 0.06083269698588894,
+      "metrics": {
+        "log_loss": 0.06083269698588894,
+        "accuracy": 0.9802030456852792,
+        "macro_f1": 0.913141195583236,
+        "roc_auc": 0.9858754570530502
+      }
+    },
+    "ops_sha256": "05f0519763ab5b6d4f342fb148765dfa9514ec8225097a4b6d8e48664b8366ff",
+    "model": {
+      "checkpoint": "tabicl-classifier-v2-20260212.ckpt",
+      "sha256": "bdc7dbd5e4ff21f8f0456fcf90c6b7cdf72dbea960f2d05b19bec19f9b3d4ed0",
+      "tabicl": "2.2.0",
+      "torch": "2.9.1+cu128",
+      "device": "cuda",
+      "device_name": "NVIDIA GeForce RTX 3060 Laptop GPU",
+      "numpy": "2.2.6",
+      "pandas": "2.3.3",
+      "sklearn": "1.7.2",
+      "seed": 42,
+      "threads": 4,
+      "n_estimators": 8
+    }
+  },
+  "tabarena-363694-s7": {
+    "split": {
+      "benchmark": "tabarena",
+      "task": "363694",
+      "dataset": "polish_companies_bankruptcy",
+      "task_type": "binary",
+      "classes": [
+        "No",
+        "Yes"
+      ],
+      "seed": 7,
+      "phase": "test",
+      "features": 64,
+      "fit_rows": 3940,
+      "query_rows": 1970,
+      "fit_rows_sha256": "0a15ad1c59d3af2a852f2b027dccff29b69b372936c0ea8fa472eb731cc07286",
+      "query_rows_sha256": "71224f8a7fb2d00f6a836a828b1d2fa099e3207f1dc3500fb5f9de7cb003503e"
+    },
+    "scores": {
+      "metric": "roc_auc",
+      "value": 0.9864167040862146,
+      "loss": 0.013583295913785376,
+      "secondary_metric": "log_loss",
+      "secondary_value": 0.05829636694150527,
+      "secondary_loss": 0.05829636694150527,
+      "metrics": {
+        "log_loss": 0.05829636694150527,
+        "accuracy": 0.9807106598984772,
+        "macro_f1": 0.9156981981981982,
+        "roc_auc": 0.9864167040862146
+      }
+    },
+    "ops_sha256": "e32c28d93701e898908b6418df5224904e934f6b8a55b5ff9b0df622c1d71443",
+    "model": {
+      "checkpoint": "tabicl-classifier-v2-20260212.ckpt",
+      "sha256": "bdc7dbd5e4ff21f8f0456fcf90c6b7cdf72dbea960f2d05b19bec19f9b3d4ed0",
+      "tabicl": "2.2.0",
+      "torch": "2.9.1+cu128",
+      "device": "cuda",
+      "device_name": "NVIDIA GeForce RTX 3060 Laptop GPU",
+      "numpy": "2.2.6",
+      "pandas": "2.3.3",
+      "sklearn": "1.7.2",
+      "seed": 7,
+      "threads": 4,
+      "n_estimators": 8
+    }
+  },
+  "tabarena-363694-s777": {
+    "split": {
+      "benchmark": "tabarena",
+      "task": "363694",
+      "dataset": "polish_companies_bankruptcy",
+      "task_type": "binary",
+      "classes": [
+        "No",
+        "Yes"
+      ],
+      "seed": 777,
+      "phase": "test",
+      "features": 64,
+      "fit_rows": 3940,
+      "query_rows": 1970,
+      "fit_rows_sha256": "0a15ad1c59d3af2a852f2b027dccff29b69b372936c0ea8fa472eb731cc07286",
+      "query_rows_sha256": "71224f8a7fb2d00f6a836a828b1d2fa099e3207f1dc3500fb5f9de7cb003503e"
+    },
+    "scores": {
+      "metric": "roc_auc",
+      "value": 0.9856148566296747,
+      "loss": 0.01438514337032526,
+      "secondary_metric": "log_loss",
+      "secondary_value": 0.0631175173767911,
+      "secondary_loss": 0.0631175173767911,
+      "metrics": {
+        "log_loss": 0.0631175173767911,
+        "accuracy": 0.9786802030456853,
+        "macro_f1": 0.9068243243243244,
+        "roc_auc": 0.9856148566296747
+      }
+    },
+    "ops_sha256": "9477ee294fd9a7e6bc5370429910cb1bc66757e74d48ad967bedf5fa98370be1",
+    "model": {
+      "checkpoint": "tabicl-classifier-v2-20260212.ckpt",
+      "sha256": "bdc7dbd5e4ff21f8f0456fcf90c6b7cdf72dbea960f2d05b19bec19f9b3d4ed0",
+      "tabicl": "2.2.0",
+      "torch": "2.9.1+cu128",
+      "device": "cuda",
+      "device_name": "NVIDIA GeForce RTX 3060 Laptop GPU",
+      "numpy": "2.2.6",
+      "pandas": "2.3.3",
+      "sklearn": "1.7.2",
+      "seed": 777,
+      "threads": 4,
+      "n_estimators": 8
+    }
+  },
+  "tabarena-363696-s2026": {
+    "split": {
+      "benchmark": "tabarena",
+      "task": "363696",
+      "dataset": "qsar-biodeg",
+      "task_type": "binary",
+      "classes": [
+        "No",
+        "Yes"
+      ],
+      "seed": 2026,
+      "phase": "test",
+      "features": 41,
+      "fit_rows": 702,
+      "query_rows": 352,
+      "fit_rows_sha256": "e063d0e27b9aabdee5e0524ce97eabd87cbcb0a5c48c760316db1627a6379f5c",
+      "query_rows_sha256": "84361f756a51ceb1f1a30d64964037c6a48eeb0524e099faaf3bc6472735fb77"
+    },
+    "scores": {
+      "metric": "roc_auc",
+      "value": 0.9363075702383958,
+      "loss": 0.06369242976160416,
+      "secondary_metric": "log_loss",
+      "secondary_value": 0.30708404276369183,
+      "secondary_loss": 0.30708404276369183,
+      "metrics": {
+        "log_loss": 0.30708404276369183,
+        "accuracy": 0.8948863636363636,
+        "macro_f1": 0.8785788202828562,
+        "roc_auc": 0.9363075702383958
+      }
+    },
+    "ops_sha256": "95bce977ff071d384b6ef8f59fb42797afa9f107fcb5c23d1171812c157f0b8e",
+    "model": {
+      "checkpoint": "tabicl-classifier-v2-20260212.ckpt",
+      "sha256": "bdc7dbd5e4ff21f8f0456fcf90c6b7cdf72dbea960f2d05b19bec19f9b3d4ed0",
+      "tabicl": "2.2.0",
+      "torch": "2.9.1+cu128",
+      "device": "cuda",
+      "device_name": "NVIDIA GeForce RTX 3060 Laptop GPU",
+      "numpy": "2.2.6",
+      "pandas": "2.3.3",
+      "sklearn": "1.7.2",
+      "seed": 2026,
+      "threads": 4,
+      "n_estimators": 8
+    }
+  },
+  "tabarena-363696-s42": {
+    "split": {
+      "benchmark": "tabarena",
+      "task": "363696",
+      "dataset": "qsar-biodeg",
+      "task_type": "binary",
+      "classes": [
+        "No",
+        "Yes"
+      ],
+      "seed": 42,
+      "phase": "test",
+      "features": 41,
+      "fit_rows": 702,
+      "query_rows": 352,
+      "fit_rows_sha256": "e063d0e27b9aabdee5e0524ce97eabd87cbcb0a5c48c760316db1627a6379f5c",
+      "query_rows_sha256": "84361f756a51ceb1f1a30d64964037c6a48eeb0524e099faaf3bc6472735fb77"
+    },
+    "scores": {
+      "metric": "roc_auc",
+      "value": 0.9352255923828758,
+      "loss": 0.06477440761712416,
+      "secondary_metric": "log_loss",
+      "secondary_value": 0.3084617398568213,
+      "secondary_loss": 0.3084617398568213,
+      "metrics": {
+        "log_loss": 0.3084617398568213,
+        "accuracy": 0.8977272727272727,
+        "macro_f1": 0.8821428571428571,
+        "roc_auc": 0.9352255923828758
+      }
+    },
+    "ops_sha256": "432557378d23281f1f3a7f7203521eff38fbfefa36d89af1230bba4e622721d1",
+    "model": {
+      "checkpoint": "tabicl-classifier-v2-20260212.ckpt",
+      "sha256": "bdc7dbd5e4ff21f8f0456fcf90c6b7cdf72dbea960f2d05b19bec19f9b3d4ed0",
+      "tabicl": "2.2.0",
+      "torch": "2.9.1+cu128",
+      "device": "cuda",
+      "device_name": "NVIDIA GeForce RTX 3060 Laptop GPU",
+      "numpy": "2.2.6",
+      "pandas": "2.3.3",
+      "sklearn": "1.7.2",
+      "seed": 42,
+      "threads": 4,
+      "n_estimators": 8
+    }
+  },
+  "tabarena-363698-s2026": {
+    "split": {
+      "benchmark": "tabarena",
+      "task": "363698",
+      "dataset": "QSAR_fish_toxicity",
+      "task_type": "regression",
+      "classes": [],
+      "seed": 2026,
+      "phase": "test",
+      "features": 6,
+      "fit_rows": 604,
+      "query_rows": 303,
+      "fit_rows_sha256": "410b6ea4c17a7be3c8e1e5b2360f924953a1a623d6d936d13f1b24f490b73e0a",
+      "query_rows_sha256": "8f8548a3d59928cdc809bcb239c9c065f12db03730f3b34db2a0346df982528b"
+    },
+    "scores": {
+      "metric": "rmse",
+      "value": 0.8911131075705947,
+      "loss": 0.8911131075705947,
+      "secondary_metric": "mae",
+      "secondary_value": 0.6301358022973089,
+      "secondary_loss": 0.6301358022973089,
+      "metrics": {
+        "rmse": 0.8911131075705947,
+        "mae": 0.6301358022973089
+      }
+    },
+    "ops_sha256": "a8fb608cdbc570f7672cbc590e031249c6c7e36fb8de2eccdb339c4a8f96f306",
+    "model": {
+      "checkpoint": "tabicl-regressor-v2-20260212.ckpt",
+      "sha256": "0db9cb538f114e79026bf08f45f41ad8dd7ad2de2aaca9a5ca8cd3bd9748ae7a",
+      "tabicl": "2.2.0",
+      "torch": "2.9.1+cu128",
+      "device": "cuda",
+      "device_name": "NVIDIA GeForce RTX 3060 Laptop GPU",
+      "numpy": "2.2.6",
+      "pandas": "2.3.3",
+      "sklearn": "1.7.2",
+      "seed": 2026,
+      "threads": 4,
+      "n_estimators": 8
+    }
+  },
+  "tabarena-363698-s42": {
+    "split": {
+      "benchmark": "tabarena",
+      "task": "363698",
+      "dataset": "QSAR_fish_toxicity",
+      "task_type": "regression",
+      "classes": [],
+      "seed": 42,
+      "phase": "test",
+      "features": 6,
+      "fit_rows": 604,
+      "query_rows": 303,
+      "fit_rows_sha256": "410b6ea4c17a7be3c8e1e5b2360f924953a1a623d6d936d13f1b24f490b73e0a",
+      "query_rows_sha256": "8f8548a3d59928cdc809bcb239c9c065f12db03730f3b34db2a0346df982528b"
+    },
+    "scores": {
+      "metric": "rmse",
+      "value": 0.8937677470289703,
+      "loss": 0.8937677470289703,
+      "secondary_metric": "mae",
+      "secondary_value": 0.629112908511272,
+      "secondary_loss": 0.629112908511272,
+      "metrics": {
+        "rmse": 0.8937677470289703,
+        "mae": 0.629112908511272
+      }
+    },
+    "ops_sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+    "model": {
+      "checkpoint": "tabicl-regressor-v2-20260212.ckpt",
+      "sha256": "0db9cb538f114e79026bf08f45f41ad8dd7ad2de2aaca9a5ca8cd3bd9748ae7a",
+      "tabicl": "2.2.0",
+      "torch": "2.9.1+cu128",
+      "device": "cuda",
+      "device_name": "NVIDIA GeForce RTX 3060 Laptop GPU",
+      "numpy": "2.2.6",
+      "pandas": "2.3.3",
+      "sklearn": "1.7.2",
+      "seed": 42,
+      "threads": 4,
+      "n_estimators": 8
+    }
+  },
+  "tabarena-363702-s2026": {
+    "split": {
+      "benchmark": "tabarena",
+      "task": "363702",
+      "dataset": "splice",
+      "task_type": "multiclass",
+      "classes": [
+        "EI",
+        "IE",
+        "N"
+      ],
+      "seed": 2026,
+      "phase": "test",
+      "features": 60,
+      "fit_rows": 2126,
+      "query_rows": 1064,
+      "fit_rows_sha256": "292d8d9629c716c5a2b406e4affb4b12ed993fd6d51c879bb2f698638738ab7b",
+      "query_rows_sha256": "b014dbabdfb5247cb34294f444d438d825bf3eea5670253068895a5306ee2a74"
+    },
+    "scores": {
+      "metric": "log_loss",
+      "value": 0.07279403881935517,
+      "loss": 0.07279403881935517,
+      "secondary_metric": "macro_f1",
+      "secondary_value": 0.9758821368943443,
+      "secondary_loss": 0.024117863105655668,
+      "metrics": {
+        "log_loss": 0.07279403881935517,
+        "accuracy": 0.9774436090225563,
+        "macro_f1": 0.9758821368943443
+      }
+    },
+    "ops_sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+    "model": {
+      "checkpoint": "tabicl-classifier-v2-20260212.ckpt",
+      "sha256": "bdc7dbd5e4ff21f8f0456fcf90c6b7cdf72dbea960f2d05b19bec19f9b3d4ed0",
+      "tabicl": "2.2.0",
+      "torch": "2.9.1+cu128",
+      "device": "cuda",
+      "device_name": "NVIDIA GeForce RTX 3060 Laptop GPU",
+      "numpy": "2.2.6",
+      "pandas": "2.3.3",
+      "sklearn": "1.7.2",
+      "seed": 2026,
+      "threads": 4,
+      "n_estimators": 8
+    }
+  },
+  "tabarena-363702-s42": {
+    "split": {
+      "benchmark": "tabarena",
+      "task": "363702",
+      "dataset": "splice",
+      "task_type": "multiclass",
+      "classes": [
+        "EI",
+        "IE",
+        "N"
+      ],
+      "seed": 42,
+      "phase": "test",
+      "features": 60,
+      "fit_rows": 2126,
+      "query_rows": 1064,
+      "fit_rows_sha256": "292d8d9629c716c5a2b406e4affb4b12ed993fd6d51c879bb2f698638738ab7b",
+      "query_rows_sha256": "b014dbabdfb5247cb34294f444d438d825bf3eea5670253068895a5306ee2a74"
+    },
+    "scores": {
+      "metric": "log_loss",
+      "value": 0.07213865677270558,
+      "loss": 0.07213865677270558,
+      "secondary_metric": "macro_f1",
+      "secondary_value": 0.9771786244516122,
+      "secondary_loss": 0.022821375548387812,
+      "metrics": {
+        "log_loss": 0.07213865677270558,
+        "accuracy": 0.9783834586466166,
+        "macro_f1": 0.9771786244516122
+      }
+    },
+    "ops_sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+    "model": {
+      "checkpoint": "tabicl-classifier-v2-20260212.ckpt",
+      "sha256": "bdc7dbd5e4ff21f8f0456fcf90c6b7cdf72dbea960f2d05b19bec19f9b3d4ed0",
+      "tabicl": "2.2.0",
+      "torch": "2.9.1+cu128",
+      "device": "cuda",
+      "device_name": "NVIDIA GeForce RTX 3060 Laptop GPU",
+      "numpy": "2.2.6",
+      "pandas": "2.3.3",
+      "sklearn": "1.7.2",
+      "seed": 42,
+      "threads": 4,
+      "n_estimators": 8
+    }
+  },
+  "tabarena-363704-s2026": {
+    "split": {
+      "benchmark": "tabarena",
+      "task": "363704",
+      "dataset": "students_dropout_and_academic_success",
+      "task_type": "multiclass",
+      "classes": [
+        "Dropout",
+        "Enrolled",
+        "Graduate"
+      ],
+      "seed": 2026,
+      "phase": "test",
+      "features": 36,
+      "fit_rows": 2949,
+      "query_rows": 1475,
+      "fit_rows_sha256": "d5706d9fb4a9b84665a67b87db3b279faa4b63ae4504e9815c46324d16663897",
+      "query_rows_sha256": "37cee10307467f8b55447cbacfa6f56312ce9d7484cd6ec07c938af9f5fb4111"
+    },
+    "scores": {
+      "metric": "log_loss",
+      "value": 0.5507652828642625,
+      "loss": 0.5507652828642625,
+      "secondary_metric": "macro_f1",
+      "secondary_value": 0.7171929299333145,
+      "secondary_loss": 0.2828070700666855,
+      "metrics": {
+        "log_loss": 0.5507652828642625,
+        "accuracy": 0.7776271186440677,
+        "macro_f1": 0.7171929299333145
+      }
+    },
+    "ops_sha256": "28c6aa72ad2c7d32f54b23b01c7dc39b4bc39c74714e840953f7c5c14c204d21",
+    "model": {
+      "checkpoint": "tabicl-classifier-v2-20260212.ckpt",
+      "sha256": "bdc7dbd5e4ff21f8f0456fcf90c6b7cdf72dbea960f2d05b19bec19f9b3d4ed0",
+      "tabicl": "2.2.0",
+      "torch": "2.9.1+cu128",
+      "device": "cuda",
+      "device_name": "NVIDIA GeForce RTX 3060 Laptop GPU",
+      "numpy": "2.2.6",
+      "pandas": "2.3.3",
+      "sklearn": "1.7.2",
+      "seed": 2026,
+      "threads": 4,
+      "n_estimators": 8
+    }
+  },
+  "tabarena-363704-s42": {
+    "split": {
+      "benchmark": "tabarena",
+      "task": "363704",
+      "dataset": "students_dropout_and_academic_success",
+      "task_type": "multiclass",
+      "classes": [
+        "Dropout",
+        "Enrolled",
+        "Graduate"
+      ],
+      "seed": 42,
+      "phase": "test",
+      "features": 36,
+      "fit_rows": 2949,
+      "query_rows": 1475,
+      "fit_rows_sha256": "d5706d9fb4a9b84665a67b87db3b279faa4b63ae4504e9815c46324d16663897",
+      "query_rows_sha256": "37cee10307467f8b55447cbacfa6f56312ce9d7484cd6ec07c938af9f5fb4111"
+    },
+    "scores": {
+      "metric": "log_loss",
+      "value": 0.5474324255971933,
+      "loss": 0.5474324255971933,
+      "secondary_metric": "macro_f1",
+      "secondary_value": 0.7144410651624858,
+      "secondary_loss": 0.28555893483751416,
+      "metrics": {
+        "log_loss": 0.5474324255971933,
+        "accuracy": 0.7776271186440677,
+        "macro_f1": 0.7144410651624858
+      }
+    },
+    "ops_sha256": "7fd48b7a241d13a6d5a79714727412d39bd5eb99f8bca23f38761c00e58b9e49",
+    "model": {
+      "checkpoint": "tabicl-classifier-v2-20260212.ckpt",
+      "sha256": "bdc7dbd5e4ff21f8f0456fcf90c6b7cdf72dbea960f2d05b19bec19f9b3d4ed0",
+      "tabicl": "2.2.0",
+      "torch": "2.9.1+cu128",
+      "device": "cuda",
+      "device_name": "NVIDIA GeForce RTX 3060 Laptop GPU",
+      "numpy": "2.2.6",
+      "pandas": "2.3.3",
+      "sklearn": "1.7.2",
+      "seed": 42,
+      "threads": 4,
+      "n_estimators": 8
+    }
+  },
+  "tabarena-363708-s2026": {
+    "split": {
+      "benchmark": "tabarena",
+      "task": "363708",
+      "dataset": "wine_quality",
+      "task_type": "regression",
+      "classes": [],
+      "seed": 2026,
+      "phase": "test",
+      "features": 12,
+      "fit_rows": 4331,
+      "query_rows": 2166,
+      "fit_rows_sha256": "ffac65b387862ad27db48795b8e6665009ddf7b8804eab52600525fd46cf2814",
+      "query_rows_sha256": "0699a71a4a823e8aadfe2348ed52c4c193157407ed4e68fd193a74ddcf32f7ee"
+    },
+    "scores": {
+      "metric": "rmse",
+      "value": 0.586515512729866,
+      "loss": 0.586515512729866,
+      "secondary_metric": "mae",
+      "secondary_value": 0.3955242798929399,
+      "secondary_loss": 0.3955242798929399,
+      "metrics": {
+        "rmse": 0.586515512729866,
+        "mae": 0.3955242798929399
+      }
+    },
+    "ops_sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+    "model": {
+      "checkpoint": "tabicl-regressor-v2-20260212.ckpt",
+      "sha256": "0db9cb538f114e79026bf08f45f41ad8dd7ad2de2aaca9a5ca8cd3bd9748ae7a",
+      "tabicl": "2.2.0",
+      "torch": "2.9.1+cu128",
+      "device": "cuda",
+      "device_name": "NVIDIA GeForce RTX 3060 Laptop GPU",
+      "numpy": "2.2.6",
+      "pandas": "2.3.3",
+      "sklearn": "1.7.2",
+      "seed": 2026,
+      "threads": 4,
+      "n_estimators": 8
+    }
+  },
+  "tabarena-363708-s42": {
+    "split": {
+      "benchmark": "tabarena",
+      "task": "363708",
+      "dataset": "wine_quality",
+      "task_type": "regression",
+      "classes": [],
+      "seed": 42,
+      "phase": "test",
+      "features": 12,
+      "fit_rows": 4331,
+      "query_rows": 2166,
+      "fit_rows_sha256": "ffac65b387862ad27db48795b8e6665009ddf7b8804eab52600525fd46cf2814",
+      "query_rows_sha256": "0699a71a4a823e8aadfe2348ed52c4c193157407ed4e68fd193a74ddcf32f7ee"
+    },
+    "scores": {
+      "metric": "rmse",
+      "value": 0.5873631514595554,
+      "loss": 0.5873631514595554,
+      "secondary_metric": "mae",
+      "secondary_value": 0.39523185741428085,
+      "secondary_loss": 0.39523185741428085,
+      "metrics": {
+        "rmse": 0.5873631514595554,
+        "mae": 0.39523185741428085
+      }
+    },
+    "ops_sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+    "model": {
+      "checkpoint": "tabicl-regressor-v2-20260212.ckpt",
+      "sha256": "0db9cb538f114e79026bf08f45f41ad8dd7ad2de2aaca9a5ca8cd3bd9748ae7a",
+      "tabicl": "2.2.0",
+      "torch": "2.9.1+cu128",
+      "device": "cuda",
+      "device_name": "NVIDIA GeForce RTX 3060 Laptop GPU",
+      "numpy": "2.2.6",
+      "pandas": "2.3.3",
+      "sklearn": "1.7.2",
+      "seed": 42,
+      "threads": 4,
+      "n_estimators": 8
+    }
+  },
+  "tabarena-363711-s2026": {
+    "split": {
+      "benchmark": "tabarena",
+      "task": "363711",
+      "dataset": "MIC",
+      "task_type": "multiclass",
+      "classes": [
+        "alive",
+        "asystole",
+        "cardiogenic_shock",
+        "myocardial_rupture",
+        "progress_congestive_heart_failure",
+        "pulmonary_edema",
+        "thromboembolism",
+        "ventricular_fibrillation"
+      ],
+      "seed": 2026,
+      "phase": "test",
+      "features": 111,
+      "fit_rows": 1132,
+      "query_rows": 567,
+      "fit_rows_sha256": "eeab2031b03b6ba404b83083337f0814cc910ec366d6728f9f147b1de011b4ec",
+      "query_rows_sha256": "7efe1158952e5f6d4fdbc1d239d346bf60132849daff3858125f175931d788ca"
+    },
+    "scores": {
+      "metric": "log_loss",
+      "value": 0.4611587523911241,
+      "loss": 0.4611587523911241,
+      "secondary_metric": "macro_f1",
+      "secondary_value": 0.2835,
+      "secondary_loss": 0.7165,
+      "metrics": {
+        "log_loss": 0.4611587523911241,
+        "accuracy": 0.890652557319224,
+        "macro_f1": 0.2835
+      }
+    },
+    "ops_sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+    "model": {
+      "checkpoint": "tabicl-classifier-v2-20260212.ckpt",
+      "sha256": "bdc7dbd5e4ff21f8f0456fcf90c6b7cdf72dbea960f2d05b19bec19f9b3d4ed0",
+      "tabicl": "2.2.0",
+      "torch": "2.9.1+cu128",
+      "device": "cuda",
+      "device_name": "NVIDIA GeForce RTX 3060 Laptop GPU",
+      "numpy": "2.2.6",
+      "pandas": "2.3.3",
+      "sklearn": "1.7.2",
+      "seed": 2026,
+      "threads": 4,
+      "n_estimators": 8
+    }
+  },
+  "tabarena-363711-s42": {
+    "split": {
+      "benchmark": "tabarena",
+      "task": "363711",
+      "dataset": "MIC",
+      "task_type": "multiclass",
+      "classes": [
+        "alive",
+        "asystole",
+        "cardiogenic_shock",
+        "myocardial_rupture",
+        "progress_congestive_heart_failure",
+        "pulmonary_edema",
+        "thromboembolism",
+        "ventricular_fibrillation"
+      ],
+      "seed": 42,
+      "phase": "test",
+      "features": 111,
+      "fit_rows": 1132,
+      "query_rows": 567,
+      "fit_rows_sha256": "eeab2031b03b6ba404b83083337f0814cc910ec366d6728f9f147b1de011b4ec",
+      "query_rows_sha256": "7efe1158952e5f6d4fdbc1d239d346bf60132849daff3858125f175931d788ca"
+    },
+    "scores": {
+      "metric": "log_loss",
+      "value": 0.46287954872506876,
+      "loss": 0.46287954872506876,
+      "secondary_metric": "macro_f1",
+      "secondary_value": 0.28133783783783783,
+      "secondary_loss": 0.7186621621621622,
+      "metrics": {
+        "log_loss": 0.46287954872506876,
+        "accuracy": 0.8888888888888888,
+        "macro_f1": 0.28133783783783783
+      }
+    },
+    "ops_sha256": "1523bbf735b9f73825c4b5f825a855779315a71f90fafe268006a1fa13c2e17c",
+    "model": {
+      "checkpoint": "tabicl-classifier-v2-20260212.ckpt",
+      "sha256": "bdc7dbd5e4ff21f8f0456fcf90c6b7cdf72dbea960f2d05b19bec19f9b3d4ed0",
+      "tabicl": "2.2.0",
+      "torch": "2.9.1+cu128",
+      "device": "cuda",
+      "device_name": "NVIDIA GeForce RTX 3060 Laptop GPU",
+      "numpy": "2.2.6",
+      "pandas": "2.3.3",
+      "sklearn": "1.7.2",
+      "seed": 42,
+      "threads": 4,
+      "n_estimators": 8
+    }
+  }
+}
