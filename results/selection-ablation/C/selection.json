@@ -1,0 +1,762 @@
+{
+  "policy": "C",
+  "input_sha256": "025c07b2b294e8648417f1a468f0f38c1490c682a988e542e6127f74927d99a7",
+  "jobs": {
+    "tabarena-363615-s1": {
+      "start": "empty",
+      "A": "empty",
+      "selected": "r8p2",
+      "eligible": [
+        "empty",
+        "r7p1",
+        "r7p2",
+        "r8p1",
+        "r8p2"
+      ],
+      "loss": 733.0882256802137,
+      "ops_sha256": "12b5dabc49daab72c1f6a99c1d2978b9429cc233f28c63cf10cf088ffe249142"
+    },
+    "tabarena-363615-s123": {
+      "start": "empty",
+      "A": "empty",
+      "selected": "r8p1",
+      "eligible": [
+        "empty",
+        "r7p1",
+        "r7p2",
+        "r8p1",
+        "r8p2"
+      ],
+      "loss": 738.6135589844063,
+      "ops_sha256": "0e5e3c14114707c4c2b8115d51cb3848daccb5eef5abca1c148b12a53718bf12"
+    },
+    "tabarena-363615-s2026": {
+      "start": "rsi",
+      "A": "rsi",
+      "selected": "rsi",
+      "eligible": [
+        "rsi",
+        "r7p1",
+        "r7p2",
+        "r8p1",
+        "r8p2"
+      ],
+      "loss": 737.741578830677,
+      "ops_sha256": "93e85cb726beb4c1b716758b8c4728c9dab764bad42f8229cf4d897a4c72667c"
+    },
+    "tabarena-363615-s42": {
+      "start": "empty",
+      "A": "empty",
+      "selected": "r7p1",
+      "eligible": [
+        "empty",
+        "r7p1",
+        "r7p2",
+        "r8p1",
+        "r8p2"
+      ],
+      "loss": 748.4097832876382,
+      "ops_sha256": "b331a85a7d78fb1e1b496d30c57497231a4fb7b4c012f1b92c12f13d920927a7"
+    },
+    "tabarena-363615-s7": {
+      "start": "empty",
+      "A": "empty",
+      "selected": "empty",
+      "eligible": [
+        "empty",
+        "r7p1",
+        "r7p2",
+        "r8p1",
+        "r8p2"
+      ],
+      "loss": 743.3892484498936,
+      "ops_sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+    },
+    "tabarena-363615-s777": {
+      "start": "rsi",
+      "A": "rsi",
+      "selected": "rsi",
+      "eligible": [
+        "rsi",
+        "r7p1",
+        "r7p2",
+        "r8p1",
+        "r8p2"
+      ],
+      "loss": 749.8260601692954,
+      "ops_sha256": "e0a696873ef7e71fbc006d786b35de7dc35c983e849955f86be06abefe7da258"
+    },
+    "tabarena-363621-s2026": {
+      "start": "structured",
+      "A": "structured",
+      "selected": "r8p2",
+      "eligible": [
+        "structured",
+        "r7p1",
+        "r7p2",
+        "r8p1",
+        "r8p2"
+      ],
+      "loss": 0.2353696172593811,
+      "ops_sha256": "44304f22bfb4f6b6e5f4efaebf31d81154943d2ad6ad1248e8b87404a9c97e91"
+    },
+    "tabarena-363621-s42": {
+      "start": "structured",
+      "A": "structured",
+      "selected": "structured",
+      "eligible": [
+        "structured",
+        "r7p1",
+        "r7p2",
+        "r8p1",
+        "r8p2"
+      ],
+      "loss": 0.2377292381721516,
+      "ops_sha256": "e7457681aa25ddd4154f3cc2ab01ce8c8edbfe7f7ed6b92bda87dc34075d8d58"
+    },
+    "tabarena-363625-s1": {
+      "start": "empty",
+      "A": "empty",
+      "selected": "empty",
+      "eligible": [
+        "empty",
+        "r7p1",
+        "r7p2",
+        "r8p1",
+        "r8p2"
+      ],
+      "loss": 4.425336281484342,
+      "ops_sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+    },
+    "tabarena-363625-s123": {
+      "start": "empty",
+      "A": "empty",
+      "selected": "empty",
+      "eligible": [
+        "empty",
+        "r7p1",
+        "r7p2",
+        "r8p1",
+        "r8p2"
+      ],
+      "loss": 4.083943125942054,
+      "ops_sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+    },
+    "tabarena-363625-s2026": {
+      "start": "empty",
+      "A": "empty",
+      "selected": "empty",
+      "eligible": [
+        "empty",
+        "r7p1",
+        "r7p2",
+        "r8p1",
+        "r8p2"
+      ],
+      "loss": 4.665754184234373,
+      "ops_sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+    },
+    "tabarena-363625-s42": {
+      "start": "structured",
+      "A": "structured",
+      "selected": "structured",
+      "eligible": [
+        "structured",
+        "r7p1",
+        "r7p2",
+        "r8p1",
+        "r8p2"
+      ],
+      "loss": 4.196876189102067,
+      "ops_sha256": "c0803277a115973c39bf7d954ddf4baaac0a0291107cd4459197d456efcab73b"
+    },
+    "tabarena-363625-s7": {
+      "start": "empty",
+      "A": "empty",
+      "selected": "r7p1",
+      "eligible": [
+        "empty",
+        "r7p1",
+        "r7p2",
+        "r8p1",
+        "r8p2"
+      ],
+      "loss": 4.515305967523117,
+      "ops_sha256": "c0803277a115973c39bf7d954ddf4baaac0a0291107cd4459197d456efcab73b"
+    },
+    "tabarena-363625-s777": {
+      "start": "empty",
+      "A": "empty",
+      "selected": "empty",
+      "eligible": [
+        "empty",
+        "r7p1",
+        "r7p2",
+        "r8p1",
+        "r8p2"
+      ],
+      "loss": 4.66327800489088,
+      "ops_sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+    },
+    "tabarena-363671-s2026": {
+      "start": "structured",
+      "A": "structured",
+      "selected": "r7p1",
+      "eligible": [
+        "structured",
+        "r7p1",
+        "r7p2",
+        "r8p1",
+        "r8p2"
+      ],
+      "loss": 0.17262522278570902,
+      "ops_sha256": "50f562df117bdeee4704a3b1514f19edac6ae2c6430ee1eb03cba4ad44546cad"
+    },
+    "tabarena-363671-s42": {
+      "start": "empty",
+      "A": "r7p1",
+      "selected": "r7p1",
+      "eligible": [
+        "empty",
+        "r7p1",
+        "r7p2",
+        "r8p1",
+        "r8p2"
+      ],
+      "loss": 0.1723756319689983,
+      "ops_sha256": "ad79424fbbaf9d0db42481030f7546a570c5e23f98d79ff3761a75a1572d772d"
+    },
+    "tabarena-363674-s2026": {
+      "start": "rsi",
+      "A": "rsi",
+      "selected": "r8p1",
+      "eligible": [
+        "rsi",
+        "r7p1",
+        "r7p2",
+        "r8p1",
+        "r8p2"
+      ],
+      "loss": 0.0046206603492698894,
+      "ops_sha256": "20eb846ad68a2d26cdc0560b095eb673e65cf9e7e7bb5fedbd89c6271455493b"
+    },
+    "tabarena-363674-s42": {
+      "start": "empty",
+      "A": "r7p1",
+      "selected": "r7p1",
+      "eligible": [
+        "empty",
+        "r7p1",
+        "r7p2",
+        "r8p1",
+        "r8p2"
+      ],
+      "loss": 0.005842398502814872,
+      "ops_sha256": "911263d81c76f5dfc24fffd3a55b5874958e635dea26133fbc732af1434a0d35"
+    },
+    "tabarena-363675-s2026": {
+      "start": "structured",
+      "A": "r8p1",
+      "selected": "r8p1",
+      "eligible": [
+        "structured",
+        "r7p1",
+        "r7p2",
+        "r8p1",
+        "r8p2"
+      ],
+      "loss": 4568.981768340361,
+      "ops_sha256": "01a612527d409398cb4c65d4e6b0b2270ff6a5d74f1e499679c5d27c70abd05e"
+    },
+    "tabarena-363675-s42": {
+      "start": "structured",
+      "A": "r7p2",
+      "selected": "r8p2",
+      "eligible": [
+        "structured",
+        "r7p1",
+        "r7p2",
+        "r8p1",
+        "r8p2"
+      ],
+      "loss": 4635.803189919796,
+      "ops_sha256": "020db3a181dad09c66fa0fd91c1d34098d5dd52313820db749a72e5929bce103"
+    },
+    "tabarena-363682-s1": {
+      "start": "structured",
+      "A": "r8p1",
+      "selected": "r8p1",
+      "eligible": [
+        "structured",
+        "r7p1",
+        "r7p2",
+        "r8p1",
+        "r8p2"
+      ],
+      "loss": 0.2484797798206512,
+      "ops_sha256": "3124d6e7f06e89d461721651fbe4cf4934b31f4fa3e7cf0356cd0af506b65052"
+    },
+    "tabarena-363682-s123": {
+      "start": "rsi",
+      "A": "rsi",
+      "selected": "rsi",
+      "eligible": [
+        "rsi",
+        "r7p1",
+        "r7p2",
+        "r8p1",
+        "r8p2"
+      ],
+      "loss": 0.2565226248906019,
+      "ops_sha256": "acd2acc4de244664edebd73123fb1fcde7bafa5a1545e338e9dfd40634d71161"
+    },
+    "tabarena-363682-s2026": {
+      "start": "structured",
+      "A": "structured",
+      "selected": "r8p1",
+      "eligible": [
+        "structured",
+        "r7p1",
+        "r7p2",
+        "r8p1",
+        "r8p2"
+      ],
+      "loss": 0.2401885702050345,
+      "ops_sha256": "7072b85fd9aa8445d8bd5598acb6cb6482db3cae04d05fb2e831a62a5bd95040"
+    },
+    "tabarena-363682-s42": {
+      "start": "structured",
+      "A": "structured",
+      "selected": "structured",
+      "eligible": [
+        "structured",
+        "r7p1",
+        "r7p2",
+        "r8p1",
+        "r8p2"
+      ],
+      "loss": 0.24479208510660155,
+      "ops_sha256": "53feb88ef625ce03f2431775bc4fcfeea7cbb29d356e67850c81a922a06d558a"
+    },
+    "tabarena-363682-s7": {
+      "start": "rsi",
+      "A": "rsi",
+      "selected": "rsi",
+      "eligible": [
+        "rsi",
+        "r7p1",
+        "r7p2",
+        "r8p1",
+        "r8p2"
+      ],
+      "loss": 0.2615422655058019,
+      "ops_sha256": "98b3a7020e38553cc73497eb2e2990de3371b22b62d3426ac5f1fb293e79444d"
+    },
+    "tabarena-363682-s777": {
+      "start": "rsi",
+      "A": "rsi",
+      "selected": "rsi",
+      "eligible": [
+        "rsi",
+        "r7p1",
+        "r7p2",
+        "r8p1",
+        "r8p2"
+      ],
+      "loss": 0.2631157219446991,
+      "ops_sha256": "54cf272f4056dfc6f5bb00d6f9de073705719b2349c5b3fdfae4abee963f93f1"
+    },
+    "tabarena-363684-s2026": {
+      "start": "empty",
+      "A": "r7p1",
+      "selected": "r7p2",
+      "eligible": [
+        "empty",
+        "r7p1",
+        "r7p2",
+        "r8p1",
+        "r8p2"
+      ],
+      "loss": 0.12781449705426018,
+      "ops_sha256": "d9014f73491a648252feb9b8d64e1933b32e7df2fbeef7ffcc8efc8bccc2d949"
+    },
+    "tabarena-363684-s42": {
+      "start": "empty",
+      "A": "empty",
+      "selected": "empty",
+      "eligible": [
+        "empty",
+        "r7p1",
+        "r7p2",
+        "r8p1",
+        "r8p2"
+      ],
+      "loss": 0.11586848021579717,
+      "ops_sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+    },
+    "tabarena-363685-s1": {
+      "start": "rsi",
+      "A": "rsi",
+      "selected": "rsi",
+      "eligible": [
+        "rsi",
+        "r7p1",
+        "r7p2",
+        "r8p1",
+        "r8p2"
+      ],
+      "loss": 0.45088333752133936,
+      "ops_sha256": "6e6da9a38ae703a5c6b2dcc4b0e2b402aad684fc4cc619112f6130f3b29d65c2"
+    },
+    "tabarena-363685-s123": {
+      "start": "rsi",
+      "A": "rsi",
+      "selected": "r7p2",
+      "eligible": [
+        "rsi",
+        "r7p1",
+        "r7p2",
+        "r8p1",
+        "r8p2"
+      ],
+      "loss": 0.47607698803629384,
+      "ops_sha256": "429a2afc295b1e32eb2be9c2e1d5a8a4f3cb10ec367572f12b2fecf35dadc0e2"
+    },
+    "tabarena-363685-s2026": {
+      "start": "empty",
+      "A": "empty",
+      "selected": "r7p1",
+      "eligible": [
+        "empty",
+        "r7p1",
+        "r7p2",
+        "r8p1",
+        "r8p2"
+      ],
+      "loss": 0.48983386848475446,
+      "ops_sha256": "a7a45c875179eba9805ab6541fb82bf87e7683d2ffd5604facf450dab5bb0928"
+    },
+    "tabarena-363685-s42": {
+      "start": "empty",
+      "A": "empty",
+      "selected": "r7p2",
+      "eligible": [
+        "empty",
+        "r7p1",
+        "r7p2",
+        "r8p1",
+        "r8p2"
+      ],
+      "loss": 0.486684247819342,
+      "ops_sha256": "a5e1aa23f474f58a40f0ba9931e4e9114b4aaa356a97adf9eb13d5647434fe1a"
+    },
+    "tabarena-363685-s7": {
+      "start": "empty",
+      "A": "r8p1",
+      "selected": "r8p1",
+      "eligible": [
+        "empty",
+        "r7p1",
+        "r7p2",
+        "r8p1",
+        "r8p2"
+      ],
+      "loss": 0.494311442594313,
+      "ops_sha256": "37f1ef537bc1c367eab031bcae16c5d41b609e941f0ad360dcddc6cb000d4d19"
+    },
+    "tabarena-363685-s777": {
+      "start": "empty",
+      "A": "r7p1",
+      "selected": "r7p1",
+      "eligible": [
+        "empty",
+        "r7p1",
+        "r7p2",
+        "r8p1",
+        "r8p2"
+      ],
+      "loss": 0.5107608772845187,
+      "ops_sha256": "12095d2c9ff9d3e728558393de2514e4411024e8a34b580a9618a476a3ebc007"
+    },
+    "tabarena-363686-s2026": {
+      "start": "structured",
+      "A": "structured",
+      "selected": "r8p1",
+      "eligible": [
+        "structured",
+        "r7p1",
+        "r7p2",
+        "r8p1",
+        "r8p2"
+      ],
+      "loss": 79037.80953196732,
+      "ops_sha256": "294e04d96b6b95b78d526c30a112970364ee56686663f1744ed9fc6aaff9144b"
+    },
+    "tabarena-363686-s42": {
+      "start": "structured",
+      "A": "structured",
+      "selected": "structured",
+      "eligible": [
+        "structured",
+        "r7p1",
+        "r7p2",
+        "r8p1",
+        "r8p2"
+      ],
+      "loss": 79722.85138927147,
+      "ops_sha256": "8991ec08b8c44c5b706dc843b59304bb154512eec07380b94f3268e88bb9d1f7"
+    },
+    "tabarena-363694-s1": {
+      "start": "structured",
+      "A": "r7p1",
+      "selected": "r7p1",
+      "eligible": [
+        "structured",
+        "r7p1",
+        "r7p2",
+        "r8p1",
+        "r8p2"
+      ],
+      "loss": 0.017718441097790676,
+      "ops_sha256": "6a23c996f42b1b948ea99b97518a8413edca71ec2fb553e3541a58af4109a68f"
+    },
+    "tabarena-363694-s123": {
+      "start": "structured",
+      "A": "structured",
+      "selected": "r7p1",
+      "eligible": [
+        "structured",
+        "r7p1",
+        "r7p2",
+        "r8p1",
+        "r8p2"
+      ],
+      "loss": 0.020392188754815965,
+      "ops_sha256": "b2d2d25fd3fce610ae85fb4df004f1babda440677513940a29aa50979d43c3e7"
+    },
+    "tabarena-363694-s2026": {
+      "start": "rsi",
+      "A": "rsi",
+      "selected": "rsi",
+      "eligible": [
+        "rsi",
+        "r7p1",
+        "r7p2",
+        "r8p1",
+        "r8p2"
+      ],
+      "loss": 0.018000601594851878,
+      "ops_sha256": "f9301de1f0f9e34b1f9c91ce9835f7efcb0245646a1fbd49146d99d10a4fee74"
+    },
+    "tabarena-363694-s42": {
+      "start": "rsi",
+      "A": "rsi",
+      "selected": "rsi",
+      "eligible": [
+        "rsi",
+        "r7p1",
+        "r7p2",
+        "r8p1",
+        "r8p2"
+      ],
+      "loss": 0.02048472175847112,
+      "ops_sha256": "05f0519763ab5b6d4f342fb148765dfa9514ec8225097a4b6d8e48664b8366ff"
+    },
+    "tabarena-363694-s7": {
+      "start": "rsi",
+      "A": "rsi",
+      "selected": "rsi",
+      "eligible": [
+        "rsi",
+        "r7p1",
+        "r7p2",
+        "r8p1",
+        "r8p2"
+      ],
+      "loss": 0.021048407402744534,
+      "ops_sha256": "e32c28d93701e898908b6418df5224904e934f6b8a55b5ff9b0df622c1d71443"
+    },
+    "tabarena-363694-s777": {
+      "start": "empty",
+      "A": "r7p2",
+      "selected": "r7p2",
+      "eligible": [
+        "empty",
+        "r7p1",
+        "r7p2",
+        "r8p1",
+        "r8p2"
+      ],
+      "loss": 0.020214404834236904,
+      "ops_sha256": "9477ee294fd9a7e6bc5370429910cb1bc66757e74d48ad967bedf5fa98370be1"
+    },
+    "tabarena-363696-s2026": {
+      "start": "structured",
+      "A": "structured",
+      "selected": "r8p2",
+      "eligible": [
+        "structured",
+        "r7p1",
+        "r7p2",
+        "r8p1",
+        "r8p2"
+      ],
+      "loss": 0.062390370393637005,
+      "ops_sha256": "3a9968f83ee66067dde0e8798d8727d444bbb1145e8aa71ac450f0b1361a1b88"
+    },
+    "tabarena-363696-s42": {
+      "start": "rsi",
+      "A": "rsi",
+      "selected": "r8p2",
+      "eligible": [
+        "rsi",
+        "r7p1",
+        "r7p2",
+        "r8p1",
+        "r8p2"
+      ],
+      "loss": 0.06108062283424287,
+      "ops_sha256": "dc3c7b790677f473317f0a5e752a8fd2d2389ece4a95ea26ca5de45df928f0b4"
+    },
+    "tabarena-363698-s2026": {
+      "start": "structured",
+      "A": "structured",
+      "selected": "structured",
+      "eligible": [
+        "structured",
+        "r7p1",
+        "r7p2",
+        "r8p1",
+        "r8p2"
+      ],
+      "loss": 0.8522145218901208,
+      "ops_sha256": "a8fb608cdbc570f7672cbc590e031249c6c7e36fb8de2eccdb339c4a8f96f306"
+    },
+    "tabarena-363698-s42": {
+      "start": "empty",
+      "A": "empty",
+      "selected": "r7p1",
+      "eligible": [
+        "empty",
+        "r7p1",
+        "r7p2",
+        "r8p1",
+        "r8p2"
+      ],
+      "loss": 0.8433856685775696,
+      "ops_sha256": "2a9546c02ade8aabe46ecb30285f751bd45f6531564fcd1d4020619c061489ec"
+    },
+    "tabarena-363702-s2026": {
+      "start": "empty",
+      "A": "empty",
+      "selected": "r8p2",
+      "eligible": [
+        "empty",
+        "r7p1",
+        "r7p2",
+        "r8p1",
+        "r8p2"
+      ],
+      "loss": 0.1174342546738625,
+      "ops_sha256": "9b5987fc689be77893837479a10ff7417a8e4c9135fd824a669ec42c4d9682ec"
+    },
+    "tabarena-363702-s42": {
+      "start": "empty",
+      "A": "empty",
+      "selected": "r8p2",
+      "eligible": [
+        "empty",
+        "r7p1",
+        "r7p2",
+        "r8p1",
+        "r8p2"
+      ],
+      "loss": 0.10518274230436638,
+      "ops_sha256": "5c5da636a380e87c2369fe0612f2c90fb9c0da1b47ec849b84876ccfac299715"
+    },
+    "tabarena-363704-s2026": {
+      "start": "empty",
+      "A": "r7p1",
+      "selected": "r7p1",
+      "eligible": [
+        "empty",
+        "r7p1",
+        "r7p2",
+        "r8p1",
+        "r8p2"
+      ],
+      "loss": 0.5388246306974692,
+      "ops_sha256": "28c6aa72ad2c7d32f54b23b01c7dc39b4bc39c74714e840953f7c5c14c204d21"
+    },
+    "tabarena-363704-s42": {
+      "start": "structured",
+      "A": "structured",
+      "selected": "structured",
+      "eligible": [
+        "structured",
+        "r7p1",
+        "r7p2",
+        "r8p1",
+        "r8p2"
+      ],
+      "loss": 0.540343552329578,
+      "ops_sha256": "7fd48b7a241d13a6d5a79714727412d39bd5eb99f8bca23f38761c00e58b9e49"
+    },
+    "tabarena-363708-s2026": {
+      "start": "empty",
+      "A": "empty",
+      "selected": "empty",
+      "eligible": [
+        "empty",
+        "r7p1",
+        "r7p2",
+        "r8p1",
+        "r8p2"
+      ],
+      "loss": 0.6218556886329194,
+      "ops_sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+    },
+    "tabarena-363708-s42": {
+      "start": "empty",
+      "A": "empty",
+      "selected": "r8p1",
+      "eligible": [
+        "empty",
+        "r7p1",
+        "r7p2",
+        "r8p1",
+        "r8p2"
+      ],
+      "loss": 0.6261995332284568,
+      "ops_sha256": "0940a2e8cbb758edb84ec55604e5e4122535655e4297fe080e75562d3e620f4e"
+    },
+    "tabarena-363711-s2026": {
+      "start": "empty",
+      "A": "empty",
+      "selected": "empty",
+      "eligible": [
+        "empty",
+        "r7p1",
+        "r7p2",
+        "r8p1",
+        "r8p2"
+      ],
+      "loss": 0.4418303746544683,
+      "ops_sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+    },
+    "tabarena-363711-s42": {
+      "start": "structured",
+      "A": "r7p1",
+      "selected": "r7p1",
+      "eligible": [
+        "structured",
+        "r7p1",
+        "r7p2",
+        "r8p1",
+        "r8p2"
+      ],
+      "loss": 0.44331359242717394,
+      "ops_sha256": "1523bbf735b9f73825c4b5f825a855779315a71f90fafe268006a1fa13c2e17c"
+    }
+  }
+}
