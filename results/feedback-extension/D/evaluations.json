@@ -1,0 +1,1059 @@
+{
+  "plan_sha": "005ae78a4f65fd06e530b5516ff219b46914f028dc63866cbc62f29d4f0f124c",
+  "tests": {
+    "tabarena-363615-s123": {
+      "scores": {
+        "metric": "rmse",
+        "value": 680.6960389112402,
+        "loss": 680.6960389112402,
+        "secondary_metric": "mae",
+        "secondary_value": 495.3796410514133,
+        "secondary_loss": 495.3796410514133,
+        "metrics": {
+          "rmse": 680.6960389112402,
+          "mae": 495.3796410514133
+        }
+      },
+      "ops_sha256": "1352ad6de167c9d25b72ce2fb41a92c691945a5311220d789693f7d48c5f9c84",
+      "split": {
+        "benchmark": "tabarena",
+        "task": "363615",
+        "dataset": "Another-Dataset-on-used-Fiat-500",
+        "task_type": "regression",
+        "classes": [],
+        "seed": 123,
+        "phase": "test",
+        "features": 7,
+        "fit_rows": 1025,
+        "query_rows": 513,
+        "fit_rows_sha256": "1a1f935b7b0eda367698e2fb85d6395955d224b1d46b3c0da24d32614a068e50",
+        "query_rows_sha256": "50196c59ed422d9aa03604ea3858aa50e18351033420b23186a186f45b4a9f45"
+      },
+      "model": {
+        "checkpoint": "tabicl-regressor-v2-20260212.ckpt",
+        "sha256": "0db9cb538f114e79026bf08f45f41ad8dd7ad2de2aaca9a5ca8cd3bd9748ae7a",
+        "tabicl": "2.2.0",
+        "torch": "2.9.1+cu128",
+        "device": "cuda",
+        "device_name": "NVIDIA GeForce RTX 3090",
+        "numpy": "2.2.6",
+        "pandas": "2.3.3",
+        "sklearn": "1.7.2",
+        "seed": 123,
+        "threads": 4,
+        "n_estimators": 8
+      }
+    },
+    "tabarena-363615-s42": {
+      "scores": {
+        "metric": "rmse",
+        "value": 686.3028895737141,
+        "loss": 686.3028895737141,
+        "secondary_metric": "mae",
+        "secondary_value": 498.2766246535392,
+        "secondary_loss": 498.2766246535392,
+        "metrics": {
+          "rmse": 686.3028895737141,
+          "mae": 498.2766246535392
+        }
+      },
+      "ops_sha256": "7a4be697e7fc49731dc4214f475f0b14806c412954c3aed299b22c7f1c3e647e",
+      "split": {
+        "benchmark": "tabarena",
+        "task": "363615",
+        "dataset": "Another-Dataset-on-used-Fiat-500",
+        "task_type": "regression",
+        "classes": [],
+        "seed": 42,
+        "phase": "test",
+        "features": 7,
+        "fit_rows": 1025,
+        "query_rows": 513,
+        "fit_rows_sha256": "1a1f935b7b0eda367698e2fb85d6395955d224b1d46b3c0da24d32614a068e50",
+        "query_rows_sha256": "50196c59ed422d9aa03604ea3858aa50e18351033420b23186a186f45b4a9f45"
+      },
+      "model": {
+        "checkpoint": "tabicl-regressor-v2-20260212.ckpt",
+        "sha256": "0db9cb538f114e79026bf08f45f41ad8dd7ad2de2aaca9a5ca8cd3bd9748ae7a",
+        "tabicl": "2.2.0",
+        "torch": "2.9.1+cu128",
+        "device": "cuda",
+        "device_name": "NVIDIA GeForce RTX 3090",
+        "numpy": "2.2.6",
+        "pandas": "2.3.3",
+        "sklearn": "1.7.2",
+        "seed": 42,
+        "threads": 4,
+        "n_estimators": 8
+      }
+    },
+    "tabarena-363615-s777": {
+      "scores": {
+        "metric": "rmse",
+        "value": 682.7824145708322,
+        "loss": 682.7824145708322,
+        "secondary_metric": "mae",
+        "secondary_value": 491.8680131997746,
+        "secondary_loss": 491.8680131997746,
+        "metrics": {
+          "rmse": 682.7824145708322,
+          "mae": 491.8680131997746
+        }
+      },
+      "ops_sha256": "88e772271848db9141ff2d4a1a35ecf19b970b970b54aa632a2b7c8c7302ab12",
+      "split": {
+        "benchmark": "tabarena",
+        "task": "363615",
+        "dataset": "Another-Dataset-on-used-Fiat-500",
+        "task_type": "regression",
+        "classes": [],
+        "seed": 777,
+        "phase": "test",
+        "features": 7,
+        "fit_rows": 1025,
+        "query_rows": 513,
+        "fit_rows_sha256": "1a1f935b7b0eda367698e2fb85d6395955d224b1d46b3c0da24d32614a068e50",
+        "query_rows_sha256": "50196c59ed422d9aa03604ea3858aa50e18351033420b23186a186f45b4a9f45"
+      },
+      "model": {
+        "checkpoint": "tabicl-regressor-v2-20260212.ckpt",
+        "sha256": "0db9cb538f114e79026bf08f45f41ad8dd7ad2de2aaca9a5ca8cd3bd9748ae7a",
+        "tabicl": "2.2.0",
+        "torch": "2.9.1+cu128",
+        "device": "cuda",
+        "device_name": "NVIDIA GeForce RTX 3090",
+        "numpy": "2.2.6",
+        "pandas": "2.3.3",
+        "sklearn": "1.7.2",
+        "seed": 777,
+        "threads": 4,
+        "n_estimators": 8
+      }
+    },
+    "tabarena-363625-s123": {
+      "scores": {
+        "metric": "rmse",
+        "value": 3.705213658876842,
+        "loss": 3.705213658876842,
+        "secondary_metric": "mae",
+        "secondary_value": 2.317044761914052,
+        "secondary_loss": 2.317044761914052,
+        "metrics": {
+          "rmse": 3.705213658876842,
+          "mae": 2.317044761914052
+        }
+      },
+      "ops_sha256": "a29a039f6a3ea889ca546177b8f2d4245a6ef6bb568da9f76fa10512f03480f1",
+      "split": {
+        "benchmark": "tabarena",
+        "task": "363625",
+        "dataset": "concrete_compressive_strength",
+        "task_type": "regression",
+        "classes": [],
+        "seed": 123,
+        "phase": "test",
+        "features": 8,
+        "fit_rows": 686,
+        "query_rows": 344,
+        "fit_rows_sha256": "db4f2a57720ca3970ae1d90281e5b793e29a5d69bf933267214c555355888cd3",
+        "query_rows_sha256": "616d3da45aa2e823c828be6770eb2fd819bede24e51491b2a4b51e6a5830ca8f"
+      },
+      "model": {
+        "checkpoint": "tabicl-regressor-v2-20260212.ckpt",
+        "sha256": "0db9cb538f114e79026bf08f45f41ad8dd7ad2de2aaca9a5ca8cd3bd9748ae7a",
+        "tabicl": "2.2.0",
+        "torch": "2.9.1+cu128",
+        "device": "cuda",
+        "device_name": "NVIDIA GeForce RTX 3090",
+        "numpy": "2.2.6",
+        "pandas": "2.3.3",
+        "sklearn": "1.7.2",
+        "seed": 123,
+        "threads": 4,
+        "n_estimators": 8
+      }
+    },
+    "tabarena-363625-s2026": {
+      "scores": {
+        "metric": "rmse",
+        "value": 3.7189288680485357,
+        "loss": 3.7189288680485357,
+        "secondary_metric": "mae",
+        "secondary_value": 2.319481361910104,
+        "secondary_loss": 2.319481361910104,
+        "metrics": {
+          "rmse": 3.7189288680485357,
+          "mae": 2.319481361910104
+        }
+      },
+      "ops_sha256": "1f8e47929677ca9591a2feeb9f60a666fe1e6865707b74ccf15676422b8743cb",
+      "split": {
+        "benchmark": "tabarena",
+        "task": "363625",
+        "dataset": "concrete_compressive_strength",
+        "task_type": "regression",
+        "classes": [],
+        "seed": 2026,
+        "phase": "test",
+        "features": 8,
+        "fit_rows": 686,
+        "query_rows": 344,
+        "fit_rows_sha256": "db4f2a57720ca3970ae1d90281e5b793e29a5d69bf933267214c555355888cd3",
+        "query_rows_sha256": "616d3da45aa2e823c828be6770eb2fd819bede24e51491b2a4b51e6a5830ca8f"
+      },
+      "model": {
+        "checkpoint": "tabicl-regressor-v2-20260212.ckpt",
+        "sha256": "0db9cb538f114e79026bf08f45f41ad8dd7ad2de2aaca9a5ca8cd3bd9748ae7a",
+        "tabicl": "2.2.0",
+        "torch": "2.9.1+cu128",
+        "device": "cuda",
+        "device_name": "NVIDIA GeForce RTX 3090",
+        "numpy": "2.2.6",
+        "pandas": "2.3.3",
+        "sklearn": "1.7.2",
+        "seed": 2026,
+        "threads": 4,
+        "n_estimators": 8
+      }
+    },
+    "tabarena-363625-s7": {
+      "scores": {
+        "metric": "rmse",
+        "value": 3.6368341505884194,
+        "loss": 3.6368341505884194,
+        "secondary_metric": "mae",
+        "secondary_value": 2.2674190038854602,
+        "secondary_loss": 2.2674190038854602,
+        "metrics": {
+          "rmse": 3.6368341505884194,
+          "mae": 2.2674190038854602
+        }
+      },
+      "ops_sha256": "6b668d81399c182a7af2107aca665fcc354586f8f3e7f36a6036fc34d18cbe86",
+      "split": {
+        "benchmark": "tabarena",
+        "task": "363625",
+        "dataset": "concrete_compressive_strength",
+        "task_type": "regression",
+        "classes": [],
+        "seed": 7,
+        "phase": "test",
+        "features": 8,
+        "fit_rows": 686,
+        "query_rows": 344,
+        "fit_rows_sha256": "db4f2a57720ca3970ae1d90281e5b793e29a5d69bf933267214c555355888cd3",
+        "query_rows_sha256": "616d3da45aa2e823c828be6770eb2fd819bede24e51491b2a4b51e6a5830ca8f"
+      },
+      "model": {
+        "checkpoint": "tabicl-regressor-v2-20260212.ckpt",
+        "sha256": "0db9cb538f114e79026bf08f45f41ad8dd7ad2de2aaca9a5ca8cd3bd9748ae7a",
+        "tabicl": "2.2.0",
+        "torch": "2.9.1+cu128",
+        "device": "cuda",
+        "device_name": "NVIDIA GeForce RTX 3090",
+        "numpy": "2.2.6",
+        "pandas": "2.3.3",
+        "sklearn": "1.7.2",
+        "seed": 7,
+        "threads": 4,
+        "n_estimators": 8
+      }
+    },
+    "tabarena-363671-s42": {
+      "scores": {
+        "metric": "roc_auc",
+        "value": 0.811895039322444,
+        "loss": 0.188104960677556,
+        "secondary_metric": "log_loss",
+        "secondary_value": 0.4787607319389111,
+        "secondary_loss": 0.4787607319389111,
+        "metrics": {
+          "log_loss": 0.4787607319389111,
+          "accuracy": 0.776,
+          "macro_f1": 0.705981182795699,
+          "roc_auc": 0.811895039322444
+        }
+      },
+      "ops_sha256": "9e0c2e7a6d3d86ee853c9d4a37a0c8a2342673b72b5aa2be12f67fb9b79d7121",
+      "split": {
+        "benchmark": "tabarena",
+        "task": "363671",
+        "dataset": "Fitness_Club",
+        "task_type": "binary",
+        "classes": [
+          "No",
+          "Yes"
+        ],
+        "seed": 42,
+        "phase": "test",
+        "features": 6,
+        "fit_rows": 1000,
+        "query_rows": 500,
+        "fit_rows_sha256": "0ff8fdc05a9fb715c5966b878371c6914757113cbe2f0e8b6514d5682524053a",
+        "query_rows_sha256": "a430d65aaa35ceb754e4a05b14640f8dcc9332ecb20196f9398b1771a14723c9"
+      },
+      "model": {
+        "checkpoint": "tabicl-classifier-v2-20260212.ckpt",
+        "sha256": "bdc7dbd5e4ff21f8f0456fcf90c6b7cdf72dbea960f2d05b19bec19f9b3d4ed0",
+        "tabicl": "2.2.0",
+        "torch": "2.9.1+cu128",
+        "device": "cuda",
+        "device_name": "NVIDIA GeForce RTX 3090",
+        "numpy": "2.2.6",
+        "pandas": "2.3.3",
+        "sklearn": "1.7.2",
+        "seed": 42,
+        "threads": 4,
+        "n_estimators": 8
+      }
+    },
+    "tabarena-363674-s42": {
+      "scores": {
+        "metric": "roc_auc",
+        "value": 0.99335,
+        "loss": 0.006650000000000045,
+        "secondary_metric": "log_loss",
+        "secondary_value": 0.09369230698755582,
+        "secondary_loss": 0.09369230698755582,
+        "metrics": {
+          "log_loss": 0.09369230698755582,
+          "accuracy": 0.96625,
+          "macro_f1": 0.9662436179340157,
+          "roc_auc": 0.99335
+        }
+      },
+      "ops_sha256": "29c977b4af4b1ce0e578d2dd92ec2db4025d035e85c069cd508c9db39ccd1e0d",
+      "split": {
+        "benchmark": "tabarena",
+        "task": "363674",
+        "dataset": "hazelnut-spread-contaminant-detection",
+        "task_type": "binary",
+        "classes": [
+          "0",
+          "1"
+        ],
+        "seed": 42,
+        "phase": "test",
+        "features": 30,
+        "fit_rows": 1600,
+        "query_rows": 800,
+        "fit_rows_sha256": "aeb1df13d52b96aca82fc6a3be18f3d293fd3141704f0f8784e0aeb8aab86dfd",
+        "query_rows_sha256": "deb760047f7a43300fd1612fcc9af77a25bc5d822bada35a821f62e45d123f0d"
+      },
+      "model": {
+        "checkpoint": "tabicl-classifier-v2-20260212.ckpt",
+        "sha256": "bdc7dbd5e4ff21f8f0456fcf90c6b7cdf72dbea960f2d05b19bec19f9b3d4ed0",
+        "tabicl": "2.2.0",
+        "torch": "2.9.1+cu128",
+        "device": "cuda",
+        "device_name": "NVIDIA GeForce RTX 3090",
+        "numpy": "2.2.6",
+        "pandas": "2.3.3",
+        "sklearn": "1.7.2",
+        "seed": 42,
+        "threads": 4,
+        "n_estimators": 8
+      }
+    },
+    "tabarena-363675-s2026": {
+      "scores": {
+        "metric": "rmse",
+        "value": 4129.760182454954,
+        "loss": 4129.760182454954,
+        "secondary_metric": "mae",
+        "secondary_value": 2390.4793274908916,
+        "secondary_loss": 2390.4793274908916,
+        "metrics": {
+          "rmse": 4129.760182454954,
+          "mae": 2390.4793274908916
+        }
+      },
+      "ops_sha256": "fcaedc138f93bf9128ce112fe5e18ec8a7f8cecbb6f9bb93c2ba128aa04e66ec",
+      "split": {
+        "benchmark": "tabarena",
+        "task": "363675",
+        "dataset": "healthcare_insurance_expenses",
+        "task_type": "regression",
+        "classes": [],
+        "seed": 2026,
+        "phase": "test",
+        "features": 6,
+        "fit_rows": 892,
+        "query_rows": 446,
+        "fit_rows_sha256": "0f0587dd83eed66355886c759c211fb6886a0fad246da1a7e69626eeff0365f5",
+        "query_rows_sha256": "9f2ec0a0ffa85a59128c381cb1341539ad26660662f0682b1844aeb7f633bd87"
+      },
+      "model": {
+        "checkpoint": "tabicl-regressor-v2-20260212.ckpt",
+        "sha256": "0db9cb538f114e79026bf08f45f41ad8dd7ad2de2aaca9a5ca8cd3bd9748ae7a",
+        "tabicl": "2.2.0",
+        "torch": "2.9.1+cu128",
+        "device": "cuda",
+        "device_name": "NVIDIA GeForce RTX 3090",
+        "numpy": "2.2.6",
+        "pandas": "2.3.3",
+        "sklearn": "1.7.2",
+        "seed": 2026,
+        "threads": 4,
+        "n_estimators": 8
+      }
+    },
+    "tabarena-363675-s42": {
+      "scores": {
+        "metric": "rmse",
+        "value": 4139.040787846514,
+        "loss": 4139.040787846514,
+        "secondary_metric": "mae",
+        "secondary_value": 2418.41973364017,
+        "secondary_loss": 2418.41973364017,
+        "metrics": {
+          "rmse": 4139.040787846514,
+          "mae": 2418.41973364017
+        }
+      },
+      "ops_sha256": "77e4b6bcd4ec9ec7f072bcf49d8bf1c24862d87ecf1a18b02c40b37061763eff",
+      "split": {
+        "benchmark": "tabarena",
+        "task": "363675",
+        "dataset": "healthcare_insurance_expenses",
+        "task_type": "regression",
+        "classes": [],
+        "seed": 42,
+        "phase": "test",
+        "features": 6,
+        "fit_rows": 892,
+        "query_rows": 446,
+        "fit_rows_sha256": "0f0587dd83eed66355886c759c211fb6886a0fad246da1a7e69626eeff0365f5",
+        "query_rows_sha256": "9f2ec0a0ffa85a59128c381cb1341539ad26660662f0682b1844aeb7f633bd87"
+      },
+      "model": {
+        "checkpoint": "tabicl-regressor-v2-20260212.ckpt",
+        "sha256": "0db9cb538f114e79026bf08f45f41ad8dd7ad2de2aaca9a5ca8cd3bd9748ae7a",
+        "tabicl": "2.2.0",
+        "torch": "2.9.1+cu128",
+        "device": "cuda",
+        "device_name": "NVIDIA GeForce RTX 3090",
+        "numpy": "2.2.6",
+        "pandas": "2.3.3",
+        "sklearn": "1.7.2",
+        "seed": 42,
+        "threads": 4,
+        "n_estimators": 8
+      }
+    },
+    "tabarena-363682-s1": {
+      "scores": {
+        "metric": "roc_auc",
+        "value": 0.7343126748824195,
+        "loss": 0.26568732511758053,
+        "secondary_metric": "log_loss",
+        "secondary_value": 0.32352185313617826,
+        "secondary_loss": 0.32352185313617826,
+        "metrics": {
+          "log_loss": 0.32352185313617826,
+          "accuracy": 0.8765217391304347,
+          "macro_f1": 0.4936434108527132,
+          "roc_auc": 0.7343126748824195
+        }
+      },
+      "ops_sha256": "f76404ad731737ec0ca9bcec48f82bcc34b2b3f08728ca3b2bb089e40319cafb",
+      "split": {
+        "benchmark": "tabarena",
+        "task": "363682",
+        "dataset": "Is-this-a-good-customer",
+        "task_type": "binary",
+        "classes": [
+          "No",
+          "Yes"
+        ],
+        "seed": 1,
+        "phase": "test",
+        "features": 13,
+        "fit_rows": 1148,
+        "query_rows": 575,
+        "fit_rows_sha256": "10b7b7dcc832d06bf4452ae4e50060efcaf5a21732817a5da1cd2f48594e211e",
+        "query_rows_sha256": "30b9bc78dd5c6ecf27dfbe80836628bd1845f4b458ff46dcf650415bd2ebb39c"
+      },
+      "model": {
+        "checkpoint": "tabicl-classifier-v2-20260212.ckpt",
+        "sha256": "bdc7dbd5e4ff21f8f0456fcf90c6b7cdf72dbea960f2d05b19bec19f9b3d4ed0",
+        "tabicl": "2.2.0",
+        "torch": "2.9.1+cu128",
+        "device": "cuda",
+        "device_name": "NVIDIA GeForce RTX 3090",
+        "numpy": "2.2.6",
+        "pandas": "2.3.3",
+        "sklearn": "1.7.2",
+        "seed": 1,
+        "threads": 4,
+        "n_estimators": 8
+      }
+    },
+    "tabarena-363682-s7": {
+      "scores": {
+        "metric": "roc_auc",
+        "value": 0.7412484372209324,
+        "loss": 0.25875156277906763,
+        "secondary_metric": "log_loss",
+        "secondary_value": 0.32075090140510354,
+        "secondary_loss": 0.32075090140510354,
+        "metrics": {
+          "log_loss": 0.32075090140510354,
+          "accuracy": 0.8852173913043478,
+          "macro_f1": 0.498015873015873,
+          "roc_auc": 0.7412484372209324
+        }
+      },
+      "ops_sha256": "e78818caf7018094288c6e522909c5bfbc068c406ed8c2795c9c1c56bd88971c",
+      "split": {
+        "benchmark": "tabarena",
+        "task": "363682",
+        "dataset": "Is-this-a-good-customer",
+        "task_type": "binary",
+        "classes": [
+          "No",
+          "Yes"
+        ],
+        "seed": 7,
+        "phase": "test",
+        "features": 13,
+        "fit_rows": 1148,
+        "query_rows": 575,
+        "fit_rows_sha256": "10b7b7dcc832d06bf4452ae4e50060efcaf5a21732817a5da1cd2f48594e211e",
+        "query_rows_sha256": "30b9bc78dd5c6ecf27dfbe80836628bd1845f4b458ff46dcf650415bd2ebb39c"
+      },
+      "model": {
+        "checkpoint": "tabicl-classifier-v2-20260212.ckpt",
+        "sha256": "bdc7dbd5e4ff21f8f0456fcf90c6b7cdf72dbea960f2d05b19bec19f9b3d4ed0",
+        "tabicl": "2.2.0",
+        "torch": "2.9.1+cu128",
+        "device": "cuda",
+        "device_name": "NVIDIA GeForce RTX 3090",
+        "numpy": "2.2.6",
+        "pandas": "2.3.3",
+        "sklearn": "1.7.2",
+        "seed": 7,
+        "threads": 4,
+        "n_estimators": 8
+      }
+    },
+    "tabarena-363684-s2026": {
+      "scores": {
+        "metric": "roc_auc",
+        "value": 0.9330273669896311,
+        "loss": 0.06697263301036893,
+        "secondary_metric": "log_loss",
+        "secondary_value": 0.2254594964098804,
+        "secondary_loss": 0.2254594964098804,
+        "metrics": {
+          "log_loss": 0.2254594964098804,
+          "accuracy": 0.8995983935742972,
+          "macro_f1": 0.7788239474151715,
+          "roc_auc": 0.9330273669896311
+        }
+      },
+      "ops_sha256": "e433563456f876211ba9e80c6a0d7cab8cbc03e7a3dc18ae5c96c5b694e027fc",
+      "split": {
+        "benchmark": "tabarena",
+        "task": "363684",
+        "dataset": "Marketing_Campaign",
+        "task_type": "binary",
+        "classes": [
+          "No",
+          "Yes"
+        ],
+        "seed": 2026,
+        "phase": "test",
+        "features": 25,
+        "fit_rows": 1493,
+        "query_rows": 747,
+        "fit_rows_sha256": "52f207b201d0264ab3347df1d82403685847876815d49171b2d9218429136258",
+        "query_rows_sha256": "6f37df7c9753432594fb716cec729d0a3172631339e019423ca1eb616beb7986"
+      },
+      "model": {
+        "checkpoint": "tabicl-classifier-v2-20260212.ckpt",
+        "sha256": "bdc7dbd5e4ff21f8f0456fcf90c6b7cdf72dbea960f2d05b19bec19f9b3d4ed0",
+        "tabicl": "2.2.0",
+        "torch": "2.9.1+cu128",
+        "device": "cuda",
+        "device_name": "NVIDIA GeForce RTX 3090",
+        "numpy": "2.2.6",
+        "pandas": "2.3.3",
+        "sklearn": "1.7.2",
+        "seed": 2026,
+        "threads": 4,
+        "n_estimators": 8
+      }
+    },
+    "tabarena-363685-s1": {
+      "scores": {
+        "metric": "log_loss",
+        "value": 0.35479436730631875,
+        "loss": 0.35479436730631875,
+        "secondary_metric": "macro_f1",
+        "secondary_value": 0.8899563073116085,
+        "secondary_loss": 0.11004369268839154,
+        "metrics": {
+          "log_loss": 0.35479436730631875,
+          "accuracy": 0.8875739644970414,
+          "macro_f1": 0.8899563073116085
+        }
+      },
+      "ops_sha256": "f285677aecdfa6fbcc983aa8ccb6e213b1df9bece70d0779a89d91a40c06217b",
+      "split": {
+        "benchmark": "tabarena",
+        "task": "363685",
+        "dataset": "maternal_health_risk",
+        "task_type": "multiclass",
+        "classes": [
+          "high risk",
+          "low risk",
+          "mid risk"
+        ],
+        "seed": 1,
+        "phase": "test",
+        "features": 6,
+        "fit_rows": 676,
+        "query_rows": 338,
+        "fit_rows_sha256": "4cfe7880d97160cbdd545dd37541e02b5fba07fbc07d9b15d8d7b1332e9d019d",
+        "query_rows_sha256": "b950ce7940409f384d85ee28cfe291a7dcadad0fd00d41a2ecbf969c87604529"
+      },
+      "model": {
+        "checkpoint": "tabicl-classifier-v2-20260212.ckpt",
+        "sha256": "bdc7dbd5e4ff21f8f0456fcf90c6b7cdf72dbea960f2d05b19bec19f9b3d4ed0",
+        "tabicl": "2.2.0",
+        "torch": "2.9.1+cu128",
+        "device": "cuda",
+        "device_name": "NVIDIA GeForce RTX 3090",
+        "numpy": "2.2.6",
+        "pandas": "2.3.3",
+        "sklearn": "1.7.2",
+        "seed": 1,
+        "threads": 4,
+        "n_estimators": 8
+      }
+    },
+    "tabarena-363685-s123": {
+      "scores": {
+        "metric": "log_loss",
+        "value": 0.3517702358904687,
+        "loss": 0.3517702358904687,
+        "secondary_metric": "macro_f1",
+        "secondary_value": 0.8851365983674829,
+        "secondary_loss": 0.11486340163251707,
+        "metrics": {
+          "log_loss": 0.3517702358904687,
+          "accuracy": 0.8816568047337278,
+          "macro_f1": 0.8851365983674829
+        }
+      },
+      "ops_sha256": "144ce50d241333c62662b05d23c0bd4ad6a5a253de91e9c67260588f076bfa8f",
+      "split": {
+        "benchmark": "tabarena",
+        "task": "363685",
+        "dataset": "maternal_health_risk",
+        "task_type": "multiclass",
+        "classes": [
+          "high risk",
+          "low risk",
+          "mid risk"
+        ],
+        "seed": 123,
+        "phase": "test",
+        "features": 6,
+        "fit_rows": 676,
+        "query_rows": 338,
+        "fit_rows_sha256": "4cfe7880d97160cbdd545dd37541e02b5fba07fbc07d9b15d8d7b1332e9d019d",
+        "query_rows_sha256": "b950ce7940409f384d85ee28cfe291a7dcadad0fd00d41a2ecbf969c87604529"
+      },
+      "model": {
+        "checkpoint": "tabicl-classifier-v2-20260212.ckpt",
+        "sha256": "bdc7dbd5e4ff21f8f0456fcf90c6b7cdf72dbea960f2d05b19bec19f9b3d4ed0",
+        "tabicl": "2.2.0",
+        "torch": "2.9.1+cu128",
+        "device": "cuda",
+        "device_name": "NVIDIA GeForce RTX 3090",
+        "numpy": "2.2.6",
+        "pandas": "2.3.3",
+        "sklearn": "1.7.2",
+        "seed": 123,
+        "threads": 4,
+        "n_estimators": 8
+      }
+    },
+    "tabarena-363685-s42": {
+      "scores": {
+        "metric": "log_loss",
+        "value": 0.3508411843777001,
+        "loss": 0.3508411843777001,
+        "secondary_metric": "macro_f1",
+        "secondary_value": 0.8898644363162785,
+        "secondary_loss": 0.11013556368372146,
+        "metrics": {
+          "log_loss": 0.3508411843777001,
+          "accuracy": 0.8875739644970414,
+          "macro_f1": 0.8898644363162785
+        }
+      },
+      "ops_sha256": "8e395297a987764039ef2d3ad6f3cef9d8aecaa54f3ea9ddf7d3b85799a59f31",
+      "split": {
+        "benchmark": "tabarena",
+        "task": "363685",
+        "dataset": "maternal_health_risk",
+        "task_type": "multiclass",
+        "classes": [
+          "high risk",
+          "low risk",
+          "mid risk"
+        ],
+        "seed": 42,
+        "phase": "test",
+        "features": 6,
+        "fit_rows": 676,
+        "query_rows": 338,
+        "fit_rows_sha256": "4cfe7880d97160cbdd545dd37541e02b5fba07fbc07d9b15d8d7b1332e9d019d",
+        "query_rows_sha256": "b950ce7940409f384d85ee28cfe291a7dcadad0fd00d41a2ecbf969c87604529"
+      },
+      "model": {
+        "checkpoint": "tabicl-classifier-v2-20260212.ckpt",
+        "sha256": "bdc7dbd5e4ff21f8f0456fcf90c6b7cdf72dbea960f2d05b19bec19f9b3d4ed0",
+        "tabicl": "2.2.0",
+        "torch": "2.9.1+cu128",
+        "device": "cuda",
+        "device_name": "NVIDIA GeForce RTX 3090",
+        "numpy": "2.2.6",
+        "pandas": "2.3.3",
+        "sklearn": "1.7.2",
+        "seed": 42,
+        "threads": 4,
+        "n_estimators": 8
+      }
+    },
+    "tabarena-363685-s777": {
+      "scores": {
+        "metric": "log_loss",
+        "value": 0.3581209661660273,
+        "loss": 0.3581209661660273,
+        "secondary_metric": "macro_f1",
+        "secondary_value": 0.8932026534774976,
+        "secondary_loss": 0.10679734652250239,
+        "metrics": {
+          "log_loss": 0.3581209661660273,
+          "accuracy": 0.8905325443786982,
+          "macro_f1": 0.8932026534774976
+        }
+      },
+      "ops_sha256": "e2066936db39bff780b40d1ce8dde7de4028b65d1b430e9797a561ebb50e19c0",
+      "split": {
+        "benchmark": "tabarena",
+        "task": "363685",
+        "dataset": "maternal_health_risk",
+        "task_type": "multiclass",
+        "classes": [
+          "high risk",
+          "low risk",
+          "mid risk"
+        ],
+        "seed": 777,
+        "phase": "test",
+        "features": 6,
+        "fit_rows": 676,
+        "query_rows": 338,
+        "fit_rows_sha256": "4cfe7880d97160cbdd545dd37541e02b5fba07fbc07d9b15d8d7b1332e9d019d",
+        "query_rows_sha256": "b950ce7940409f384d85ee28cfe291a7dcadad0fd00d41a2ecbf969c87604529"
+      },
+      "model": {
+        "checkpoint": "tabicl-classifier-v2-20260212.ckpt",
+        "sha256": "bdc7dbd5e4ff21f8f0456fcf90c6b7cdf72dbea960f2d05b19bec19f9b3d4ed0",
+        "tabicl": "2.2.0",
+        "torch": "2.9.1+cu128",
+        "device": "cuda",
+        "device_name": "NVIDIA GeForce RTX 3090",
+        "numpy": "2.2.6",
+        "pandas": "2.3.3",
+        "sklearn": "1.7.2",
+        "seed": 777,
+        "threads": 4,
+        "n_estimators": 8
+      }
+    },
+    "tabarena-363686-s2026": {
+      "scores": {
+        "metric": "rmse",
+        "value": 77877.47655479002,
+        "loss": 77877.47655479002,
+        "secondary_metric": "mae",
+        "secondary_value": 37464.139180572194,
+        "secondary_loss": 37464.139180572194,
+        "metrics": {
+          "rmse": 77877.47655479002,
+          "mae": 37464.139180572194
+        }
+      },
+      "ops_sha256": "1eac935e1f7d3e2f9068d31327202b7de335aa6f7a5a75cc66ce0ef7a6a0331c",
+      "split": {
+        "benchmark": "tabarena",
+        "task": "363686",
+        "dataset": "miami_housing",
+        "task_type": "regression",
+        "classes": [],
+        "seed": 2026,
+        "phase": "test",
+        "features": 15,
+        "fit_rows": 9184,
+        "query_rows": 4592,
+        "fit_rows_sha256": "6304ffd631d9a9bcbe5839f397d769d146f4a63266d5f4b8009b49b3d93c9294",
+        "query_rows_sha256": "cd19ec00d4ddf54fa08795fa689741b8fb3c96147c185050a53670bb52940940"
+      },
+      "model": {
+        "checkpoint": "tabicl-regressor-v2-20260212.ckpt",
+        "sha256": "0db9cb538f114e79026bf08f45f41ad8dd7ad2de2aaca9a5ca8cd3bd9748ae7a",
+        "tabicl": "2.2.0",
+        "torch": "2.9.1+cu128",
+        "device": "cuda",
+        "device_name": "NVIDIA GeForce RTX 3090",
+        "numpy": "2.2.6",
+        "pandas": "2.3.3",
+        "sklearn": "1.7.2",
+        "seed": 2026,
+        "threads": 4,
+        "n_estimators": 8
+      }
+    },
+    "tabarena-363696-s42": {
+      "scores": {
+        "metric": "roc_auc",
+        "value": 0.9355141198110145,
+        "loss": 0.06448588018898549,
+        "secondary_metric": "log_loss",
+        "secondary_value": 0.3067309752332855,
+        "secondary_loss": 0.3067309752332855,
+        "metrics": {
+          "log_loss": 0.3067309752332855,
+          "accuracy": 0.8892045454545454,
+          "macro_f1": 0.8707527185425787,
+          "roc_auc": 0.9355141198110145
+        }
+      },
+      "ops_sha256": "425c96bc7d3e37b39eec21c0b3c2c37b6beb4a255dcaaef51497e6e8232d3d9e",
+      "split": {
+        "benchmark": "tabarena",
+        "task": "363696",
+        "dataset": "qsar-biodeg",
+        "task_type": "binary",
+        "classes": [
+          "No",
+          "Yes"
+        ],
+        "seed": 42,
+        "phase": "test",
+        "features": 41,
+        "fit_rows": 702,
+        "query_rows": 352,
+        "fit_rows_sha256": "e063d0e27b9aabdee5e0524ce97eabd87cbcb0a5c48c760316db1627a6379f5c",
+        "query_rows_sha256": "84361f756a51ceb1f1a30d64964037c6a48eeb0524e099faaf3bc6472735fb77"
+      },
+      "model": {
+        "checkpoint": "tabicl-classifier-v2-20260212.ckpt",
+        "sha256": "bdc7dbd5e4ff21f8f0456fcf90c6b7cdf72dbea960f2d05b19bec19f9b3d4ed0",
+        "tabicl": "2.2.0",
+        "torch": "2.9.1+cu128",
+        "device": "cuda",
+        "device_name": "NVIDIA GeForce RTX 3090",
+        "numpy": "2.2.6",
+        "pandas": "2.3.3",
+        "sklearn": "1.7.2",
+        "seed": 42,
+        "threads": 4,
+        "n_estimators": 8
+      }
+    },
+    "tabarena-363698-s42": {
+      "scores": {
+        "metric": "rmse",
+        "value": 0.8907421820247897,
+        "loss": 0.8907421820247897,
+        "secondary_metric": "mae",
+        "secondary_value": 0.6285917475483206,
+        "secondary_loss": 0.6285917475483206,
+        "metrics": {
+          "rmse": 0.8907421820247897,
+          "mae": 0.6285917475483206
+        }
+      },
+      "ops_sha256": "29d80bb58384fd7bcf1251384514826eec60ac801f279e318cf8543d7fa7b76f",
+      "split": {
+        "benchmark": "tabarena",
+        "task": "363698",
+        "dataset": "QSAR_fish_toxicity",
+        "task_type": "regression",
+        "classes": [],
+        "seed": 42,
+        "phase": "test",
+        "features": 6,
+        "fit_rows": 604,
+        "query_rows": 303,
+        "fit_rows_sha256": "410b6ea4c17a7be3c8e1e5b2360f924953a1a623d6d936d13f1b24f490b73e0a",
+        "query_rows_sha256": "8f8548a3d59928cdc809bcb239c9c065f12db03730f3b34db2a0346df982528b"
+      },
+      "model": {
+        "checkpoint": "tabicl-regressor-v2-20260212.ckpt",
+        "sha256": "0db9cb538f114e79026bf08f45f41ad8dd7ad2de2aaca9a5ca8cd3bd9748ae7a",
+        "tabicl": "2.2.0",
+        "torch": "2.9.1+cu128",
+        "device": "cuda",
+        "device_name": "NVIDIA GeForce RTX 3090",
+        "numpy": "2.2.6",
+        "pandas": "2.3.3",
+        "sklearn": "1.7.2",
+        "seed": 42,
+        "threads": 4,
+        "n_estimators": 8
+      }
+    },
+    "tabarena-363702-s2026": {
+      "scores": {
+        "metric": "log_loss",
+        "value": 0.07409340426392255,
+        "loss": 0.07409340426392255,
+        "secondary_metric": "macro_f1",
+        "secondary_value": 0.9803181767833408,
+        "secondary_loss": 0.019681823216659233,
+        "metrics": {
+          "log_loss": 0.07409340426392255,
+          "accuracy": 0.981203007518797,
+          "macro_f1": 0.9803181767833408
+        }
+      },
+      "ops_sha256": "8f6eb75d073d296902030dbcc638c1ddd3c067bd080d1fc1b2e1d0e46edee95b",
+      "split": {
+        "benchmark": "tabarena",
+        "task": "363702",
+        "dataset": "splice",
+        "task_type": "multiclass",
+        "classes": [
+          "EI",
+          "IE",
+          "N"
+        ],
+        "seed": 2026,
+        "phase": "test",
+        "features": 60,
+        "fit_rows": 2126,
+        "query_rows": 1064,
+        "fit_rows_sha256": "292d8d9629c716c5a2b406e4affb4b12ed993fd6d51c879bb2f698638738ab7b",
+        "query_rows_sha256": "b014dbabdfb5247cb34294f444d438d825bf3eea5670253068895a5306ee2a74"
+      },
+      "model": {
+        "checkpoint": "tabicl-classifier-v2-20260212.ckpt",
+        "sha256": "bdc7dbd5e4ff21f8f0456fcf90c6b7cdf72dbea960f2d05b19bec19f9b3d4ed0",
+        "tabicl": "2.2.0",
+        "torch": "2.9.1+cu128",
+        "device": "cuda",
+        "device_name": "NVIDIA GeForce RTX 3090",
+        "numpy": "2.2.6",
+        "pandas": "2.3.3",
+        "sklearn": "1.7.2",
+        "seed": 2026,
+        "threads": 4,
+        "n_estimators": 8
+      }
+    },
+    "tabarena-363708-s2026": {
+      "scores": {
+        "metric": "rmse",
+        "value": 0.5878321305739183,
+        "loss": 0.5878321305739183,
+        "secondary_metric": "mae",
+        "secondary_value": 0.398472782317291,
+        "secondary_loss": 0.398472782317291,
+        "metrics": {
+          "rmse": 0.5878321305739183,
+          "mae": 0.398472782317291
+        }
+      },
+      "ops_sha256": "13f1b7f5050ca1e17b5b69a1453c68e084691ffae2af1d98dd2c8d1a7e976f90",
+      "split": {
+        "benchmark": "tabarena",
+        "task": "363708",
+        "dataset": "wine_quality",
+        "task_type": "regression",
+        "classes": [],
+        "seed": 2026,
+        "phase": "test",
+        "features": 12,
+        "fit_rows": 4331,
+        "query_rows": 2166,
+        "fit_rows_sha256": "ffac65b387862ad27db48795b8e6665009ddf7b8804eab52600525fd46cf2814",
+        "query_rows_sha256": "0699a71a4a823e8aadfe2348ed52c4c193157407ed4e68fd193a74ddcf32f7ee"
+      },
+      "model": {
+        "checkpoint": "tabicl-regressor-v2-20260212.ckpt",
+        "sha256": "0db9cb538f114e79026bf08f45f41ad8dd7ad2de2aaca9a5ca8cd3bd9748ae7a",
+        "tabicl": "2.2.0",
+        "torch": "2.9.1+cu128",
+        "device": "cuda",
+        "device_name": "NVIDIA GeForce RTX 3090",
+        "numpy": "2.2.6",
+        "pandas": "2.3.3",
+        "sklearn": "1.7.2",
+        "seed": 2026,
+        "threads": 4,
+        "n_estimators": 8
+      }
+    },
+    "tabarena-363711-s2026": {
+      "scores": {
+        "metric": "log_loss",
+        "value": 0.4700569006599652,
+        "loss": 0.4700569006599652,
+        "secondary_metric": "macro_f1",
+        "secondary_value": 0.293026143026143,
+        "secondary_loss": 0.7069738569738571,
+        "metrics": {
+          "log_loss": 0.4700569006599652,
+          "accuracy": 0.890652557319224,
+          "macro_f1": 0.293026143026143
+        }
+      },
+      "ops_sha256": "5612fe41fac9bb1e1d31886c043adcde341f4aba201acb995903d2b1fa727c06",
+      "split": {
+        "benchmark": "tabarena",
+        "task": "363711",
+        "dataset": "MIC",
+        "task_type": "multiclass",
+        "classes": [
+          "alive",
+          "asystole",
+          "cardiogenic_shock",
+          "myocardial_rupture",
+          "progress_congestive_heart_failure",
+          "pulmonary_edema",
+          "thromboembolism",
+          "ventricular_fibrillation"
+        ],
+        "seed": 2026,
+        "phase": "test",
+        "features": 111,
+        "fit_rows": 1132,
+        "query_rows": 567,
+        "fit_rows_sha256": "eeab2031b03b6ba404b83083337f0814cc910ec366d6728f9f147b1de011b4ec",
+        "query_rows_sha256": "7efe1158952e5f6d4fdbc1d239d346bf60132849daff3858125f175931d788ca"
+      },
+      "model": {
+        "checkpoint": "tabicl-classifier-v2-20260212.ckpt",
+        "sha256": "bdc7dbd5e4ff21f8f0456fcf90c6b7cdf72dbea960f2d05b19bec19f9b3d4ed0",
+        "tabicl": "2.2.0",
+        "torch": "2.9.1+cu128",
+        "device": "cuda",
+        "device_name": "NVIDIA GeForce RTX 3090",
+        "numpy": "2.2.6",
+        "pandas": "2.3.3",
+        "sklearn": "1.7.2",
+        "seed": 2026,
+        "threads": 4,
+        "n_estimators": 8
+      }
+    }
+  }
+}

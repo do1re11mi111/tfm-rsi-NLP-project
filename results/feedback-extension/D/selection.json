@@ -1,0 +1,1782 @@
+{
+  "tabarena-363615-s1": {
+    "start": "r8p2",
+    "selected": "r8p2",
+    "ops": [
+      {
+        "op": "bins",
+        "column": "age_in_days",
+        "strategy": "quantile",
+        "count": 8,
+        "output": "age_bin"
+      },
+      {
+        "op": "ratio",
+        "numerator": "km",
+        "denominator": "previous_owners",
+        "output": "km_per_owner"
+      },
+      {
+        "op": "bins",
+        "column": "lon",
+        "strategy": "quantile",
+        "count": 8,
+        "output": "lon_bin"
+      }
+    ],
+    "losses": [
+      704.779468771034,
+      774.9348707397303,
+      719.5503375298769
+    ]
+  },
+  "tabarena-363615-s123": {
+    "start": "r8p1",
+    "selected": "r2p1",
+    "ops": [
+      {
+        "op": "bins",
+        "column": "age_in_days",
+        "strategy": "quantile",
+        "count": 8,
+        "output": "age_bin"
+      },
+      {
+        "op": "bins",
+        "column": "lat",
+        "strategy": "quantile",
+        "count": 8,
+        "output": "lat_bin"
+      }
+    ],
+    "losses": [
+      736.5043660121365,
+      780.8157497664814,
+      691.7309151353941
+    ]
+  },
+  "tabarena-363615-s2026": {
+    "start": "rsi",
+    "selected": "rsi",
+    "ops": [
+      {
+        "op": "difference",
+        "left": "engine_power",
+        "right": "previous_owners",
+        "output": "power_minus_owners"
+      }
+    ],
+    "losses": [
+      707.187759914824,
+      739.0012853321939,
+      767.035691245013
+    ]
+  },
+  "tabarena-363615-s42": {
+    "start": "r8p1",
+    "selected": "r2p2",
+    "ops": [
+      {
+        "op": "quantile_clip",
+        "column": "km",
+        "window": {
+          "lower": 0.005,
+          "upper": 0.995
+        }
+      },
+      {
+        "op": "bins",
+        "column": "km",
+        "strategy": "quantile",
+        "count": 8,
+        "output": "km_bin"
+      },
+      {
+        "op": "bins",
+        "column": "engine_power",
+        "strategy": "uniform",
+        "count": 4,
+        "output": "engine_power_bin"
+      },
+      {
+        "op": "frequency_encode",
+        "column": "model",
+        "output": "model_freq"
+      }
+    ],
+    "losses": [
+      721.7964626733286,
+      814.9928132708843,
+      707.309080206933
+    ]
+  },
+  "tabarena-363615-s7": {
+    "start": "empty",
+    "selected": "empty",
+    "ops": [],
+    "losses": [
+      696.7327119976004,
+      733.0884014770872,
+      800.3466318749929
+    ]
+  },
+  "tabarena-363615-s777": {
+    "start": "rsi",
+    "selected": "r1p1",
+    "ops": [
+      {
+        "op": "difference",
+        "left": "lat",
+        "right": "lon",
+        "output": "lat_minus_lon"
+      }
+    ],
+    "losses": [
+      786.4247329373736,
+      746.1994977828778,
+      713.3322736828529
+    ]
+  },
+  "tabarena-363621-s2026": {
+    "start": "r8p2",
+    "selected": "r8p2",
+    "ops": [
+      {
+        "op": "quantile_clip",
+        "column": "MonthsSinceLastDonation",
+        "window": {
+          "lower": 0.01,
+          "upper": 0.99
+        }
+      },
+      {
+        "op": "log1p",
+        "column": "NumberOfDonations",
+        "output": "NumberOfDonations_log"
+      },
+      {
+        "op": "interaction",
+        "left": "NumberOfDonations",
+        "right": "MonthsSinceLastDonation",
+        "output": "donations_recency_product"
+      },
+      {
+        "op": "frequency_encode",
+        "column": "MonthsSinceLastDonation",
+        "output": "recency_freq"
+      },
+      {
+        "op": "bins",
+        "column": "MonthsSinceFirstDonation",
+        "strategy": "quantile",
+        "count": 8,
+        "output": "first_donation_bin"
+      }
+    ],
+    "losses": [
+      0.25176660609731494,
+      0.24005653139511407,
+      0.2142857142857143
+    ]
+  },
+  "tabarena-363621-s42": {
+    "start": "structured",
+    "selected": "structured",
+    "ops": [
+      {
+        "op": "ratio",
+        "numerator": "NumberOfDonations",
+        "denominator": "MonthsSinceFirstDonation",
+        "output": "donations_per_month"
+      },
+      {
+        "op": "ratio",
+        "numerator": "TotalBloodDonated",
+        "denominator": "MonthsSinceFirstDonation",
+        "output": "blood_per_month"
+      }
+    ],
+    "losses": [
+      0.2867958812840704,
+      0.2243084998990511,
+      0.20208333333333328
+    ]
+  },
+  "tabarena-363625-s1": {
+    "start": "empty",
+    "selected": "empty",
+    "ops": [],
+    "losses": [
+      4.371724606371042,
+      4.313188028896764,
+      4.59109620918522
+    ]
+  },
+  "tabarena-363625-s123": {
+    "start": "empty",
+    "selected": "r2p1",
+    "ops": [
+      {
+        "op": "quantile_clip",
+        "column": "Superplasticizer",
+        "window": {
+          "lower": 0.01,
+          "upper": 0.99
+        }
+      }
+    ],
+    "losses": [
+      4.245486007070457,
+      4.172737096830593,
+      3.8275234517409054
+    ]
+  },
+  "tabarena-363625-s2026": {
+    "start": "empty",
+    "selected": "r1p1",
+    "ops": [
+      {
+        "op": "ratio",
+        "numerator": "Water",
+        "denominator": "Cement",
+        "output": "wc_ratio_edit"
+      }
+    ],
+    "losses": [
+      3.8141746002222234,
+      4.857479917769318,
+      5.159178332567027
+    ]
+  },
+  "tabarena-363625-s42": {
+    "start": "structured",
+    "selected": "structured",
+    "ops": [
+      {
+        "op": "ratio",
+        "numerator": "Water",
+        "denominator": "Cement",
+        "output": "water_cement_ratio"
+      }
+    ],
+    "losses": [
+      3.8189109252989595,
+      4.600194482087493,
+      4.171523159919749
+    ]
+  },
+  "tabarena-363625-s7": {
+    "start": "r7p1",
+    "selected": "r1p2",
+    "ops": [
+      {
+        "op": "ratio",
+        "numerator": "Water",
+        "denominator": "Cement",
+        "output": "water_cement_ratio"
+      },
+      {
+        "op": "ratio",
+        "numerator": "CoarseAggregate",
+        "denominator": "FineAggregate",
+        "output": "coarse_fine_ratio"
+      }
+    ],
+    "losses": [
+      4.420582758932064,
+      3.8524334136029617,
+      5.168429270395492
+    ]
+  },
+  "tabarena-363625-s777": {
+    "start": "empty",
+    "selected": "empty",
+    "ops": [],
+    "losses": [
+      5.125027172152104,
+      4.643521268153462,
+      4.221285574367072
+    ]
+  },
+  "tabarena-363671-s2026": {
+    "start": "structured",
+    "selected": "structured",
+    "ops": [
+      {
+        "op": "impute",
+        "column": "weight"
+      },
+      {
+        "op": "ratio",
+        "numerator": "days_before",
+        "denominator": "months_as_member",
+        "output": "days_per_month"
+      },
+      {
+        "op": "ratio",
+        "numerator": "weight",
+        "denominator": "months_as_member",
+        "output": "weight_per_month"
+      }
+    ],
+    "losses": [
+      0.16869927336081258,
+      0.1917463298053944,
+      0.15871244635193138
+    ]
+  },
+  "tabarena-363671-s42": {
+    "start": "r7p1",
+    "selected": "r2p2",
+    "ops": [
+      {
+        "op": "impute",
+        "column": "weight"
+      },
+      {
+        "op": "quantile_clip",
+        "column": "weight",
+        "window": {
+          "lower": 0.005,
+          "upper": 0.995
+        }
+      },
+      {
+        "op": "frequency_encode",
+        "column": "category",
+        "output": "category_freq"
+      }
+    ],
+    "losses": [
+      0.15501636000509922,
+      0.20373847729600536,
+      0.15832618025751077
+    ]
+  },
+  "tabarena-363674-s2026": {
+    "start": "r8p1",
+    "selected": "r8p1",
+    "ops": [
+      {
+        "op": "quantile_clip",
+        "column": "s35",
+        "window": {
+          "lower": 0.01,
+          "upper": 0.99
+        }
+      },
+      {
+        "op": "impute",
+        "column": "s63"
+      },
+      {
+        "op": "log1p",
+        "column": "s16",
+        "output": "l16"
+      },
+      {
+        "op": "ratio",
+        "numerator": "s41",
+        "denominator": "s45",
+        "output": "r4145"
+      },
+      {
+        "op": "bins",
+        "column": "s61",
+        "strategy": "tree",
+        "count": 12,
+        "output": "b61"
+      },
+      {
+        "op": "ratio",
+        "numerator": "s62",
+        "denominator": "s65",
+        "output": "r6265"
+      }
+    ],
+    "losses": [
+      0.007469595589782552,
+      0.0028441891244965767,
+      0.00354819633353054
+    ]
+  },
+  "tabarena-363674-s42": {
+    "start": "r7p1",
+    "selected": "r1p2",
+    "ops": [
+      {
+        "op": "difference",
+        "left": "s14",
+        "right": "s15",
+        "output": "s14_minus_s15"
+      },
+      {
+        "op": "difference",
+        "left": "s62",
+        "right": "s64",
+        "output": "s62_minus_s64"
+      }
+    ],
+    "losses": [
+      0.004278359915274477,
+      0.005660217960631986,
+      0.007377995550674421
+    ]
+  },
+  "tabarena-363675-s2026": {
+    "start": "r8p1",
+    "selected": "r2p2",
+    "ops": [
+      {
+        "op": "interaction",
+        "left": "age",
+        "right": "bmi",
+        "output": "age_bmi"
+      },
+      {
+        "op": "bins",
+        "column": "bmi",
+        "strategy": "quantile",
+        "count": 10,
+        "output": "bmi_bin"
+      },
+      {
+        "op": "log1p",
+        "column": "children",
+        "output": "children_log"
+      },
+      {
+        "op": "bins",
+        "column": "children",
+        "strategy": "quantile",
+        "count": 4,
+        "output": "children_bin"
+      }
+    ],
+    "losses": [
+      3886.7570274195878,
+      5361.717211143109,
+      4448.04417182125
+    ]
+  },
+  "tabarena-363675-s42": {
+    "start": "r8p2",
+    "selected": "r1p1",
+    "ops": [
+      {
+        "op": "quantile_clip",
+        "column": "bmi",
+        "window": {
+          "lower": 0.01,
+          "upper": 0.99
+        }
+      },
+      {
+        "op": "frequency_encode",
+        "column": "region",
+        "output": "region_freq"
+      },
+      {
+        "op": "bins",
+        "column": "bmi",
+        "strategy": "quantile",
+        "count": 8,
+        "output": "bmi_bin"
+      },
+      {
+        "op": "bins",
+        "column": "children",
+        "strategy": "uniform",
+        "count": 6,
+        "output": "children_bin"
+      },
+      {
+        "op": "interaction",
+        "left": "bmi",
+        "right": "age",
+        "output": "bmi_age"
+      }
+    ],
+    "losses": [
+      4780.947648950169,
+      4994.086502106458,
+      4130.490061203632
+    ]
+  },
+  "tabarena-363682-s1": {
+    "start": "r8p1",
+    "selected": "r1p2",
+    "ops": [
+      {
+        "op": "clip",
+        "column": "credit_term",
+        "lower": 0.01,
+        "upper": 0.99
+      },
+      {
+        "op": "clip",
+        "column": "age",
+        "lower": 0.01,
+        "upper": 0.99
+      },
+      {
+        "op": "quantile_clip",
+        "column": "credit_amount",
+        "window": {
+          "lower": 0.01,
+          "upper": 0.99
+        }
+      },
+      {
+        "op": "quantile_clip",
+        "column": "income",
+        "window": {
+          "lower": 0.01,
+          "upper": 0.99
+        }
+      },
+      {
+        "op": "ratio",
+        "numerator": "credit_amount",
+        "denominator": "income",
+        "output": "credit_to_income"
+      },
+      {
+        "op": "difference",
+        "left": "income",
+        "right": "credit_amount",
+        "output": "income_minus_credit"
+      },
+      {
+        "op": "target_encode",
+        "column": "product_type",
+        "output": "product_type_target"
+      },
+      {
+        "op": "target_encode",
+        "column": "education",
+        "output": "education_target"
+      }
+    ],
+    "losses": [
+      0.3096443228454173,
+      0.19931617055510864,
+      0.22576661864581193
+    ]
+  },
+  "tabarena-363682-s123": {
+    "start": "rsi",
+    "selected": "rsi",
+    "ops": [
+      {
+        "op": "clip",
+        "column": "credit_amount",
+        "lower": 0.01,
+        "upper": 0.99
+      },
+      {
+        "op": "clip",
+        "column": "income",
+        "lower": 0.01,
+        "upper": 0.99
+      },
+      {
+        "op": "interaction",
+        "left": "credit_amount",
+        "right": "credit_term",
+        "output": "amt_term"
+      },
+      {
+        "op": "log1p",
+        "column": "income",
+        "output": "inc_log"
+      },
+      {
+        "op": "bins",
+        "column": "age",
+        "strategy": "quantile",
+        "count": 10,
+        "output": "age_bin"
+      },
+      {
+        "op": "frequency_encode",
+        "column": "product_type",
+        "output": "prod_freq"
+      }
+    ],
+    "losses": [
+      0.19999999999999996,
+      0.2843925985518907,
+      0.285175276119915
+    ]
+  },
+  "tabarena-363682-s2026": {
+    "start": "r8p1",
+    "selected": "r8p1",
+    "ops": [
+      {
+        "op": "quantile_clip",
+        "column": "credit_amount",
+        "window": {
+          "lower": 0.005,
+          "upper": 0.995
+        }
+      },
+      {
+        "op": "quantile_clip",
+        "column": "income",
+        "window": {
+          "lower": 0.005,
+          "upper": 0.995
+        }
+      },
+      {
+        "op": "interaction",
+        "left": "credit_amount",
+        "right": "credit_term",
+        "output": "amount_x_term"
+      },
+      {
+        "op": "bins",
+        "column": "income",
+        "strategy": "quantile",
+        "count": 8,
+        "output": "income_bin"
+      },
+      {
+        "op": "frequency_encode",
+        "column": "product_type",
+        "output": "product_type_freq"
+      },
+      {
+        "op": "bins",
+        "column": "credit_amount",
+        "strategy": "quantile",
+        "count": 8,
+        "output": "credit_amount_bin"
+      }
+    ],
+    "losses": [
+      0.27209302325581397,
+      0.27319656744435505,
+      0.17527611991493453
+    ]
+  },
+  "tabarena-363682-s42": {
+    "start": "structured",
+    "selected": "structured",
+    "ops": [
+      {
+        "op": "clip",
+        "column": "income",
+        "lower": 0.05,
+        "upper": 0.95
+      },
+      {
+        "op": "log1p",
+        "column": "income",
+        "output": "income_log"
+      },
+      {
+        "op": "interaction",
+        "left": "credit_amount",
+        "right": "credit_term",
+        "output": "amt_term_prod"
+      },
+      {
+        "op": "difference",
+        "left": "credit_term",
+        "right": "month",
+        "output": "term_minus_month"
+      },
+      {
+        "op": "frequency_encode",
+        "column": "product_type",
+        "output": "product_freq"
+      }
+    ],
+    "losses": [
+      0.2694938440492476,
+      0.26079377849289354,
+      0.20408863277766354
+    ]
+  },
+  "tabarena-363682-s7": {
+    "start": "rsi",
+    "selected": "r1p2",
+    "ops": [
+      {
+        "op": "bins",
+        "column": "age",
+        "strategy": "quantile",
+        "count": 8,
+        "output": "age_bin"
+      },
+      {
+        "op": "bins",
+        "column": "income",
+        "strategy": "quantile",
+        "count": 8,
+        "output": "inc_qbin"
+      },
+      {
+        "op": "frequency_encode",
+        "column": "inc_qbin",
+        "output": "inc_qbin_freq"
+      },
+      {
+        "op": "target_encode",
+        "column": "credit_term",
+        "output": "credit_term_target"
+      }
+    ],
+    "losses": [
+      0.2694938440492476,
+      0.2559667471171896,
+      0.2589010084379503
+    ]
+  },
+  "tabarena-363682-s777": {
+    "start": "rsi",
+    "selected": "rsi",
+    "ops": [
+      {
+        "op": "log1p",
+        "column": "credit_amount",
+        "output": "credit_log"
+      },
+      {
+        "op": "log1p",
+        "column": "income",
+        "output": "income_log"
+      },
+      {
+        "op": "ratio",
+        "numerator": "credit_amount",
+        "denominator": "income",
+        "output": "credit_income_ratio"
+      },
+      {
+        "op": "bins",
+        "column": "credit_term",
+        "strategy": "quantile",
+        "count": 6,
+        "output": "term_bin"
+      }
+    ],
+    "losses": [
+      0.31511627906976747,
+      0.2452400107267364,
+      0.2289908760375935
+    ]
+  },
+  "tabarena-363684-s2026": {
+    "start": "r7p2",
+    "selected": "r2p1",
+    "ops": [
+      {
+        "op": "missing_indicator",
+        "column": "Income",
+        "output": "Income_missing"
+      },
+      {
+        "op": "impute",
+        "column": "Income"
+      },
+      {
+        "op": "quantile_clip",
+        "column": "MntMeatProducts",
+        "window": {
+          "lower": 0.005,
+          "upper": 0.995
+        }
+      },
+      {
+        "op": "quantile_clip",
+        "column": "MntWines",
+        "window": {
+          "lower": 0.01,
+          "upper": 0.99
+        }
+      },
+      {
+        "op": "log1p",
+        "column": "MntMeatProducts",
+        "output": "MeatLog1p"
+      },
+      {
+        "op": "ratio",
+        "numerator": "MntWines",
+        "denominator": "Income",
+        "output": "WineIncomeRatio"
+      },
+      {
+        "op": "difference",
+        "left": "NumCatalogPurchases",
+        "right": "NumStorePurchases",
+        "output": "CatalogMinusStore"
+      },
+      {
+        "op": "target_encode",
+        "column": "Education",
+        "output": "EducationTargetEdit"
+      }
+    ],
+    "losses": [
+      0.12294428862825091,
+      0.12608353033884956,
+      0.12898536834707053
+    ]
+  },
+  "tabarena-363684-s42": {
+    "start": "empty",
+    "selected": "empty",
+    "ops": [],
+    "losses": [
+      0.10578148903620599,
+      0.11802994483845541,
+      0.12379400677273011
+    ]
+  },
+  "tabarena-363685-s1": {
+    "start": "rsi",
+    "selected": "r1p1",
+    "ops": [
+      {
+        "op": "quantile_clip",
+        "column": "BS",
+        "window": {
+          "lower": 0.01,
+          "upper": 0.99
+        }
+      },
+      {
+        "op": "ratio",
+        "numerator": "SystolicBP",
+        "denominator": "DiastolicBP",
+        "output": "systolic_per_diastolic"
+      },
+      {
+        "op": "difference",
+        "left": "BS",
+        "right": "Age",
+        "output": "bs_minus_age"
+      },
+      {
+        "op": "bins",
+        "column": "BS",
+        "strategy": "quantile",
+        "count": 8,
+        "output": "bs_bin"
+      },
+      {
+        "op": "ratio",
+        "numerator": "HeartRate",
+        "denominator": "SystolicBP",
+        "output": "shock_index"
+      }
+    ],
+    "losses": [
+      0.4338947890634275,
+      0.4693791276210002,
+      0.4458985810377775
+    ]
+  },
+  "tabarena-363685-s123": {
+    "start": "r7p2",
+    "selected": "r1p1",
+    "ops": [
+      {
+        "op": "quantile_clip",
+        "column": "BS",
+        "window": {
+          "lower": 0.005,
+          "upper": 0.995
+        }
+      },
+      {
+        "op": "log1p",
+        "column": "BS",
+        "output": "BS_log1p"
+      },
+      {
+        "op": "ratio",
+        "numerator": "BS",
+        "denominator": "HeartRate",
+        "output": "BS_per_HeartRate"
+      },
+      {
+        "op": "bins",
+        "column": "BodyTemp",
+        "strategy": "quantile",
+        "count": 4,
+        "output": "BodyTemp_bin"
+      },
+      {
+        "op": "difference",
+        "left": "SystolicBP",
+        "right": "DiastolicBP",
+        "output": "pulse_pressure"
+      }
+    ],
+    "losses": [
+      0.4185494756371502,
+      0.5004076481163233,
+      0.50314966865648
+    ]
+  },
+  "tabarena-363685-s2026": {
+    "start": "empty",
+    "selected": "empty",
+    "ops": [],
+    "losses": [
+      0.3703521432152608,
+      0.4927693240350167,
+      0.607559655301144
+    ]
+  },
+  "tabarena-363685-s42": {
+    "start": "r8p2",
+    "selected": "r2p2",
+    "ops": [
+      {
+        "op": "quantile_clip",
+        "column": "HeartRate",
+        "window": {
+          "lower": 0.01,
+          "upper": 0.99
+        }
+      },
+      {
+        "op": "log1p",
+        "column": "BS",
+        "output": "bs_log_skew"
+      },
+      {
+        "op": "bins",
+        "column": "SystolicBP",
+        "strategy": "quantile",
+        "count": 8,
+        "output": "sbp_q8_explore"
+      },
+      {
+        "op": "interaction",
+        "left": "SystolicBP",
+        "right": "HeartRate",
+        "output": "sbp_hr_joint"
+      }
+    ],
+    "losses": [
+      0.510188705549468,
+      0.484156686034889,
+      0.47013451102625736
+    ]
+  },
+  "tabarena-363685-s7": {
+    "start": "r8p1",
+    "selected": "r8p1",
+    "ops": [
+      {
+        "op": "quantile_clip",
+        "column": "HeartRate",
+        "window": {
+          "lower": 0.005,
+          "upper": 0.995
+        }
+      },
+      {
+        "op": "difference",
+        "left": "SystolicBP",
+        "right": "DiastolicBP",
+        "output": "pulse_pressure"
+      },
+      {
+        "op": "frequency_encode",
+        "column": "BodyTemp",
+        "output": "BodyTemp_freq"
+      },
+      {
+        "op": "log1p",
+        "column": "BS",
+        "output": "BS_log"
+      }
+    ],
+    "losses": [
+      0.5005179955022327,
+      0.49675760531124397,
+      0.4856587269694622
+    ]
+  },
+  "tabarena-363685-s777": {
+    "start": "r7p1",
+    "selected": "r1p1",
+    "ops": [
+      {
+        "op": "quantile_clip",
+        "column": "HeartRate",
+        "window": {
+          "lower": 0.01,
+          "upper": 0.99
+        }
+      }
+    ],
+    "losses": [
+      0.5535557819634696,
+      0.45879873441986296,
+      0.5199272661964593
+    ]
+  },
+  "tabarena-363686-s2026": {
+    "start": "r8p1",
+    "selected": "r1p1",
+    "ops": [
+      {
+        "op": "quantile_clip",
+        "column": "SPEC_FEAT_VAL",
+        "window": {
+          "lower": 0.01,
+          "upper": 0.99
+        }
+      },
+      {
+        "op": "log1p",
+        "column": "OCEAN_DIST",
+        "output": "log_ocn"
+      },
+      {
+        "op": "log1p",
+        "column": "WATER_DIST",
+        "output": "log_wtr"
+      }
+    ],
+    "losses": [
+      76132.31549855098,
+      80570.28470706484,
+      79269.59279599218
+    ]
+  },
+  "tabarena-363686-s42": {
+    "start": "structured",
+    "selected": "structured",
+    "ops": [
+      {
+        "op": "quantile_clip",
+        "column": "OCEAN_DIST",
+        "window": {
+          "lower": 0.01,
+          "upper": 0.99
+        }
+      },
+      {
+        "op": "quantile_clip",
+        "column": "CNTR_DIST",
+        "window": {
+          "lower": 0.01,
+          "upper": 0.99
+        }
+      },
+      {
+        "op": "quantile_clip",
+        "column": "SPEC_FEAT_VAL",
+        "window": {
+          "lower": 0.05,
+          "upper": 0.95
+        }
+      },
+      {
+        "op": "log1p",
+        "column": "WATER_DIST",
+        "output": "log_water"
+      },
+      {
+        "op": "ratio",
+        "numerator": "OCEAN_DIST",
+        "denominator": "CNTR_DIST",
+        "output": "ocean_cntr_ratio"
+      },
+      {
+        "op": "bins",
+        "column": "structure_quality",
+        "strategy": "uniform",
+        "count": 5,
+        "output": "qual_bin"
+      }
+    ],
+    "losses": [
+      78943.44751961848,
+      75737.78853216377,
+      84487.31811603217
+    ]
+  },
+  "tabarena-363694-s1": {
+    "start": "r7p1",
+    "selected": "r7p1",
+    "ops": [
+      {
+        "op": "missing_indicator",
+        "column": "sales_growth_ratio",
+        "output": "sg_missing"
+      },
+      {
+        "op": "impute",
+        "column": "sales_growth_ratio"
+      },
+      {
+        "op": "quantile_clip",
+        "column": "three_year_gross_profit_to_total_assets",
+        "window": {
+          "lower": 0.005,
+          "upper": 0.995
+        }
+      },
+      {
+        "op": "quantile_clip",
+        "column": "net_profit_to_total_assets",
+        "window": {
+          "lower": 0.005,
+          "upper": 0.995
+        }
+      },
+      {
+        "op": "log1p",
+        "column": "log_total_assets",
+        "output": "log_ta_l1"
+      },
+      {
+        "op": "ratio",
+        "numerator": "ebit_to_total_assets",
+        "denominator": "ebitda_to_total_assets",
+        "output": "ebit_ebitda"
+      },
+      {
+        "op": "difference",
+        "left": "gross_margin",
+        "right": "net_profit_to_sales",
+        "output": "gm_minus_nps"
+      },
+      {
+        "op": "bins",
+        "column": "long_term_liabilities_to_equity",
+        "strategy": "quantile",
+        "count": 10,
+        "output": "ltle_bin"
+      }
+    ],
+    "losses": [
+      0.012701914182025154,
+      0.023039153972050808,
+      0.017414255139296064
+    ]
+  },
+  "tabarena-363694-s123": {
+    "start": "r7p1",
+    "selected": "r7p1",
+    "ops": [
+      {
+        "op": "missing_indicator",
+        "column": "sales_growth_ratio",
+        "output": "sales_growth_miss"
+      },
+      {
+        "op": "impute",
+        "column": "sales_growth_ratio"
+      },
+      {
+        "op": "quantile_clip",
+        "column": "sales_growth_ratio",
+        "window": {
+          "lower": 0.01,
+          "upper": 0.99
+        }
+      },
+      {
+        "op": "impute",
+        "column": "three_year_gross_profit_to_total_assets"
+      },
+      {
+        "op": "ratio",
+        "numerator": "gross_profit_plus_depreciation_to_sales",
+        "denominator": "sales_to_total_assets",
+        "output": "gpd_sales_over_sales_ta"
+      },
+      {
+        "op": "ratio",
+        "numerator": "retained_earnings_to_total_assets",
+        "denominator": "equity_to_total_assets",
+        "output": "re_ta_over_eq_ta"
+      },
+      {
+        "op": "bins",
+        "column": "inventory_turnover_ratio",
+        "strategy": "quantile",
+        "count": 8,
+        "output": "inv_turn_bin"
+      }
+    ],
+    "losses": [
+      0.02458549775848584,
+      0.02054819157928811,
+      0.016042876926673943
+    ]
+  },
+  "tabarena-363694-s2026": {
+    "start": "rsi",
+    "selected": "rsi",
+    "ops": [
+      {
+        "op": "missing_indicator",
+        "column": "sales_growth_ratio",
+        "output": "sg_missing"
+      },
+      {
+        "op": "impute",
+        "column": "sales_growth_ratio"
+      },
+      {
+        "op": "quantile_clip",
+        "column": "sales_growth_ratio",
+        "window": {
+          "lower": 0.005,
+          "upper": 0.995
+        }
+      },
+      {
+        "op": "impute",
+        "column": "current_assets_minus_inventories_to_long_term_liabilities"
+      },
+      {
+        "op": "ratio",
+        "numerator": "ebit_to_total_assets",
+        "denominator": "total_liabilities_to_total_assets",
+        "output": "ebit_lev"
+      },
+      {
+        "op": "difference",
+        "left": "gross_profit_to_sales",
+        "right": "total_costs_to_total_sales",
+        "output": "gp_tc_diff"
+      },
+      {
+        "op": "interaction",
+        "left": "equity_to_total_assets",
+        "right": "retained_earnings_to_total_assets",
+        "output": "eq_re_prod"
+      },
+      {
+        "op": "ratio",
+        "numerator": "current_assets_to_short_term_liabilities",
+        "denominator": "short_term_liabilities_to_total_assets",
+        "output": "ca_stl_ratio"
+      }
+    ],
+    "losses": [
+      0.027325126307549907,
+      0.011110411683243115,
+      0.015566266793762606
+    ]
+  },
+  "tabarena-363694-s42": {
+    "start": "rsi",
+    "selected": "rsi",
+    "ops": [
+      {
+        "op": "quantile_clip",
+        "column": "operating_profit_to_financial_expenses",
+        "window": {
+          "lower": 0.01,
+          "upper": 0.99
+        }
+      }
+    ],
+    "losses": [
+      0.029602220166512483,
+      0.012801028758475552,
+      0.01905091635042533
+    ]
+  },
+  "tabarena-363694-s7": {
+    "start": "rsi",
+    "selected": "rsi",
+    "ops": [
+      {
+        "op": "missing_indicator",
+        "column": "sales_growth_ratio",
+        "output": "sg_missing"
+      },
+      {
+        "op": "impute",
+        "column": "sales_growth_ratio"
+      },
+      {
+        "op": "impute",
+        "column": "current_assets_minus_inventories_to_long_term_liabilities"
+      },
+      {
+        "op": "quantile_clip",
+        "column": "operating_profit_to_financial_expenses",
+        "window": {
+          "lower": 0.01,
+          "upper": 0.99
+        }
+      },
+      {
+        "op": "ratio",
+        "numerator": "ebitda_to_total_assets",
+        "denominator": "total_liabilities_to_total_assets",
+        "output": "ebitda_lev"
+      },
+      {
+        "op": "interaction",
+        "left": "equity_to_total_assets",
+        "right": "total_assets_to_total_liabilities",
+        "output": "eq_tal_inter"
+      },
+      {
+        "op": "bins",
+        "column": "gross_margin",
+        "strategy": "quantile",
+        "count": 8,
+        "output": "gm_bin"
+      },
+      {
+        "op": "bins",
+        "column": "liquidity_days_ratio",
+        "strategy": "quantile",
+        "count": 8,
+        "output": "liq_bin"
+      }
+    ],
+    "losses": [
+      0.016878068739770824,
+      0.0249096239276273,
+      0.021357529540835474
+    ]
+  },
+  "tabarena-363694-s777": {
+    "start": "r7p2",
+    "selected": "r7p2",
+    "ops": [
+      {
+        "op": "missing_indicator",
+        "column": "current_assets_minus_inventories_to_long_term_liabilities",
+        "output": "caminv_lt_liab_missing"
+      },
+      {
+        "op": "impute",
+        "column": "current_assets_minus_inventories_to_long_term_liabilities"
+      },
+      {
+        "op": "quantile_clip",
+        "column": "liquidity_days_ratio",
+        "window": {
+          "lower": 0.005,
+          "upper": 0.995
+        }
+      },
+      {
+        "op": "impute",
+        "column": "operating_profit_to_financial_expenses"
+      },
+      {
+        "op": "log1p",
+        "column": "operating_profit_to_financial_expenses",
+        "output": "operating_profit_to_financial_expenses_log"
+      },
+      {
+        "op": "bins",
+        "column": "log_total_assets",
+        "strategy": "quantile",
+        "count": 8,
+        "output": "log_total_assets_bin8"
+      },
+      {
+        "op": "interaction",
+        "left": "log_total_assets",
+        "right": "total_liabilities_to_total_assets",
+        "output": "log_total_assets_x_total_liabilities_to_total_assets"
+      }
+    ],
+    "losses": [
+      0.021565679925994563,
+      0.013520440279850998,
+      0.025557094296865146
+    ]
+  },
+  "tabarena-363696-s2026": {
+    "start": "r8p2",
+    "selected": "r8p2",
+    "ops": [
+      {
+        "op": "quantile_clip",
+        "column": "Mean_Sanderson_Electronegativity",
+        "window": {
+          "lower": 0.005,
+          "upper": 0.995
+        }
+      },
+      {
+        "op": "quantile_clip",
+        "column": "Weighted_LeadingEigenvalue_Burden_Matrix",
+        "window": {
+          "lower": 0.005,
+          "upper": 0.995
+        }
+      },
+      {
+        "op": "quantile_clip",
+        "column": "Sum_dO_EStates",
+        "window": {
+          "lower": 0.005,
+          "upper": 0.995
+        }
+      },
+      {
+        "op": "ratio",
+        "numerator": "Percentage_C_Atoms",
+        "denominator": "Mean_Sanderson_Electronegativity",
+        "output": "pctC_electroneg_ratio"
+      },
+      {
+        "op": "difference",
+        "left": "Laplace_Leading_Eigenvalue",
+        "right": "Laplace_Spectral_Moment6",
+        "output": "lap_minus_spec6"
+      },
+      {
+        "op": "interaction",
+        "left": "Num_Oxygen_Atoms",
+        "right": "Num_Nitrogen_Atoms",
+        "output": "oxygen_nitrogen_product"
+      },
+      {
+        "op": "bins",
+        "column": "Num_Halogen_Atoms",
+        "strategy": "quantile",
+        "count": 8,
+        "output": "halogen_bin"
+      }
+    ],
+    "losses": [
+      0.08974358974358976,
+      0.05741118824009794,
+      0.04001633319722331
+    ]
+  },
+  "tabarena-363696-s42": {
+    "start": "r8p2",
+    "selected": "r2p1",
+    "ops": [
+      {
+        "op": "quantile_clip",
+        "column": "Num_Halogen_Atoms",
+        "window": {
+          "lower": 0.01,
+          "upper": 0.99
+        }
+      },
+      {
+        "op": "quantile_clip",
+        "column": "Laplace_MoharIndex2",
+        "window": {
+          "lower": 0.01,
+          "upper": 0.99
+        }
+      },
+      {
+        "op": "quantile_clip",
+        "column": "Weighted_Balaban_Index_Barysz_Matrix",
+        "window": {
+          "lower": 0.01,
+          "upper": 0.99
+        }
+      },
+      {
+        "op": "quantile_clip",
+        "column": "Weighted_LeadingEigenvalue_Burden_Matrix",
+        "window": {
+          "lower": 0.01,
+          "upper": 0.99
+        }
+      },
+      {
+        "op": "log1p",
+        "column": "Num_Halogen_Atoms",
+        "output": "halogen_log"
+      },
+      {
+        "op": "interaction",
+        "left": "Num_Oxygen_Atoms",
+        "right": "Num_Nitrogen_Atoms",
+        "output": "O_x_N"
+      },
+      {
+        "op": "difference",
+        "left": "Num_Halogen_Atoms",
+        "right": "Num_Oxygen_Atoms",
+        "output": "halogen_minus_O"
+      },
+      {
+        "op": "bins",
+        "column": "Num_Oxygen_Atoms",
+        "strategy": "quantile",
+        "count": 6,
+        "output": "O_bin"
+      }
+    ],
+    "losses": [
+      0.06229454306377391,
+      0.06231114740710486,
+      0.05830951408738261
+    ]
+  },
+  "tabarena-363698-s2026": {
+    "start": "structured",
+    "selected": "structured",
+    "ops": [
+      {
+        "op": "ratio",
+        "numerator": "CIC0",
+        "denominator": "SM1_Dz(Z)",
+        "output": "CIC0_over_SM1"
+      },
+      {
+        "op": "log1p",
+        "column": "NdsCH",
+        "output": "log_NdsCH"
+      }
+    ],
+    "losses": [
+      0.8464197154513248,
+      0.8777991014671133,
+      0.8324247487519243
+    ]
+  },
+  "tabarena-363698-s42": {
+    "start": "empty",
+    "selected": "r1p1",
+    "ops": [
+      {
+        "op": "interaction",
+        "left": "CIC0",
+        "right": "SM1_Dz(Z)",
+        "output": "CIC0_SM1_interaction"
+      }
+    ],
+    "losses": [
+      0.8480253571314105,
+      0.92142438595693,
+      0.7502122276885326
+    ]
+  },
+  "tabarena-363702-s2026": {
+    "start": "r8p2",
+    "selected": "r2p2",
+    "ops": [
+      {
+        "op": "frequency_encode",
+        "column": "position_2",
+        "output": "position_2_freq"
+      },
+      {
+        "op": "frequency_encode",
+        "column": "position_5",
+        "output": "position_5_freq"
+      },
+      {
+        "op": "difference",
+        "left": "position_2_freq",
+        "right": "position_5_freq",
+        "output": "position_2_minus_5_freq"
+      }
+    ],
+    "losses": [
+      0.1536444582199691,
+      0.07029628055690293,
+      0.12428177620521637
+    ]
+  },
+  "tabarena-363702-s42": {
+    "start": "r8p2",
+    "selected": "r8p2",
+    "ops": [
+      {
+        "op": "frequency_encode",
+        "column": "position_3",
+        "output": "position_3_freq"
+      },
+      {
+        "op": "frequency_encode",
+        "column": "position_4",
+        "output": "position_4_freq"
+      },
+      {
+        "op": "frequency_encode",
+        "column": "position_5",
+        "output": "position_5_freq"
+      }
+    ],
+    "losses": [
+      0.10703558565113816,
+      0.09478636483855098,
+      0.11372627642340999
+    ]
+  },
+  "tabarena-363704-s2026": {
+    "start": "r7p1",
+    "selected": "r7p1",
+    "ops": [
+      {
+        "op": "ratio",
+        "numerator": "Curricular_units_1st_sem_approved",
+        "denominator": "Curricular_units_1st_sem_enrolled",
+        "output": "sem1_approval_rate"
+      }
+    ],
+    "losses": [
+      0.532438334866711,
+      0.5646592411885646,
+      0.5193763160371322
+    ]
+  },
+  "tabarena-363704-s42": {
+    "start": "structured",
+    "selected": "structured",
+    "ops": [
+      {
+        "op": "ratio",
+        "numerator": "Curricular_units_2nd_sem_approved",
+        "denominator": "Curricular_units_2nd_sem_enrolled",
+        "output": "sem2_approval_ratio"
+      },
+      {
+        "op": "ratio",
+        "numerator": "Curricular_units_1st_sem_approved",
+        "denominator": "Curricular_units_1st_sem_enrolled",
+        "output": "sem1_approval_ratio"
+      }
+    ],
+    "losses": [
+      0.5358715316832735,
+      0.5291741601267558,
+      0.5559849651787047
+    ]
+  },
+  "tabarena-363708-s2026": {
+    "start": "empty",
+    "selected": "r2p2",
+    "ops": [
+      {
+        "op": "quantile_clip",
+        "column": "chlorides",
+        "window": {
+          "lower": 0.005,
+          "upper": 0.995
+        }
+      },
+      {
+        "op": "difference",
+        "left": "total_sulfur_dioxide",
+        "right": "free_sulfur_dioxide",
+        "output": "bound_sulfur_dioxide"
+      },
+      {
+        "op": "ratio",
+        "numerator": "sulphates",
+        "denominator": "volatile_acidity",
+        "output": "sulphates_to_volatile_acidity"
+      }
+    ],
+    "losses": [
+      0.6206994304971921,
+      0.5979202141320281,
+      0.6444326461708167
+    ]
+  },
+  "tabarena-363708-s42": {
+    "start": "r8p1",
+    "selected": "r8p1",
+    "ops": [
+      {
+        "op": "ratio",
+        "numerator": "alcohol",
+        "denominator": "volatile_acidity",
+        "output": "alcohol_volatile_acidity_ratio"
+      }
+    ],
+    "losses": [
+      0.6412811319690109,
+      0.6176128171060027,
+      0.6197046506103568
+    ]
+  },
+  "tabarena-363711-s2026": {
+    "start": "empty",
+    "selected": "r2p1",
+    "ops": [
+      {
+        "op": "difference",
+        "left": "S_AD_ORIT",
+        "right": "D_AD_ORIT",
+        "output": "pulse_pressure_orit"
+      }
+    ],
+    "losses": [
+      0.44536643142048615,
+      0.46013603890852667,
+      0.4178769232750307
+    ]
+  },
+  "tabarena-363711-s42": {
+    "start": "r7p1",
+    "selected": "r7p1",
+    "ops": [
+      {
+        "op": "impute",
+        "column": "K_BLOOD"
+      },
+      {
+        "op": "impute",
+        "column": "NA_BLOOD"
+      },
+      {
+        "op": "impute",
+        "column": "L_BLOOD"
+      },
+      {
+        "op": "impute",
+        "column": "ROE"
+      },
+      {
+        "op": "bins",
+        "column": "AGE",
+        "strategy": "quantile",
+        "count": 8,
+        "output": "AGE_bin"
+      },
+      {
+        "op": "bins",
+        "column": "L_BLOOD",
+        "strategy": "quantile",
+        "count": 8,
+        "output": "L_bin"
+      },
+      {
+        "op": "ratio",
+        "numerator": "ROE",
+        "denominator": "L_BLOOD",
+        "output": "ROE_L"
+      },
+      {
+        "op": "ratio",
+        "numerator": "NA_BLOOD",
+        "denominator": "K_BLOOD",
+        "output": "NA_K"
+      }
+    ],
+    "losses": [
+      0.3768375162023881,
+      0.4465383999150024,
+      0.5065648611641314
+    ]
+  }
+}
